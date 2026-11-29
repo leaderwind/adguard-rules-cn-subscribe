@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202611281854
-! Last modified: 2026-11-28T18:54:19Z
+! Version: 202611290034
+! Last modified: 2026-11-29T00:34:29Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47501
+! Rules: 47507
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -28976,6 +28976,7 @@ _800x80_
 ||scaredframe.com^$popup
 ||screenov.site^$popup
 ||sealthatleak.com^$popup
+||searchapp.website^$popup
 ||searchmulty.com^$popup
 ||searchsecurer.com^$popup
 ||seatrackingdomain.com^$popup
@@ -29302,6 +29303,7 @@ _800x80_
 ||tyserving.com^$popup
 ||tzaqkp.com^$popup
 ||tzvpn.site^$popup
+||u5s5.com^$popup
 ||ubilinkbin.com^$popup
 ||uel-uel-fie.com^$popup
 ||ufpcdn.com^$popup
@@ -32927,6 +32929,7 @@ $popup,third-party,domain=hentai2read.com|porn-tube-club.com
 @@||minyu-net.com/parts/ad/banner/$image,~third-party
 @@||mistore.jp/content/dam/isetan_mitsukoshi/advertise/$~third-party
 @@||mjhobbymassan.se/r/annonser/$image,~third-party
+@@||mssl.fwmrm.net/libs/adm/*/AdManager.js$script,domain=ruutu.fi
 @@||musictrack.jp/a/ad/banner_member.jpg
 @@||mysmth.net/nForum/*/ADAgent_$~third-party
 @@||netmile.co.jp/ad/images/$image
@@ -34406,6 +34409,7 @@ template/m1938pc/ads/*.js
 .file-downloads.outbound-links.js
 .gatracking.js
 .gif?Log=
+.gif?puid=
 .hash.outbound-links.js
 .jp/pv?
 .jp/static/js/track.js
@@ -39041,6 +39045,7 @@ omni.soundestlink.com$image
 ||kokos.click^$third-party
 ||komtrack.com^$third-party
 ||kopsil.com^$third-party
+||krushmedia.com^$third-party
 ||ksyrium0014.com^$third-party
 ||l2.io^$third-party
 ||landingpg.com^$third-party
@@ -46748,6 +46753,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 @@||cdn.deviceinf.com^$domain=etail.market
 @@||cdn.engagement.coremedia.cloud^$domain=flytap.com
 @@||cdn.evgnet.com/beacon/homedepotofcainc/engage/scripts/evergage.min.js$script,domain=homedepot.ca
+@@||cdn.evgnet.com/beacon/pvrltd/pvr_prod/scripts/evergage.min.js$script,domain=inoxmovies.com
 @@||cdn.facil-iti.app/tags/faciliti-tag.min.js$script,domain=apec.fr|kyoto.travel
 @@||cdn.getblueshift.com/blueshift.js$script,domain=rentcafe.com
 @@||cdn.heapanalytics.com^$script,domain=libertymutual.com

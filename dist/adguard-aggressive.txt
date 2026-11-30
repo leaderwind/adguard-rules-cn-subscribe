@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Aggressive
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202611291746
-! Last modified: 2026-11-29T17:46:11Z
+! Version: 202611300006
+! Last modified: 2026-11-30T00:06:17Z
 ! Layers: network,content,scriptlet
 ! Mode: aggressive
-! Rules: 117417
+! Rules: 117423
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -33731,7 +33731,7 @@ _prebid.js$script
 /no-adblock/*$script,stylesheet
 -120-600.
 -120_600_
--120x600-
+-120x600-$image,subdocument
 -120x600.
 -120x600_
 -160-600.
@@ -36176,6 +36176,7 @@ _800x80_
 ||amesgraduatel.xyz^$popup
 ||anamuel-careslie.com^$popup
 ||angege.com^$popup
+||animeapp.org^$popup
 ||animeloundry.com^$popup
 ||animemeat.com^$popup
 ||anmdr.link^$popup
@@ -37400,6 +37401,7 @@ _800x80_
 ||play-lg.com^$popup
 ||playafterdark.com^$popup
 ||playamopartners.com^$popup
+||playerhit.co^$popup
 ||playerswhisper.com^$popup
 ||playhere.win^$popup
 ||playrainbet.com^$popup
@@ -37809,6 +37811,7 @@ _800x80_
 ||thanosofcos5.com^$popup
 ||the-binary-trader.biz^$popup
 ||thebestgame2020.com^$popup
+||thebrowsergame.com^$popup
 ||thecarconnections.com^$popup
 ||theepsie.com^$popup
 ||theerrortool.com^$popup
@@ -92060,6 +92063,7 @@ imgbabes.com##div[style^="width:604px;"]
 interglot.com,sodapdf.com,stopmalvertising.com##div[style^="width:728px;"]
 ebay.com##div[title="ADVERTISEMENT"]
 metropcs.mobi##div[title="Advertisement"]
+zemail.me##div[wire\:name="ad-banner"]
 presearch.com##div[x-show*="_ad_click"]
 adblock-tester.com##embed[width="240"]
 staige.tv##fanpage-club-sponsor
@@ -115068,6 +115072,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||support.github.com/session/event
 ||support.github.com/session/user
 ||support.google.com/apis/logjourney
+||support.roku.com/api/1.0/uma
 ||svcs.ebay.com/ufeservice/v1/metrics
 ||swarm.video/stats/
 ||swasc.homedepot.com^$ping
@@ -116835,6 +116840,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 @@||maxmind.com^*/geoip2.js$domain=bandai-hobby.net|boostedboards.com|donorschoose.org|driftinnovation.com|fallout4.com|ibanez.com|instamed.com|metronews.ca|mtv.com.lb|runningheroes.com|tama.com|teslamotors.com
 @@||mbe.modelica.university/_next/static/*/pages/pageview.js$~third-party
 @@||mclo.gs/js/logview.js$~third-party
+@@||meowwolf.com/cdn-cgi/zaraz/s.js$script,~third-party
 @@||metrics.bangbros.com/tk.js$~third-party
 @@||mixpanel.com/public/$subdocument,domain=iframely.net
 @@||mlbstatic.com/mlb.com/adobe-analytics/$script,domain=mlb.com

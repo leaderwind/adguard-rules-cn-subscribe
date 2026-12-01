@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202611302121
-! Last modified: 2026-11-30T21:21:59Z
+! Version: 202612011050
+! Last modified: 2026-12-01T10:50:33Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47529
+! Rules: 47543
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -10107,7 +10107,6 @@ $script,redirect-rule=noopjs,domain=vidmoly.biz|vidmoly.me|vidmoly.net|vidmoly.t
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=noopjs,important,domain=kharisma-adzana.blogspot.com
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=mobinozer.com
 @@||cdn.games.mobinozer.com/shared/loader/advert.js
-@@||nulledteam.com/js/*/adsservice.js
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=amc.com
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=noopjs,important,domain=download.shareappscrack.com
 @@||techperiod.com/wp-content/cache/min/*/wp-content/themes/TechPeriod/js/ads-*.js
@@ -10282,7 +10281,6 @@ $script,redirect-rule=noopjs,domain=vidmoly.biz|vidmoly.me|vidmoly.net|vidmoly.t
 ||demolandia.net/downloads.html$replace=/if \(baitBlocked \|\| !adOk \|\| isIncognito \|\| isBrave\)/if(!1)/,document
 @@||sexcamdb.com/advert.js
 @@||techreviewpro.com^$generichide
-@@||nulledteam.com^$generichide
 ||googletagmanager.com/gtag/$domain=strikeout.nu
 @@||textfree.us^$generichide
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=firstonetv.net
@@ -12921,7 +12919,7 @@ $script,third-party,denyallow=ckeditor.com|fastly.net|statically.io|sharecast.ws
 ||jav123hd.com/wp-content/uploads/*ads*.mp4
 ||jav123hd.com/wp-content/uploads/Game2.mp4
 ||animewaku.com/up/img/webp/*.webp
-||goldtraders.or.th/api/Banner/
+||goldtraders.or.th/api/Banner^
 ||cdn.nanamovies.org/*.gif$domain=overmovies.com
 ||nanaplayer.net/ads/
 /wp-content/uploads/*.gif$domain=go-manga.com|doomovie-free.com|manga1688.com|series-888.com
@@ -13891,6 +13889,18 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com|zinchanmanga.com|yaoimangaonline.com|tututweak.app|mangaraw.ai|eromanga-show.com|hentai-one.com|hentaipaw.com|nukibooks.com|paipancon.com|jgvdata.com|youtubevanced.com|pandamtl.com|mangaplus.shueisha.tv|shueisharaw.tv
 ||linksconsole.com/ad-system/
 ||misc-api.feathermc.com/*/ads/ad_units?
+||ibradome.com/interstitial-ad.js^
+||gayxnow.com/static/js/config/relais.config.js
+||gayxnow.com/static/js/vxg-relais.js
+||gayxnow.com/live/api/?slot=
+||gayxnow.com/static/js/config/unite.config.js
+||gayxnow.com/static/js/vxg-socle.js
+||gayxnow.com/static/js/config/faphouse.config.min.js
+||gayxnow.com/static/js/vxg-fapcash.
+||gayxnow.com/static/js/vxg-cartes.min.js
+||gayxnow.com/static/js/config/cartes.config.min.js?v=25
+||polybuzz.ai/api/ad/
+||4gay.fans/wp-content/themes/4gay/img/ad
 ||milffuck.fun/fufulnup/surmi.js
 ||pimpbunny.com/js/popunder-inject.js
 ||smailpro.com/img/smailpro.com/banners/
@@ -24906,7 +24916,6 @@ cdn.braun634.com^$third-party
 ://sli.*/imp?s=$image
 ://uads.$third-party,xmlhttprequest
 ?adl=1*&id=$script,subdocument,~third-party
-?adspot_$domain=~sponichi.co.jp
 ?advertiser_id=$domain=~ads.pinterest.com
 ?cs=*&abt=0&red=1&sm=$third-party
 ?id=3&adl=3$subdocument,~third-party
@@ -25759,6 +25768,7 @@ _800x80_
 ||n91hg.com^$document
 ||nan0cns.com^$document
 ||navigatingnautical.xyz^$document
+||nekochat.cloud^$document
 ||nersionitsumpute.com^$document
 ||net.geo.opera.com^*utm_source=OFT$document
 ||newmytrp.com^$document
@@ -28566,6 +28576,7 @@ _800x80_
 ||naxadrug.com^$popup
 ||ndcomemunica.com^$popup
 ||nectsideaments.com^$popup
+||nekochat.cloud^$popup
 ||nemppa.com^$popup
 ||neptuntrack.com^$popup
 ||nersionitsumpute.com^$popup
@@ -41829,6 +41840,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.debugbear.com^$third-party
 ||cdn.drda.io/scripts/analytics/
 ||cdn.fonts.net/t/1.css?
+||cdn.gff.network/rum.js
 ||cdn.lr-hv-in.com/logger.min.js
 ||cdn.one.store/xdomain_cookie.html
 ||cdn.signalfx.com/o11y-gdi-rum/
@@ -45791,6 +45803,8 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||derwesten.de/stats/
 ||dforum.net/counter/
 ||epochtimes.de/epoch-mp/epoch_mp.min.js
+||erizun.suedostschweiz.ch/e/
+||erizun.suedostschweiz.ch/i/
 ||fotocommunity.de/track/
 ||fpoe.at/tracker/
 ||galaxus.com/_next/static/chunks/rum.$script

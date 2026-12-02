@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612011050
-! Last modified: 2026-12-01T10:50:33Z
+! Version: 202612020856
+! Last modified: 2026-12-02T08:56:56Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16915
+! Rules: 16919
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -5383,6 +5383,7 @@ meijutt.*/js/pcjs/
 ||jgwxs.com/images/sim.
 ||dalao.net/lunbo/lbgj.
 ||dalao.net/ggcj/ads.
+||qvpublish.com/imp.
 @@.adserver.$domain=litv.tv
 @@.com/adv/$domain=my.ctrip.com
 @@.gif#$domain=b168.net|cnprint.org|huhupan.com|tgfcer.com|wgun.net
@@ -6907,6 +6908,8 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div[id^="notice_modal"]
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div:has(> img[src$=".gif"])
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div.m0auto > div > div.grid + div > div:empty
+twmanga.com###dlsads
+twmanga.com###wfa-sticky-footer
 amj30.com##.amj-ad-slot
 map.baidu.com###message-center-panel:has(> span.message-ad-tag)
 comic18j-susu.com,jmcomic-zzz.one,18comic.vip##.web-right-float-button
@@ -7206,6 +7209,7 @@ hk.yahoo.com,tw.yahoo.com,news.yahoo.com##div[id^="sda-"]
 tw.news.yahoo.com##.YDC-Lead
 news.qq.com#?##content-right div[class]:has(> h1:contains(热门应用))
 nodeseek.com###nsk-right-panel-container > div.category-list + div:not([class])
+hk.yahoo.com,tw.yahoo.com##section[data-widget-id] > ul > li[class^="List"]:has(> div[class^="Px"] > div[id^="taboola-"])
 hk.yahoo.com,tw.yahoo.com##aside > div[id^="module-adgroup"]
 hk.yahoo.com,tw.yahoo.com##aside > div[id^="module-sponsoredad"]
 hk.yahoo.com,tw.yahoo.com###fullbleed > div[data-content="廣告"]
@@ -8585,6 +8589,7 @@ m.autohome.com.cn##.recommend-envelope
 m.autohome.com.cn##body > div[class]:first-child:not(.wrapper):not(.nav):not([id]):not([style])
 m.autohome.com.cn##body > section[class]:nth-child(4) > .assist
 m.autohome.com.cn##body > section[class]:nth-child(4) > .assist + i.icon-cross
+yahoo.com##div[class*="bg-Ad"]
 yahoo.com##div[data-content="廣告"]:not(#sda-MAST-iframe)
 iyf.tv##vg-player.ng-star-inserted > vg-pause-ads + div.caption.show > .inner
 m.xigua110.com##.ui-detail-info > div[style*="line-height:35px; text-align:center;"]
@@ -13874,7 +13879,6 @@ youku.com##div[class*="adDrawer"]
 ltn.com.tw##div[class*="adHeight"]
 52solution.com,imydl.com##div[class*="banner"]
 efu.com.cn##div[class*="banner-"]
-yahoo.com##div[class*="bg-Ad"]
 udn.com##div[class*="edn-ads"]
 sina.com.cn##div[class*="farmpop"]
 baidu.com##div[class*="fc-"][tplid]
@@ -15953,6 +15957,8 @@ template/m1938pc/ads/*.js
 /static/js/miniyyrtv-config.js
 @@||developer.apple.com$generichide
 18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group#.bot-per-times
+projectinfinity-x.com#@#[class$="ads-container"]
+play.google.com#@#a[href^="intent://"]
 cloud.189.cn#@#.ad-container
 hax.co.id#@#.ad-box
 hax.co.id#@#.ad-wrapper
@@ -16007,7 +16013,6 @@ fanyi.baidu.com##H1,H3,.intro-nav.clearfix,.intro-copyrigh,A.app-bar,.intro-copy
 cpu.baidu.com##A[href*='cpro.baidu.com']
 wk.baidu.com##.fc-ad-wrap
 wk.baidu.com##.middle-box-root
-tieba.baidu.com##.wake-app-btn
 tieba.baidu.com##.tbui_slideshow_slide
 tieba.baidu.com##.activity_head
 tieba.baidu.com##DIV[id^='aside-ad']
@@ -16204,7 +16209,6 @@ iplark.com##div.search-container > [style='display: block;']
 118pan.com##.card.mt-2:nth-child(2)
 m.autohome.com.cn##section > ol
 xxooo.cf###overlay
-play.google.com#@#a[href^="intent://"]
 www.3ppp.net##DIV.bottom_fixed
 apkpure.net,apkpure.com##DIV.js-ad-slot
 dongmanhuayuan.myheartsite.com##.card-body

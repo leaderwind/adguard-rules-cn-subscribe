@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612020856
-! Last modified: 2026-12-02T08:56:56Z
+! Version: 202612031128
+! Last modified: 2026-12-03T11:28:24Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47554
+! Rules: 47503
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -31,10 +31,8 @@
 ||ahejtw.onelink.me^$third-party
 ||xn--2ss830adjbqy7h.xn--fiqs8s^
 ||adbottw.net^$third-party
-||mdfsbn.com^$third-party
 ||soorbka.cn^$third-party
 ||adotone.com^$third-party
-||yitongfang.com^$third-party
 ||hnyishidengbao.com^$third-party
 ||cnzz.yifenghuyu.com^$third-party
 ||remehealth.net^$third-party
@@ -47,12 +45,10 @@
 ||dat1.jzjxmj.com^$third-party
 ||dns.chuzushijian.cn^$third-party
 ||j.sdqoi2d.com^$third-party
-||trenhdg.com^$third-party
 ||youqunjx.com^$third-party
 ||muxingkj.com^$third-party,image
 ||yeyemo4.com^$third-party,image
 ||tu2.taohuaimg.com^$third-party
-||mscs.svaeuzh.cn^$third-party
 ||luolitang.com^$third-party
 ||hlstlyy.com^$third-party
 ||ddgjjj.com^$third-party
@@ -61,7 +57,6 @@
 ||adserve.work^$third-party
 ||ce.wlaoc.cn^$third-party
 ||count.xxxssk.com^$third-party
-||rz261.cn^$third-party
 ||zhy333.com^$third-party
 ||daliantong.com.cn^$third-party
 ||hbzjht.com^$third-party
@@ -79,40 +74,29 @@
 ||jgstny.com^$third-party
 ||yijuxie.com^$third-party
 ||vip.ludu319.com^$third-party
-||jsckjqr.com^$third-party
-||jg1668.com^$third-party
 ||a.breaktime.com.tw^$third-party
 ||power.adhacker.online^$third-party
-||og.zyzjpx.cn^$third-party
 ||haoxxwang.com^$third-party
 ||a32a.com.cn^$third-party
 ||js.xz6d.com^$third-party
 ||26gg.bnq86.com^$third-party
 ||vip.min1319.com^$third-party
 ||m.91heima.cn^$third-party
-||m.nanyangqiaoxiang.cn^$third-party
-||m.m216j.cn^$third-party
 ||87uq.com^$third-party
-||tongbaimi.cn^$third-party
-||r528e.cn^$third-party
 ||m.ercos.cn^$third-party
 ||mgzjin.cn^$third-party
 ||192.151.218.66^$third-party
 ||23.224.89.2^$third-party
-||ofd.meng-an.cn^$third-party
 ||qienews.cn^$third-party
 ||pv.dakawm.cc^$third-party
-||zhongwangmy.cn^$third-party
 ||cwmlm.com^$third-party
 ||web.51fishplace.com^$third-party
-||m.qhxcdmfj.cn^$third-party
 ||156.233.32.123^$third-party
 ||1990tu.com^$third-party
 ||a.dlads.cn^$third-party
 ||chushoushijian.cn^$third-party
 ||u.xogu.cn^$third-party
 ||spl.ztvx8.com^$third-party
-||kolsh.cn^$third-party
 ||2cnjuh34jbman.com^$third-party
 ||zjgfq.com^$third-party
 207.148.44.179$network
@@ -6719,7 +6703,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||runative-syndicate.com^$popup
 ||9hito.com^$third-party
 ||expapi.pureapk.com/$third-party
-||insightjs.com^$all
 ||insightjs.org^$all
 89.127.233.127$network
 89.126.250.172$network
@@ -6739,7 +6722,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||hentheautumnca.org^$all
 ||waytogrow.com^$third-party
 ||brightline.tv^$third-party,xmlhttprequest,redirect-rule=noopjson
-||greekexternal.com^$popup
 ||emgthroposit.org^$all
 ||degreeeruptionpredator.com^$all
 ||go.mobisla.com^$third-party
@@ -6753,7 +6735,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||rvmessage.online^$third-party
 ||dzqxwy.com^$all
 ||ormatenqron.com^$all
-||pulse.neurostreamlink10.cfd^$all
 ||adeqmedia.com^$third-party
 ||lineare.net^$third-party
 ||profitablecpmratenetwork.com^$all
@@ -6770,7 +6751,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||hubapi.my.id^$third-party
 ||adv.red^$third-party
 ||lust-girls.com^$all
-||wizensbuphaga.sh^$all
 ||happyleafmotion.com^$all
 ||offer-extensions.com^$all
 ||frhiys.com^$all
@@ -6786,13 +6766,11 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||go.gsrv.dev^$all
 ||spolecznosci.net^$third-party
 ||apitiny.net^$third-party
-||kjfmvnuri.click^$all
 ||host69k.cfd^$all
 ||clladss.com^$all
 ||druggedrat.com^$all
 ||sv1291.space^$all
 ||crn77.com^$all
-||ejretpiytkcna.website^$all
 ||direct-specific.com
 ||sparrowcanned.com^$all
 ||dwlv.xyz^$popup
@@ -6825,16 +6803,11 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||cewmd.com^$third-party
 ||decibelads.com^$third-party
 ||stinafulltiukmep.org^$all
-||parcelconsists.com^$all
-||protect-myphone.com^$all
 107.148.45.21$network
 ||sosalkebab.com^$all
-||droplink.digital^$all
 198.23.198.110$network
 185.216.143.121$network
-||flaegrudad.com^$all
 ||cloudshielders.com^$all
-||tdcegypt.com^$all
 ||cractivator.com^$all
 ||update-macosx.com^$all
 ||nexx360.io^$third-party
@@ -6848,11 +6821,8 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||app.189tutors.com^$third-party
 ||edge.atmtd.com^$third-party
 ||plush-abuse.com^$all
-||obnoljac.com^$all
 ||zipup.click^$all
 ||cpmemes.cfd^$all
-||fileescd.cfd^$all
-||productdownload.pro^$all
 ||hrzn-nxt.com^$third-party
 ||tradehouse.media^$third-party
 ||catoixeam.click^$all
@@ -6874,27 +6844,18 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||st-n.ads*-adnow.com^$third-party
 ||newmedia.az^$third-party
 ||tds.favbet.partners^$popup
-||pbl3citto.com^$all
 ||jaya9.app/?af=$document
 ||pnwrs5xz.click^$all
 ||adtarget.biz^$third-party
 ||kdnvieos.my^$all
-||ufbcrgms.com^$all
 ||directone.xyz^$all
-||dramaticsalad.com^$all
 ||debridleech.com^$all
-||trckkkk.com^$all
-||loowhujoom.net^$all
 ||glugherg.net^$all
-||feckurteg.net^$all
 ||speedybytes.cfd^$all
 ||directsnap.click^$all
 ||land.izuchai.dance^$all
-||wobbly-birth.com^$all
 ||reachableads-av.*.amazonaws.com^
 ||movies-watch-time.club^$all
-||jhu8u9.pro^$all
-||fdolspwa.my^$all
 ||predictivadnetwork.com^$all
 ||tracking.pretrackings.com^$all
 ||eyewondermedia.com^$all
@@ -6907,10 +6868,7 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||injectshrslinkblog.com^$third-party
 185.149.120.173$network
 /^139\.45\.197\.2(4[0-9]|5[0-4]):/$network
-||lmj8i.pro^$all
-||ytru4.pro^$all
 ||get.stoplocker.com^$all
-||globalwoldsinc.com^$all
 157.90.183.248$network
 ||randomadsrv.com^$all
 ||crmentjg.com^$all
@@ -6920,7 +6878,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||wenoolgo.icu^$all
 ||s.pemsrv.com^$all
 ||primeleech.com^$all
-||malikiresids.com^$all
 ||anonads.net^$third-party
 ||dlmonitize.com^$all
 ||beyourxfriend.com^$all
@@ -6952,13 +6909,11 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||yieldtrk.com^$all
 ||antivi.xyz^$all
 ||myreqdcompany.com^$all
-||impresivedate.com^$all
 ||datingmeetnet.com^$all
 ||celxkpdir.com^$all
 ||gointhe.space^$third-party
 ||pornjustx.com^$third-party
 ||vlcdownloads.com^$all
-||theupgradedata.com^$all
 ||ckl.fbmedia-ckl.com^$all
 ||adsmatcher.com^$third-party
 ||uoutube.com^$all
@@ -6976,12 +6931,10 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||bluepartner.pl^$third-party
 ||selectmedia.asia^$third-party
 ||affiliate.klook.com^$third-party
-||hot-dating-here.life^$all
 ||idreamed.com^$all
 ||programattik.com^$third-party
 ||familialsimulation.com^$all
 ||clickcanoe.com^$all
-||viiadr.com^$all
 ||ads.sibernetworks.com^$third-party
 ||cloudads.tv^$third-party
 ||mbn-1.com^$third-party
@@ -7003,7 +6956,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||igniterads.com^$third-party
 ||impruads.com^$third-party
 ||gecko.me^$third-party
-||pressizer.net^$all
 ||se05.biz^$all
 ||celeb-trending.com^$all
 ||trustiseverything.de^$third-party
@@ -7014,7 +6966,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||t.visx.net^$third-party
 ||smartmnews.pro^$all
 ||rexpush.info^$third-party
-||elxont.com^$all
 ||adsparc.com^$third-party
 ||securecd-smnd.com^$all
 ||adsjumbo.com^$third-party
@@ -7039,7 +6990,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||trknex.com^$all
 ||slotscity.g2afse.com^$all
 ||quitzon.net^$all
-||movies-flix.club^$all
 ||centent.slreamplay.cc^$all
 ||clk.rtpdn*.com^$all
 ||admost-banner.b-cdn.net^$third-party
@@ -7051,7 +7001,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||vliplatform.com^$third-party
 ||1xsultan.com^$third-party
 ||ad.utop.ir^$third-party
-||roewnand.biz^$third-party
 ||z.cdn.adpool.bet^$all
 ||refpakrtsb.top^$all
 ||melredirnxt.top^$all
@@ -7062,14 +7011,12 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||adxxx.com^$third-party
 ||retdaz.fun^$all
 ||cryptoadvertising.net^$third-party
-||offclaydolon.com^$third-party
 ||engagedhits.com^$third-party
 ||sersh.com^$third-party
 ||adsmodern.com^$third-party
 ||yourdestinationlink.com^$all
 ||a.binpartner.com^$third-party
 ||paychat.fuse-cloud.com^$all
-||z8g0wlq5p0f6jg3k7eh2kyd58hjeskx0w9g5eu7q3m5hyq8l0xwofj3ap2nv.me^$third-party
 ||adcryp.to^$third-party
 ||bidio.pl^$third-party
 ||assets.newsmaxwidget.com^$third-party
@@ -7084,13 +7031,11 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||t.ajrkm.link^$third-party
 ||bestcontentcost.top^$third-party
 ||rotate5url.com^$third-party
-||smart-redirecting.com^$third-party
 ||1ts18.top^$all
 ||bangready.com^$third-party
 ||netnesspb.com^$third-party
 ||engine.partylemons.com^$third-party
 ||moviesflix4k.work^$third-party
-||movies-flix.club^$third-party
 ||s.zlink2.com^$all
 ||tk6if76q.ab1n.net^$all
 ||heauty-viesected.com^$all
@@ -7099,7 +7044,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||gotchosen.com^$third-party
 ||adtimaserver.vn^$third-party
 ||ads.123net.jp^$redirect=nooptext
-||gsecurecontent.com^$all
 ||helpful-web.com^$third-party
 ||zergnet.com^$script,third-party
 ||a.bestcontentitem.top^$third-party
@@ -7119,7 +7063,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||xml.bidiology.com^$all
 ||milk.supertool.stunnermedia.com^$third-party
 ||adtol.com^$third-party
-||poptival.com^$third-party
 ||viralltopics.com^$third-party
 ||adpia.vn^$third-party
 ||ad.pornimg.xyz^$third-party
@@ -7142,7 +7085,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||paripartner.com^$all
 ||black77854.com^$all
 ||boxpr.aiservice.vn^$third-party
-||targetpush.co.kr^$third-party
 ||a.bestcontenttool.top^$third-party
 ||start.parimatch.com^$popup
 ||nakedreel.com^$third-party
@@ -7152,7 +7094,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||suntcontent.se^$third-party
 ||go.ero-advertising.com^$document
 ||bebasads.com^$third-party
-||nuclearads.com^$third-party
 ||clipbongda.info^$third-party
 ||bitcoines.com^$third-party
 ||admarket.network^$third-party
@@ -7162,7 +7103,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||tibacta.com^$redirect=nooptext,important
 ||bulletprofit.com^$third-party
 ||voluumtlkrnarketing.com^$third-party
-||xxxc2c.org^$third-party
 ||z.cdn.braun634.com^$all
 ||adxadtracker.com^$third-party
 ||adword.ge^$third-party
@@ -7221,7 +7161,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||widgets.cryptopicture.com^$third-party
 ||richmediaads.com^$third-party
 ||teleriumads-*.netdna-ssl.com^$third-party
-||reportions.club^$third-party
 ||hitadsmedia.com^$third-party
 ||allcuteboys.com^$third-party
 ||adrino.pl^$third-party
@@ -7305,7 +7244,6 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||sexpennyauctions.com^$third-party
 ||strands.com^$third-party
 ||tapfiliate.com^$third-party
-||tizermedias.com^$third-party
 ||tubecontext.com^$third-party
 ||wrmcfyzl.com^$third-party
 ||www.fuze-hill*.xyz^$popup
@@ -7412,10 +7350,10 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 ||filecr.com/wp-content/plugins/deblocker/js/deblocker.js$replace=/adsSrc='[\s\S]*?';/adsSrc='';/
 @@||static.doubleclick.net/instream/ad_status.js$domain=drama-online.tv|deblocker.merkulov.design|jpopsingles.eu|ceneval.shop
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=deblocker.merkulov.design
-@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=parstv24.com|hdplayersystem.live|gplastra.co|ielts-isa.edu.vn|jipinsoft.com|highkeyfinance.com|trigonevo.com|nullpk.com|tkbsen.in|descargaseriestv.com|e-player-stream.app|animexin.vip|rabaty-booking.pl|camcam.cc|alttyab.net|shineads.org|topsporter.net|simulatormods.com|7xm.xyz|pornktubes.net|porhubvideo.com|xiaomifirmware.net|kayifamilytv.com|dr-farfar.com|gbfile.com|blog.miuiflash.com|freewebcart.com|hentaiseason.com|mimundodonghua.com|obutecodanet.ig.com.br|freegogpcgames.com|softwaretotal.net|ozabc.com|kopetnews.id|chimicamo.org|sampledrive.in|freeshib.biz|freecoursesites.com|infinityblogger.in|hulnews.top|routech.ro|jugomobile.com|hiseku.com|bithub.win|mytechroad.com|38.242.198.170|enrology.in|jojo-themes.net|freedidi.com|gezegenforum.com|eoydo.com|crunchyscan.fr|boainformacao.com.br|manyakan.com|moviessquad.com|dengeki-plusv2.xyz|bullfrag.com|epainfo.pl|ypojie.com|cinemakottaga.*|baominh.tech|sachiepvien.net|rucore.net|downloadcursos.org|jkmeng.cn|trgamestudio.com|audiobooks4soul.com|vfxdownload.net|electomania.es|captionsgram.co|scat.gold|techymedies.com|tutcourse.com|alilove.pl|sqlserveregitimleri.com|tokuvn.com|texture-packs.com|pcwarehub.com|pbarecap.ph|tinyppt.com|5.182.211.129|cyfostreams.com|htstreaming.com|routech.ro|freewebcart.com|shineads.in|watchmdh.to|ssf-co.com|downloadtutorials.net|win10.vn|legaartis.pl|legendary-rt-textures.xyz|globfone.com|blogging-techies.com|privatemoviez.*|behindzscene.net|magicgameworld.com|conhecimentolivre.net|downloadcursos.top|freecoursesite.com|persianhive.com|eductin.com|juegoscocinarpasteleria.org|blisseyhusband.in|cronachedellacampania.it|applexgen.com|desktophut.com|infofuge.com|pinsystem.co.uk|grafixfather.com|globalrph.com|cyberdefensemagazine.com|vectogravic.com|teknotaci.com|onlinecoursebay.com|scrapywar.com|worldpremiumware.online|godmods.com|nulljungle.com|filecr.com|fikiri.net|merkulov.design|cardiagn.com|nulleb.com|dr-farfar.com|netfuck.net|temi.pl|onlinefreecourse.net|themeslide.com|freewebcart.com|choq.fm|pentruea.com|software-on.com|tunovelaligera.com|open3dmodel.com|magesy.blog|magesy.pro|dr-farfar.com|fcportables.com|nsfw247.to|elrellano.com|tehnografi.com|myqqjd.com|filecr.com|usb-antivirus.com|kursors.lv|adibenha.com|tutorialsplanet.net|pelismart.com|tech-story.net|udemycoursesfree.me|livenewsnow.com|tokuvn.com|animeidhentai.com|dvdgayporn.com|dotadostube.com|taradinhos.com|dvdgayonline.com|hotxfans.com|iimanga.com|phanmemmaytinh.net|thecustomrom.com|bingotingo.com|smgplaza.com|stringreveals.com|38.242.199.52|igamemod.com|freepreset.net|gaymaletubes.*|apkmagic.com.ar|superembeds.com|animekhor.xyz|91.208.197.24|freegogpcgames.com|australianfrequentflyer.com.au|nullphpscript.com|gaypornhdfree.com|gocmod.com|techsmoon.com|comentariodetexto.com|myqqjd.com|windowslite.net|dvdporngay.com|karanpc.com|weadown.com|plc247.com|atikrost.com|torrentmac.net|freepornsex.net|allotech-dz.com|apkdelisi.net|an1me.nl|nurparatodos.com.ar|brasilsimulatormods.com|taodung.com|ipamod.com|francescopelliccia.it|fapdrop.com|azoranov.com|daotranslate.com|androjungle.com|filegajah.com|forplayx.ink|seriesperu.com|megafire.net|justpaste.top|whats-on-netflix.com|gplastra.com|kuponigo.com|step-tech.pl|uiiumovie.*|tavernadequadrinhos.com.br|teksnologi.com|anonyviet.com|suryaindosinga.co|cronachesalerno.it|porninblack.com|emptycode.in|tech5s.co|jadukit.com|7xm.xyz|serverbd247.com|cctvwiki.com|luciferdonghua.in|filmefarsi.com|pinsystem.co.uk|tuxnews.it|sonixgvn.net|techacode.com|azmath.info|geekering.com|daotranslate.com|tirumalatirupatiyatra.in|gamedrive.org|kisahdunia.com|mixrootmods.com|javindo.eu.org|filmisub.cc|snlookup.com|web1s.asia|vietnoiket.com|plc4me.com|qcscertification.com|ezaudiobookforsoul.com|apkdelisi.net|thepresetsroom.com|xerifetech.com|trancehost.com|djqunjab.in|tromcap.com|pandadevelopment.net|trigonevo.com|pcgameszone.com|drivers.plus|audiotools.blog|codec.kyiv.ua|jazbaat.in|okpeliz.com|sketchup.cgtips.org|aipebel.com|tuktukcinma.com|yomucomics.com|shorttrick.in|poplinks.sbs|cybermania.ws|asianboy.fans|freereadnovel.online|tojimangas.com|vercanalesdominicanos.com|filmyzones.com|gamer18.net|arabshentai.com|shemaleraw.com|asia2tv.com|medicalstudyzone.com|wemove-charity.org|arigl.online|mangacrab.org|cehennemstream.xyz|taurus.topmanhuas.org|manhwass.com|magicgameworld.com|mcxlive.org|arigl.com|hiraethtranslation.com|tv3monde.com|7vibelife.com|niganpro.com|trafficexwire.com|sezium.com|mtgphil.org|anikyuu.to|jobnoid.net
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=parstv24.com|hdplayersystem.live|gplastra.co|ielts-isa.edu.vn|jipinsoft.com|highkeyfinance.com|trigonevo.com|nullpk.com|tkbsen.in|descargaseriestv.com|e-player-stream.app|animexin.vip|rabaty-booking.pl|camcam.cc|alttyab.net|shineads.org|topsporter.net|simulatormods.com|7xm.xyz|pornktubes.net|porhubvideo.com|xiaomifirmware.net|kayifamilytv.com|dr-farfar.com|gbfile.com|blog.miuiflash.com|freewebcart.com|hentaiseason.com|mimundodonghua.com|obutecodanet.ig.com.br|freegogpcgames.com|softwaretotal.net|ozabc.com|kopetnews.id|chimicamo.org|sampledrive.in|freeshib.biz|freecoursesites.com|infinityblogger.in|hulnews.top|routech.ro|jugomobile.com|hiseku.com|bithub.win|mytechroad.com|38.242.198.170|enrology.in|jojo-themes.net|freedidi.com|gezegenforum.com|eoydo.com|crunchyscan.fr|boainformacao.com.br|manyakan.com|moviessquad.com|dengeki-plusv2.xyz|bullfrag.com|epainfo.pl|ypojie.com|cinemakottaga.*|baominh.tech|sachiepvien.net|rucore.net|downloadcursos.org|jkmeng.cn|trgamestudio.com|audiobooks4soul.com|vfxdownload.net|electomania.es|captionsgram.co|scat.gold|techymedies.com|tutcourse.com|alilove.pl|sqlserveregitimleri.com|tokuvn.com|texture-packs.com|pcwarehub.com|pbarecap.ph|tinyppt.com|5.182.211.129|cyfostreams.com|htstreaming.com|routech.ro|freewebcart.com|shineads.in|watchmdh.to|ssf-co.com|downloadtutorials.net|win10.vn|legaartis.pl|legendary-rt-textures.xyz|globfone.com|blogging-techies.com|privatemoviez.*|behindzscene.net|magicgameworld.com|conhecimentolivre.net|downloadcursos.top|freecoursesite.com|persianhive.com|eductin.com|juegoscocinarpasteleria.org|blisseyhusband.in|cronachedellacampania.it|applexgen.com|desktophut.com|infofuge.com|pinsystem.co.uk|grafixfather.com|globalrph.com|cyberdefensemagazine.com|vectogravic.com|teknotaci.com|onlinecoursebay.com|scrapywar.com|worldpremiumware.online|godmods.com|nulljungle.com|filecr.com|fikiri.net|merkulov.design|cardiagn.com|nulleb.com|dr-farfar.com|netfuck.net|temi.pl|onlinefreecourse.net|themeslide.com|freewebcart.com|choq.fm|pentruea.com|software-on.com|tunovelaligera.com|open3dmodel.com|magesy.blog|magesy.pro|dr-farfar.com|fcportables.com|nsfw247.to|elrellano.com|tehnografi.com|myqqjd.com|filecr.com|usb-antivirus.com|kursors.lv|adibenha.com|tutorialsplanet.net|pelismart.com|tech-story.net|udemycoursesfree.me|livenewsnow.com|tokuvn.com|animeidhentai.com|dvdgayporn.com|dotadostube.com|taradinhos.com|dvdgayonline.com|hotxfans.com|iimanga.com|thecustomrom.com|bingotingo.com|smgplaza.com|stringreveals.com|38.242.199.52|igamemod.com|freepreset.net|gaymaletubes.*|apkmagic.com.ar|superembeds.com|animekhor.xyz|91.208.197.24|freegogpcgames.com|australianfrequentflyer.com.au|nullphpscript.com|gaypornhdfree.com|gocmod.com|techsmoon.com|comentariodetexto.com|myqqjd.com|windowslite.net|dvdporngay.com|karanpc.com|weadown.com|plc247.com|atikrost.com|torrentmac.net|freepornsex.net|allotech-dz.com|apkdelisi.net|an1me.nl|nurparatodos.com.ar|brasilsimulatormods.com|taodung.com|ipamod.com|francescopelliccia.it|fapdrop.com|azoranov.com|daotranslate.com|androjungle.com|filegajah.com|forplayx.ink|seriesperu.com|megafire.net|justpaste.top|whats-on-netflix.com|gplastra.com|kuponigo.com|step-tech.pl|uiiumovie.*|tavernadequadrinhos.com.br|teksnologi.com|anonyviet.com|suryaindosinga.co|cronachesalerno.it|porninblack.com|emptycode.in|tech5s.co|jadukit.com|7xm.xyz|serverbd247.com|cctvwiki.com|luciferdonghua.in|filmefarsi.com|pinsystem.co.uk|tuxnews.it|sonixgvn.net|techacode.com|azmath.info|geekering.com|daotranslate.com|tirumalatirupatiyatra.in|gamedrive.org|kisahdunia.com|mixrootmods.com|javindo.eu.org|filmisub.cc|snlookup.com|web1s.asia|vietnoiket.com|plc4me.com|qcscertification.com|ezaudiobookforsoul.com|apkdelisi.net|thepresetsroom.com|xerifetech.com|trancehost.com|djqunjab.in|tromcap.com|pandadevelopment.net|trigonevo.com|pcgameszone.com|drivers.plus|audiotools.blog|codec.kyiv.ua|jazbaat.in|okpeliz.com|sketchup.cgtips.org|aipebel.com|tuktukcinma.com|yomucomics.com|shorttrick.in|poplinks.sbs|cybermania.ws|asianboy.fans|freereadnovel.online|tojimangas.com|vercanalesdominicanos.com|filmyzones.com|gamer18.net|arabshentai.com|shemaleraw.com|asia2tv.com|medicalstudyzone.com|wemove-charity.org|arigl.online|mangacrab.org|cehennemstream.xyz|taurus.topmanhuas.org|manhwass.com|magicgameworld.com|mcxlive.org|arigl.com|hiraethtranslation.com|tv3monde.com|7vibelife.com|niganpro.com|trafficexwire.com|sezium.com|mtgphil.org|anikyuu.to|jobnoid.net
 @@||tpc.googlesyndication.com/pagead/js/adsbygoogle.js$domain=sportshub.to
 @@||static.doubleclick.net/instream/ad_status.js$domain=drama-online.tv|jpopsingles.eu|nullpk.com|tkbsen.in|alttyab.net|shineads.org|justpaste.top|whats-on-netflix.com|shineads.org|gplastra.com|kuponigo.com|step-tech.pl|nulleb.com|thecustomrom.com|anonyviet.com|jadukit.com|serverbd247.com|emptycode.in|techacode.com|azmath.info|gamedrive.org|kisahdunia.com|mixrootmods.com|javindo.eu.org|filmisub.cc|plc4me.com|ezaudiobookforsoul.com|apkdelisi.net|pcgameszone.com|drivers.plus|sketchup.cgtips.org|yomucomics.com|gaypornhot.com|cybermania.ws|asianboy.fans|freereadnovel.online|vercanalesdominicanos.com|filmyzones.com|gamer18.net|arabshentai.com|asia2tv.com|medicalstudyzone.com|wemove-charity.org|taurus.topmanhuas.org|bluedollar.net|magicgameworld.com|hanopatch4u.com|arigl.com|netfuck.net|7vibelife.com|3dzip.info|scriptsrbx.com|anikyuu.to
-@@||googleads.g.doubleclick.net/pagead/id$domain=gbfile.com|blog.miuiflash.com|freewebcart.com|hentaiseason.com|mimundodonghua.com|obutecodanet.ig.com.br|freegogpcgames.com|softwaretotal.net|ozabc.com|kopetnews.id|chimicamo.org|sampledrive.in|freeshib.biz|freecoursesites.com|infinityblogger.in|hulnews.top|routech.ro|jugomobile.com|hiseku.com|bithub.win|mytechroad.com|38.242.198.170|enrology.in|jojo-themes.net|freedidi.com|gezegenforum.com|eoydo.com|crunchyscan.fr|boainformacao.com.br|manyakan.com|moviessquad.com|dengeki-plusv2.xyz|bullfrag.com|epainfo.pl|ypojie.com|cinemakottaga.*|baominh.tech|sachiepvien.net|rucore.net|downloadcursos.org|jkmeng.cn|trgamestudio.com|audiobooks4soul.com|vfxdownload.net|electomania.es|captionsgram.com|scat.gold|techymedies.com|tutcourse.com|alilove.pl|sqlserveregitimleri.com|tokuvn.com|texture-packs.com|pcwarehub.com|pbarecap.ph|tinyppt.com|5.182.211.129|cyfostreams.com|htstreaming.com|routech.ro|freewebcart.com|shineads.in|watchmdh.to|ssf-co.com|downloadtutorials.net|win10.vn|legaartis.pl|legendary-rt-textures.xyz|globfone.com|blogging-techies.com|privatemoviez.*|conhecimentolivre.net|downloadcursos.top|persianhive.com|eductin.com|cronachedellacampania.it|applexgen.com|desktophut.com|pinsystem.co.uk|grafixfather.com|globalrph.com|cyberdefensemagazine.com|vectogravic.com|teknotaci.com|onlinecoursebay.com|scrapywar.com|worldpremiumware.online|godmods.com|nulljungle.com|filecr.com|merkulov.design|cardiagn.com|nulleb.com|filecr.com|temi.pl|sudya-dredd.ru|tech-story.net|udemycoursesfree.me|livenewsnow.com|tokuvn.com|animeidhentai.com|dvdgayporn.com|dotadostube.com|taradinhos.com|dvdgayonline.com|hotxfans.com|iimanga.com|phanmemmaytinh.net|bingotingo.com|freepreset.net|superembeds.com|animekhor.xyz|nullphpscript.com|gocmod.com|techsmoon.com|comentariodetexto.com|myqqjd.com|windowslite.net|dvdporngay.com|karanpc.com|weadown.com|apkdelisi.net|an1me.nl|nurparatodos.com.ar|brasilsimulatormods.com|taodung.com|ipamod.com|francescopelliccia.it|fapdrop.com|azoranov.com|daotranslate.com|androjungle.com|filegajah.com|seriesperu.com|megafire.net|justpaste.top|whats-on-netflix.com|shineads.org|gplastra.com|kuponigo.com|step-tech.pl|thecustomrom.com|plc247.com|uiiumovie.*|tavernadequadrinhos.com.br|teksnologi.com|cronachesalerno.it|porninblack.com|emptycode.in|tech5s.co|jadukit.com|7xm.xyz|serverbd247.com|cctvwiki.com|luciferdonghua.in|filmefarsi.com|pinsystem.co.uk|tuxnews.it|sonixgvn.net|daotranslate.com|kisahdunia.com|mixrootmods.com|javindo.eu.org|snlookup.com|vietnoiket.com|plc4me.com|qcscertification.com|ezaudiobookforsoul.com|apkdelisi.net|tromcap.com|trigonevo.com|drivers.plus|tuktukcinma.com|hanopatch4u.com|trafficexwire.com|sezium.com|mtgphil.org
+@@||googleads.g.doubleclick.net/pagead/id$domain=gbfile.com|blog.miuiflash.com|freewebcart.com|hentaiseason.com|mimundodonghua.com|obutecodanet.ig.com.br|freegogpcgames.com|softwaretotal.net|ozabc.com|kopetnews.id|chimicamo.org|sampledrive.in|freeshib.biz|freecoursesites.com|infinityblogger.in|hulnews.top|routech.ro|jugomobile.com|hiseku.com|bithub.win|mytechroad.com|38.242.198.170|enrology.in|jojo-themes.net|freedidi.com|gezegenforum.com|eoydo.com|crunchyscan.fr|boainformacao.com.br|manyakan.com|moviessquad.com|dengeki-plusv2.xyz|bullfrag.com|epainfo.pl|ypojie.com|cinemakottaga.*|baominh.tech|sachiepvien.net|rucore.net|downloadcursos.org|jkmeng.cn|trgamestudio.com|audiobooks4soul.com|vfxdownload.net|electomania.es|captionsgram.com|scat.gold|techymedies.com|tutcourse.com|alilove.pl|sqlserveregitimleri.com|tokuvn.com|texture-packs.com|pcwarehub.com|pbarecap.ph|tinyppt.com|5.182.211.129|cyfostreams.com|htstreaming.com|routech.ro|freewebcart.com|shineads.in|watchmdh.to|ssf-co.com|downloadtutorials.net|win10.vn|legaartis.pl|legendary-rt-textures.xyz|globfone.com|blogging-techies.com|privatemoviez.*|conhecimentolivre.net|downloadcursos.top|persianhive.com|eductin.com|cronachedellacampania.it|applexgen.com|desktophut.com|pinsystem.co.uk|grafixfather.com|globalrph.com|cyberdefensemagazine.com|vectogravic.com|teknotaci.com|onlinecoursebay.com|scrapywar.com|worldpremiumware.online|godmods.com|nulljungle.com|filecr.com|merkulov.design|cardiagn.com|nulleb.com|filecr.com|temi.pl|sudya-dredd.ru|tech-story.net|udemycoursesfree.me|livenewsnow.com|tokuvn.com|animeidhentai.com|dvdgayporn.com|dotadostube.com|taradinhos.com|dvdgayonline.com|hotxfans.com|iimanga.com|bingotingo.com|freepreset.net|superembeds.com|animekhor.xyz|nullphpscript.com|gocmod.com|techsmoon.com|comentariodetexto.com|myqqjd.com|windowslite.net|dvdporngay.com|karanpc.com|weadown.com|apkdelisi.net|an1me.nl|nurparatodos.com.ar|brasilsimulatormods.com|taodung.com|ipamod.com|francescopelliccia.it|fapdrop.com|azoranov.com|daotranslate.com|androjungle.com|filegajah.com|seriesperu.com|megafire.net|justpaste.top|whats-on-netflix.com|shineads.org|gplastra.com|kuponigo.com|step-tech.pl|thecustomrom.com|plc247.com|uiiumovie.*|tavernadequadrinhos.com.br|teksnologi.com|cronachesalerno.it|porninblack.com|emptycode.in|tech5s.co|jadukit.com|7xm.xyz|serverbd247.com|cctvwiki.com|luciferdonghua.in|filmefarsi.com|pinsystem.co.uk|tuxnews.it|sonixgvn.net|daotranslate.com|kisahdunia.com|mixrootmods.com|javindo.eu.org|snlookup.com|vietnoiket.com|plc4me.com|qcscertification.com|ezaudiobookforsoul.com|apkdelisi.net|tromcap.com|trigonevo.com|drivers.plus|tuktukcinma.com|hanopatch4u.com|trafficexwire.com|sezium.com|mtgphil.org
 @@||forums.rusmedserv.com/ad_show.js
 @@||tv3monde.com^$generichide
 @@||aipebel.com^$generichide
@@ -7635,6 +7573,7 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 ||claimfey.com/cryptonews/wp-content/uploads/bqanwcfp.js
 @@||static.trafficjunky.com/ab/ads_test.js$domain=bztube.com|hotovs.com|insuredhome.org|nudegista.com|pornluck.com|vidd.se|redtube.*|youpornru.com|tube8.com|tube8.es|tube8.fr|tube8.net|pornhub.com|pornhub.org|pornhub.net
 @@://www.exoclick.com/ads.js|
+@@||suikora.com^$generichide
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=iwanttfc.com
 @@||watchnow7.space^$generichide
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=watchnow7.space
@@ -7729,7 +7668,7 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=1shortlink.com
 ||app.diagnoseo.com/tools/common-js/dsn.js
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=adslink.pw
-/^https:\/\/intercelestial\.com\/[a-z0-9]{10,14}\/[a-z0-9._-]+\.js(\?.*)?$/$script,domain=intercelestial.com
+/^https:\/\/intercelestial\.com\/[a-z0-9]{10,14}\/(?:[a-z0-9._-]+\/)*[a-z0-9._-]+(\?.*)?$/$script,domain=intercelestial.com
 ||youtubetoolkit.com/js/adblock-
 ||jwpcdn.com/player/*/googima.js$redirect=noopjs,domain=weekendletters.store
 @@||jwpcdn.com/player/*/googima.js$domain=weekendletters.store|xcandid.vip|xcandid.top
@@ -7797,7 +7736,7 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 @@||gsmfile2025.blogspot.com^$generichide
 @@||xdownloaderz.com^$generichide
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=firestream.to
-||leeapk.com/wp-content/plugins/leeapk-adblock-detector/
+@@||pagead2.googlesyndication.com/pagead/imgad/1x1.png$domain=leeapk.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=leeapk.com
 @@||leeapk.com^$generichide
 @@||googleads.g.doubleclick.net/pagead/id?r=$domain=leeapk.com
@@ -12939,6 +12878,7 @@ $script,third-party,denyallow=ckeditor.com|fastly.net|statically.io|sharecast.ws
 ||schedule.hunter-news.com^$media,redirect=noopmp3-0.1s,domain=blackboxsys.net
 ||onlineprostream.com^$media,redirect=noopmp3-0.1s,domain=blackboxsys.net
 ||dedbit.com/ads/*.gif
+||i-loadzone.com/wp-admin/admin-ajax.php?action=ilz_ads_manager_
 ||img.pali.media/palithai_img/
 .gif$domain=manga168.net
 ||avkuy.com/wp-content/uploads/*/*.webp
@@ -13725,7 +13665,7 @@ http://www.ads.$third-party
 ||html-load.com^$important,domain=j-cast.com|picksandparlays.net|ranking.net|minkou.jp|aucfree.com|motor-talk.de|373news.com|northantstelegraph.co.uk|tavovaikas.lt|agriculture.com|travelandleisure.com|learnreligions.com|verywellhealth.com|statecollege.com|dayspedia.com|aussieaudiomart.com|ukaudiomart.com|usaudiomart.com|canuckaudiomart.com|thestreet.com|kurashiru.com|micechat.com|seriouseats.com|followfollow.com|financialpost.com|vancouversun.com|driving.ca|theprovince.com|calgaryherald.com|edmontonsun.com|athlonsports.com|leaderpost.com|thestarphoenix.com|parade.com|elnacional.cat|livescience.com|saikyo-jump.com|torontosun.com|robbreport.com|thelayoff.com|preventionrd.com|meteo60.fr|cybertruckownersclub.com|jlwranglerforums.com|yorkshirepost.co.uk|ontariofarmer.com|all-nationz.com|broncosportforum.com|deltiasgaming.com|taycanforum.com|urbandictionary.com|lfpress.com|4runner6g.com|f150gen14.com|mavericktruckclub.com|tacoma4g.com|game8.jp|windowscentral.com|tomshardware.com|androidcentral.com|avnetwork.com|bikeperfect.com|cinemablend.com|countrylife.co.uk|creativebloq.com|cyclingnews.com|cyclingweekly.com|decanter.com|digitalcameraworld.com|discover.futureplc.com|fitandwell.com|fourfourtwo.com|gamesradar.com|golfmonthly.com|guitarworld.com|homebuilding.co.uk|homesandgardens.com|idealhome.co.uk|imore.com|itpro.com|kiplinger.com|laptopmag.com|livescience.com|livingetc.com|loudersound.com|marieclaire.co.uk|marieclaire.com|moneyweek.com|pcgamer.com|space.com|t3.com|techradar.com|theweek.com|tomsguide.com|tvtechnology.com|wallpaper.com|whathifi.com|whattowatch.com|whowhatwear.com|womanandhome.com|wielerflits.nl|advnture.com|weeronline.nl|fufuskitchen.com|gamebanana.com|jikayosha.jp|gentosha-go.com|gearjunkie.com|artnews.com|trucs-et-astuces.co|pakkotoisto.com|walesonline.co.uk|przegladsportowy.onet.pl|techwiser.com|gamingbible.com|manchestereveningnews.co.uk|footballchannel.jp|netvasco.com.br|people.com|keizai.biz|chamsko.pl|gamejksokuhou.com|echo24.de|reverso.net|thenation.com
 /ybar/mail.yahoo.com/*adshield*$domain=mail.yahoo.com
 ||html-load.com^$script,important,domain=oricon.co.jp|doviz.com|boardingarea.com|welt.de|sourceforge.net|omnicalculator.com|divinedaolibrary.com|computerbild.de|deadline.com|nouvelobs.com|hollywoodreporter.com|variety.com|billboard.com|rollingstone.com|dnevnik.hr|akinator.com|helpdeskgeek.com|indiewire.com|wwd.com|sportico.com|exceljet.net|perezhilton.com|fossbytes.com|newatlas.com|songfacts.com|slideshare.net|nextchessmove.com|usaudiomart.com|toyokeizai.net|autobild.de|infinityfree.com|kuruma-news.jp|liveandletsfly.com|learnmetrics.com|tablefortwoblog.com|laurenslatest.com|jamjarkitchen.com|dinneratthezoo.com|cafedelites.com|julieseatsandtreats.com|chelseasmessyapron.com|dinnersdishesanddesserts.com|bunsinmyoven.com|realhousemoms.com|crayonsandcravings.com|bakeplaysmile.com|iambaker.net|thesoccermomblog.com|savvysavingcouple.net|bestfriendsforfrosting.com|thegunnysack.com|gonnawantseconds.com|redcurrantbakery.com|bab.la|dictionary.cambridge.org|oxfordlearnersdictionaries.com|homesicktexan.com|tipsandtricksjapan.com|andrewzimmern.com|collinsdictionary.com|mamastar.jp|seriouseats.com|liquor.com|simplyrecipes.com|thespruceeats.com|eatingwell.com|marthastewart.com|thoughtco.com|lifewire.com|ldoceonline.com|treehugger.com|myrecipes.com|lerobert.com|sussexexpress.co.uk|edinburghnews.scotsman.com|lejdd.fr|tips-and-tricks.co|foodandwine.com|thetruthaboutcars.com|dexerto.com|happyinshape.com|wort-suchen.de|woxikon.de|ukaudiomart.com|wielerrevue.nl|zeilen.nl|chloeting.com|nationalpost.com|fansided.com|dict.cc|onceuponachef.com|twopeasandtheirpod.com|bz-berlin.de|myhomebook.de|fitbook.de|techbook.de|travelbook.de|pons.com|inverse.com|windsorstar.com|canuckaudiomart.com|watchdocumentaries.com|manchesterworld.uk|9gag.com|egitim.net.tr|petbook.de|natalie.mu|crosswordsolver.com|merinfo.se|trafficnews.jp|otonanswer.jp|egolf.jp|scribd.com|calculatorsoup.com|hk01.com|itavisen.no|magmix.jp|edmontonjournal.com|urldecoder.org|base64decode.org|programme-tv.net|aussieaudiomart.com|girlschannel.net|montrealgazette.com|nemzetisport.hu|mrexcel.com|vague.style|thingiverse.com|alfalfalfa.com|pcgamebenchmark.com|skinmc.net|followfollow.com|oeffnungszeitenbuch.de|geo.fr|financialpost.com|canada.com|vancouversun.com|driving.ca|canoe.com|theprovince.com|calgaryherald.com|edmontonsun.com|athlonsports.com|thestarphoenix.com|leaderpost.com|tj.news|parade.com|elnacional.cat|livescience.com|buchstaben.com|torontosun.com|milestomemories.com|km77.com|vibe.com|goldderby.com|robbreport.com|hollywoodlife.com|gerbeaud.com|nationalreview.com|calgarysun.com|ottawacitizen.com|ottawasun.com|willyweather.com.au|urbandictionary.com|pcgamer.com|adrenaline.com.br|cybertruckownersclub.com|jlwranglerforums.com|upstyledaily.com|euronews.com|yorkshirepost.co.uk|247wallst.com|all-nationz.com|macheforum.com|broncosportforum.com|deltiasgaming.com|taycanforum.com|tvtv.us|automobile-catalog.com|index.hr|travelnoire.com|sunderlandecho.com|northernirelandworld.com|newcastleworld.com|majorleaguepickleball.co|blavity.com|afrotech.com|tipsandtrickskorea.com|cracked.com|cheezburger.com|fandom.com|pakkotoisto.com|portsmouth.co.uk|wargamer.com|pcgamesn.com|pockettactics.com|befa.lt|oraridiapertura24.it|hbrfrance.fr|football-ukraine.com|resultadostris.com|melaterevancha.com|higherorlowergame.com|cotemaison.fr|wordshake.com|motorsport.com|willyweather.com|hochi.news|glianec.com|windowscentral.com|tomshardware.com|motorbikecatalog.com|voici.fr|daily.co.jp|gamewith.jp|kurashiru.com|capital.fr|trilltrill.jp|mopo.de|tbsradio.jp|cardcluster.com|weerplaza.nl|gamebanana.com|macanevowners.com|tunebat.com|notebookcheck.com|notebookcheck.net|notebookcheck.org|notebookcheck.biz|notebookcheck.it|notebookcheck.nl|notebookcheck.pl|notebookcheck.info|notebookcheck-ru.com|notebookcheck-tr.com|notebookcheck.se|notebookcheck-cn.com|notebookcheck-hu.com|onlineradiobox.com|lasisa.net|yorkshireeveningpost.co.uk|bike-news.jp|merkmal-biz.jp|onemileatatime.com|hna.de|f150lightningforum.com|nikkansports.com|gry-online.pl|saita-puls.com|coachweb.com|myinstants.com|zekamashi.net|looopings.nl|getnews.jp|manchestereveningnews.co.uk|netvasco.com.br|okuyami-information.com|thenation.com
-||html-load.com^$script,important,domain=gazeta.pl|edziecko.pl|sport.pl|moto.pl|plotek.pl|tibiopedia.pl|makeitmeme.com|minecraftskins.com|satkurier.pl|freemcserver.net|tvtechnology.com|theweek.com|laptopmag.com|aternos.org|shinden.pl|androidauthority.com|lifeintheuktestweb.co.uk|chamsko.pl|wykop.pl
+||html-load.com^$script,important,domain=gazeta.pl|edziecko.pl|sport.pl|moto.pl|plotek.pl|tibiopedia.pl|makeitmeme.com|minecraftskins.com|satkurier.pl|freemcserver.net|tvtechnology.com|theweek.com|laptopmag.com|aternos.org|shinden.pl|androidauthority.com|lifeintheuktestweb.co.uk|chamsko.pl|wykop.pl|infinitybuilds.gg
 ||page-kit.io^$domain=minecraftskins.com|bloxd.io
 ||dexerto.com^$referrerpolicy=origin
 ||dexerto.com/_next/static/chunks/*.js$script,replace=/dblock:\{enabled:\{dexerto:\{en:!0/dblock:{enabled:{dexerto:{en:!1/
@@ -13761,6 +13701,7 @@ $document,replace=/<script(?: data-cfasync="false")?(?: nowprocket)?(?: type="[a
 ||html-load.com^$script,xmlhttprequest,domain=astrozop.com|criczop.com|feedzop.com|gamezop.io|gamezop.com|quizzop.com|umogames.com
 ||html-load.com^$script,xmlhttprequest,domain=buienalarm.nl|buienalarm.nl|meteoradar.co.uk|meteox.com|niederschlagsradar.de|sat24.com|weerslag.nl|weerplaza.nl|buienalarm.be
 ||html-load.com^$script,xmlhttprequest,domain=fmradiofree.com|internetradio-horen.de|radio-norge.org|radio-danmark.dk|radio-hrvatska.com|radio-australia.org|radio-osterreich.at
+||infinitybuilds.gg/*/*/sdk.js
 ||html-load.com^$script,domain=weatherzone.com
 ||ash.automobile-catalog.com/app.js
 /adblock.js$domain=anisnatch.top|anisnatch.to
@@ -13891,7 +13832,9 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com|zinchanmanga.com|yaoimangaonline.com|tututweak.app|mangaraw.ai|eromanga-show.com|hentai-one.com|hentaipaw.com|nukibooks.com|paipancon.com|jgvdata.com|youtubevanced.com|pandamtl.com|mangaplus.shueisha.tv|shueisharaw.tv
 ||linksconsole.com/ad-system/
 ||misc-api.feathermc.com/*/ads/ad_units?
+||portwatch-vi.xyz/assets/js/sponsor.js
 ||stuff.co.nz/api/ads/
+||static.filecrypt.to/images/*.mp4
 ||gayforfans.com/ac.js
 ||chinagadgetsreviews.com/wp-content/themes/cgr-cups/assets/ads.js
 ||ibradome.com/interstitial-ad.js^
@@ -20092,13 +20035,13 @@ $csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: www.googletagma
 @@||filmmakinesi.to^$stealth=ip
 @@||bysejikuar.com/$subdocument,stealth=referrer
 @@||click/checklist/*.m3u8$stealth=referrer,domain=inat-tv.org|inattv.co
-@@||t24yedekyayin36.xyz/*.jpg$stealth=referrer,domain=taraftarium24bjk33.com
+@@||t24yedekyayin36.xyz/*.jpg$stealth=referrer,domain=taraftarium24bjk34.com
 @@||amz-ch.desu.pics/ch/storage/$image,stealth=referrer
 @@||img-reserve.reimg2.org/images/$stealth=referrer
 @@.dat|$xmlhttprequest,stealth=referrer,domain=bingebang.st
 @@||log.rlsbb.in^$stealth=ip
 @@||log.rlsbb.to^$stealth=ip
-@@||speedwebgo.com^$stealth=referrer,domain=blacktoon511.com
+@@||speedwebgo.com^$stealth=referrer,domain=blacktoon512.com
 @@||toho-one.com^$stealth=referrer,domain=toho-one.com
 @@/embed/tv/*$subdocument,stealth=referrer,domain=player.unlimitedfiles.xyz
 @@||alibabacdn.net/?id=video/*.mp4^$stealth=referrer
@@ -22365,7 +22308,6 @@ iview.abc.net.au/programs$replace=/("type"\:"preroll")[\s\S]*("type")/"type"/
 vkcdnservice.appspot.com^$third-party
 ||vkcdnservice.com^$third-party
 ||archer0*.tk:*/
-||vuryua.ru^$third-party
 $websocket,domain=300mbfilms.io|lib.rus.ec
 /cdn-cgi/pe/bag2?r[]=*eth-pocket.de
 ||mepirtedic.com^$third-party
@@ -22380,13 +22322,11 @@ $websocket,domain=300mbfilms.io|lib.rus.ec
 ||coinpirate.cf^$third-party
 ||coinpot.co^$third-party
 ||crypto-loot.com^$third-party
-||hashing.win^$third-party
 ||hemnes.win^$third-party
 ||jscdndel.com^$third-party
 ||jsecoin.com^$third-party
 ||kinohabr.net/*.php?id=*&type=
 ||minemytraffic.com^$third-party
-||offerreality.com^$third-party
 ||papoto.com^$third-party
 ||party-vqgdyvoycc.now.sh^$third-party
 ||pertholin.com^$third-party
@@ -22395,10 +22335,8 @@ $websocket,domain=300mbfilms.io|lib.rus.ec
 ||rocks.io^$third-party
 ||s3.amazonaws.com/imgint/aaz.js
 ||serie-vostfr.com^$third-party
-||smartoffer.site^$third-party
 ||traffic.tc-clicks.com^$third-party
 ||tulip18.com^$third-party
-||webmine.cz^$third-party
 ||wtm.monitoringservice.co^$third-party
 ||freecontent.date
 ||freecontent.stream
@@ -27777,6 +27715,7 @@ _800x80_
 ||cdnquality.com^$popup
 ||cdntechone.com^$popup
 ||celeritascdn.com^$popup
+||celestialtechdev.surf^$popup
 ||ceremonioustakeintoaccountcustomer.com^$popup
 ||chaintopdom.nl^$popup
 ||chalkplayground.co^$popup
@@ -29177,6 +29116,7 @@ _800x80_
 ||tatrck.com^$popup
 ||tbeiu658gftk.com^$popup
 ||tcare.today^$popup
+||tcliktrc.online^$popup
 ||techiteration.com^$popup
 ||techreviewtech.com^$popup
 ||tegleebs.com^$popup
@@ -31263,6 +31203,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||indiatimes.com/lgads_
 ||indiatimes.com/manageads/
 ||indiatimes.com/toiads_
+||infinitybuilds.gg/s/pcyy/sdk.js
 ||infobetting.com/bookmaker/
 ||instagram.com/api/v1/injected_story_units/
 ||intersc.igaming-service.io^$domain=hltv.org
@@ -31402,6 +31343,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||omegascans.org/spicybox-ad.mp4
 ||onlineshopping.co.za/expop/
 ||openalternative.co^*/ads/
+||openapk.net/assets/affiliate-units.js
 ||openapk.net/include/affiliate-units.js
 ||opencart.com/application/view/image/banner/
 ||openstack.org/api/public/v1/sponsored-projects?
@@ -31542,6 +31484,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||star-history.com/assets/sponsors/
 ||stardb.gg/lootbar_v2.png
 ||startpage.com^*/afs/
+||startuphub.ai/api/ads/
 ||startuphub.ai/api/promotions
 ||static.fastpic.org^$subdocument
 ||steamanalyst.com/steeem/delivery/
@@ -33164,7 +33107,6 @@ $popup,third-party,domain=hentai2read.com|porn-tube-club.com
 ||ts166.net^$third-party
 ||banner.*.tccapis.com^
 ||cdn-adn-*.rayjump.com^
-||postut.cn^$third-party
 ||adplex.co.kr^$third-party
 ||deliveryengine.adswizz.com
 ||tnkfactory.com^$third-party
@@ -33178,7 +33120,6 @@ $popup,third-party,domain=hentai2read.com|porn-tube-club.com
 ||jssdk.rayjump.com^$third-party
 ||adtheorent.com^$third-party
 ||api.cloudmobi.net
-||tongqing2015.com^$third-party
 ||adserver.*.yahoodns.net^
 ||config.appjolt.com
 ://o0e.ru^$third-party
@@ -33202,7 +33143,6 @@ $popup,third-party,domain=hentai2read.com|porn-tube-club.com
 ||tapstat.ru^$third-party
 ||track.cpatool.net^$popup,third-party
 ||vidout.net^$third-party
-||yuhuads.com^$third-party
 ||deloton.com$popup,important
 ||oclasrv.com$popup,important
 ||molpmh.xyz|
@@ -39854,6 +39794,7 @@ omni.soundestlink.com$image
 ||siteapps.com^$third-party
 ||sitebro.com^$third-party
 ||sitebro.net^$third-party
+||sitebuilderanalytics.com^$third-party
 ||sitecompass.com^$third-party
 ||siteimprove.com^$third-party
 ||siteimproveanalytics.com^$third-party
@@ -40459,6 +40400,7 @@ omni.soundestlink.com$image
 ||formulawire.com^$third-party
 ||gus.host^$third-party
 ||hashcoin.co^$third-party
+||hashing.win^$third-party
 ||hashnest.com^$third-party
 ||hashvault.pro^$third-party
 ||hashzone.io^$third-party
@@ -40489,6 +40431,7 @@ omni.soundestlink.com$image
 ||p2poolmining.com^$third-party
 ||pr0gram.org^$third-party
 ||s7ven.com^$third-party
+||smartoffer.site^$third-party
 ||sourcecode.pro^$third-party
 ||spacepools.org^$third-party
 ||srcip.com^$third-party
@@ -40502,6 +40445,7 @@ omni.soundestlink.com$image
 ||turnsocial.com^$third-party
 ||usa.cc^$third-party
 ||wasm.stream
+||webmine.cz^$third-party
 ||webminerpool.com^$third-party
 ||webmining.co^$third-party
 ||webxmr.com^$third-party
@@ -41678,6 +41622,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||app.link/_r?$script,third-party
 ||app.octaneai.com/get_analytics_engine/
 ||app.opmnstr.com/v2/geolocate/
+||app.overcentric.com/api/events
 ||app.partnerboost.com/brand/track.2.0.min.js
 ||app.pendo.io/data/$image
 ||app.planhat.com/analytics/plantrack.min.js
@@ -42008,6 +41953,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||convertflow.co^*/visitors/
 ||convertkit.com^*/visit
 ||cookiechimp.com/api/v1/visitors
+||cookies-data.onetrust.io/cfw/cmp/v1/session
 ||copyrightcontent.org/e/
 ||corvidae.ai/pixel.min.js
 ||coveo.com/coveo.analytics.js/
@@ -44118,6 +44064,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||assemblymag.com/4f8s/
 ||asset.d5techs.com/script/track.min.js
 ||asset.d5techs.com/script/utm.min.js
+||assets.alicdn.com/g/awsc/fireyejs/$script,domain=chat.qwen.ai
 ||assets.aliexpress-media.com/g/AWSC/*/collina.js$script,domain=aliexpress.com|aliexpress.us
 ||assets.aliexpress-media.com/g/AWSC/*/fireyejs.js$script,domain=aliexpress.com|aliexpress.us
 ||assets.aliexpress-media.com/g/awsc/webumid/
@@ -45146,6 +45093,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||startpage.com/sp/atq/ep2/sodar/sodar2.js
 ||startpage.com/sp/dplpxs?
 ||startpage.com/sp/jst
+||startuphub.ai/api/discover/track
+||startuphub.ai/api/track/
 ||starzplay.com/resources/js/analytics.js
 ||static.foxnews.com/static/leap/sites/fnc/metrics.js
 ||statista.com/data/ptm.gif

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612020856
-! Last modified: 2026-12-02T08:56:56Z
+! Version: 202612031128
+! Last modified: 2026-12-03T11:28:24Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16919
+! Rules: 16905
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -31,10 +31,8 @@
 ||ahejtw.onelink.me^$third-party
 ||xn--2ss830adjbqy7h.xn--fiqs8s^
 ||adbottw.net^$third-party
-||mdfsbn.com^$third-party
 ||soorbka.cn^$third-party
 ||adotone.com^$third-party
-||yitongfang.com^$third-party
 ||hnyishidengbao.com^$third-party
 ||cnzz.yifenghuyu.com^$third-party
 ||remehealth.net^$third-party
@@ -47,12 +45,10 @@
 ||dat1.jzjxmj.com^$third-party
 ||dns.chuzushijian.cn^$third-party
 ||j.sdqoi2d.com^$third-party
-||trenhdg.com^$third-party
 ||youqunjx.com^$third-party
 ||muxingkj.com^$third-party,image
 ||yeyemo4.com^$third-party,image
 ||tu2.taohuaimg.com^$third-party
-||mscs.svaeuzh.cn^$third-party
 ||luolitang.com^$third-party
 ||hlstlyy.com^$third-party
 ||ddgjjj.com^$third-party
@@ -61,7 +57,6 @@
 ||adserve.work^$third-party
 ||ce.wlaoc.cn^$third-party
 ||count.xxxssk.com^$third-party
-||rz261.cn^$third-party
 ||zhy333.com^$third-party
 ||daliantong.com.cn^$third-party
 ||hbzjht.com^$third-party
@@ -79,40 +74,29 @@
 ||jgstny.com^$third-party
 ||yijuxie.com^$third-party
 ||vip.ludu319.com^$third-party
-||jsckjqr.com^$third-party
-||jg1668.com^$third-party
 ||a.breaktime.com.tw^$third-party
 ||power.adhacker.online^$third-party
-||og.zyzjpx.cn^$third-party
 ||haoxxwang.com^$third-party
 ||a32a.com.cn^$third-party
 ||js.xz6d.com^$third-party
 ||26gg.bnq86.com^$third-party
 ||vip.min1319.com^$third-party
 ||m.91heima.cn^$third-party
-||m.nanyangqiaoxiang.cn^$third-party
-||m.m216j.cn^$third-party
 ||87uq.com^$third-party
-||tongbaimi.cn^$third-party
-||r528e.cn^$third-party
 ||m.ercos.cn^$third-party
 ||mgzjin.cn^$third-party
 ||192.151.218.66^$third-party
 ||23.224.89.2^$third-party
-||ofd.meng-an.cn^$third-party
 ||qienews.cn^$third-party
 ||pv.dakawm.cc^$third-party
-||zhongwangmy.cn^$third-party
 ||cwmlm.com^$third-party
 ||web.51fishplace.com^$third-party
-||m.qhxcdmfj.cn^$third-party
 ||156.233.32.123^$third-party
 ||1990tu.com^$third-party
 ||a.dlads.cn^$third-party
 ||chushoushijian.cn^$third-party
 ||u.xogu.cn^$third-party
 ||spl.ztvx8.com^$third-party
-||kolsh.cn^$third-party
 ||2cnjuh34jbman.com^$third-party
 ||zjgfq.com^$third-party
 207.148.44.179$network
@@ -6908,6 +6892,11 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div[id^="notice_modal"]
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div:has(> img[src$=".gif"])
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div.m0auto > div > div.grid + div > div:empty
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div[class][style="display:contents"] > a[href^="/api/hop/"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div.min-w-0[style="overflow-anchor:"])
+rou.video##aside > section div.border-b:has(> div.min-w-0[style^="overflow-anchor:"])
+rou.video##div.min-w-0[style^="overflow-anchor:"]
+rou.video##div[data-slot]
 twmanga.com###dlsads
 twmanga.com###wfa-sticky-footer
 amj30.com##.amj-ad-slot
@@ -15417,7 +15406,6 @@ ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
 ||ts166.net^$third-party
 ||banner.*.tccapis.com^
 ||cdn-adn-*.rayjump.com^
-||postut.cn^$third-party
 ||adplex.co.kr^$third-party
 ||deliveryengine.adswizz.com
 ||tnkfactory.com^$third-party
@@ -15431,7 +15419,6 @@ ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
 ||jssdk.rayjump.com^$third-party
 ||adtheorent.com^$third-party
 ||api.cloudmobi.net
-||tongqing2015.com^$third-party
 ||adserver.*.yahoodns.net^
 ||config.appjolt.com
 ://o0e.ru^$third-party
@@ -15455,7 +15442,6 @@ ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
 ||tapstat.ru^$third-party
 ||track.cpatool.net^$popup,third-party
 ||vidout.net^$third-party
-||yuhuads.com^$third-party
 ||deloton.com$popup,important
 ||oclasrv.com$popup,important
 ||molpmh.xyz|

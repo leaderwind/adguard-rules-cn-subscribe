@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Content
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612020856
-! Last modified: 2026-12-02T08:56:56Z
+! Version: 202612031128
+! Last modified: 2026-12-03T11:28:24Z
 ! Layers: content
 ! Mode: standard
-! Rules: 64274
+! Rules: 64289
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -217,6 +217,11 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div[id^="notice_modal"]
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div:has(> img[src$=".gif"])
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div.m0auto > div > div.grid + div > div:empty
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div[class][style="display:contents"] > a[href^="/api/hop/"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div.min-w-0[style="overflow-anchor:"])
+rou.video##aside > section div.border-b:has(> div.min-w-0[style^="overflow-anchor:"])
+rou.video##div.min-w-0[style^="overflow-anchor:"]
+rou.video##div[data-slot]
 twmanga.com###dlsads
 twmanga.com###wfa-sticky-footer
 amj30.com##.amj-ad-slot
@@ -8786,6 +8791,7 @@ youporn.com$$script:contains(/window\.[\s\S]*?_zone_[\s\S]*?{"zone_id":/)
 #@#.ads_banner
 ##.stickyads:not([style^="width: 32px"], [style^="width: 33px"], [style*="left: -43px"], [style*="-3"][style*="important"][style*="display: block;"], [style*="position: fixed"][style*="-188"], [style*="!important;"][style*="width:"][style*="height:"][style*="position"][style*="left:"][style*="top:"][style*="display"], [data-freestar-ad="123"]):not(:empty)
 ##.ads_banner:not([style^="width: 32px"], [style^="width: 33px"], [style*="left: -43px"], [style*="-3"][style*="important"][style*="display: block;"], [style*="position: fixed"][style*="-188"], [style*="!important;"][style*="width:"][style*="height:"][style*="position"][style*="left:"][style*="top:"][style*="display"]):not(:empty)
+clksz.com##.banner-inner
 themepluginblog.com##.smg-adblock
 hwcooling.net#@#.ad-banner-300x250
 hwcooling.net#@#.advertisement-banner
@@ -8930,7 +8936,6 @@ gsmfile2025.blogspot.com##.ad-top-banner
 gsmfile2025.blogspot.com##.ad-left-wrapper
 gsmfile2025.blogspot.com##.ad-right-wrapper
 sportsbite.org,sportsbite.*#@#.ad_unit
-leeapk.com###abd-overlay
 flacdownloader.com$$script:contains(baits)
 flacdownloader.com#@#.adsbygoogle-noablate
 pornhex.com#@#.ad-unit:not(.textads)
@@ -9605,8 +9610,8 @@ fotor.com#$?##main > div > div + div:matches-property(offsetWidth=160) { remove:
 uprot.net#$##butok { display: block !important; }
 mealcold.com###adb
 aii.sh,lnbz.la,oii.la,tpi.li$$script:contains(/checkAdblockUser|AdBlockCheck|\.offsetHeight/)
-1614clksz.com,lnbz.la,tpi.li,oii.la,tpi.li,tvi.la,aii.sh,oko.sh,tii.la#$#.banner.banner-captcha { height: 25px !important; }
-1614clksz.com,lnbz.la,tpi.li,oii.la,tpi.li,tvi.la,aii.sh,oko.sh,tii.la#$#.banner-inner { display: block; width: 0 !important; }
+srnky.com,1614clksz.com,lnbz.la,tpi.li,oii.la,tpi.li,tvi.la,aii.sh,oko.sh,tii.la#$#.banner.banner-captcha { height: 25px !important; }
+srnky.com,1614clksz.com,lnbz.la,tpi.li,oii.la,tpi.li,tvi.la,aii.sh,oko.sh,tii.la#$#.banner-inner { display: block; width: 0 !important; }
 oko.sh,tii.la#$#.myads > a { visibility: hidden !important; }
 albkinema.in##div[id][class^="popup"][class$="wrap"][style]
 slideshare.net#@#.ad-space
@@ -16576,6 +16581,8 @@ kubhd.com##.content_bg:has(> div.grid-cols-bnn)
 kubhd.com##div[role="main"] center:has(> a[href][target="_blank"])
 dedbit.com##.userpost > tbody > tr > td > center:has(> img[src])
 animeyuzu.com##div[id^="animekimiads"]
+i-loadzone.com###download-btn-top
+i-loadzone.com##.galaksion-ad
 i-loadzone.com##div[id^="custom_html-"][class^="widget_text widget"]
 i-loadzone.com###i-loadzone_com_678x280_main_top_responsive
 pali.media##.l-cooperation
@@ -18349,7 +18356,7 @@ porntb.com##.block-network-banner
 porntb.com##.my-gallery > figure > a:has(> ins[data-zoneid])
 porntb.com##div:is([class$="-vda"], .movable-top):has(> .tick > ins[data-zoneid])
 newsweekjapan.jp,duellinks.doorblog.jp#$#[id^="img_"] { display: none !important; }
-chamsko.pl,theverge.com,notebookcheck.com,notebookcheck.net,notebookcheck.org,notebookcheck.biz,notebookcheck.it,notebookcheck.nl,notebookcheck.pl,notebookcheck.info,notebookcheck-ru.com,notebookcheck-tr.com,notebookcheck.se,notebookcheck-cn.com,notebookcheck-hu.com,letemsvetemapplem.eu,webdesignledger.com#$#body { overflow: auto !important; }
+chamsko.pl,notebookcheck.com,notebookcheck.net,notebookcheck.org,notebookcheck.biz,notebookcheck.it,notebookcheck.nl,notebookcheck.pl,notebookcheck.info,notebookcheck-ru.com,notebookcheck-tr.com,notebookcheck.se,notebookcheck-cn.com,notebookcheck-hu.com,letemsvetemapplem.eu,webdesignledger.com#$#body { overflow: auto !important; }
 wykop.pl,chamsko.pl,theverge.com,notebookcheck.com,notebookcheck.net,notebookcheck.org,notebookcheck.biz,notebookcheck.it,notebookcheck.nl,notebookcheck.pl,notebookcheck.info,notebookcheck-ru.com,notebookcheck-tr.com,notebookcheck.se,notebookcheck-cn.com,notebookcheck-hu.com,letemsvetemapplem.eu,webdesignledger.com#$?#iframe[src^="https://report.error-report.com/modal"] { remove: true; }
 techfortravel.co.uk,issuya.com#$?#script[src$="/loader.min.js"][onerror*="error-report.com"] { remove: true; }
 programme-tv.net##.gridRow-cards + div[class^="img_"]
@@ -18652,11 +18659,15 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+redirectchecker.com##.ad-container-center
 world-iptv.club##.wclub-article-ad
 imeicheck.com##a[href^="https://mobileunlocks.com/"]
 imeicheck.com##.imei-ad-shell
 comix.to##.rpage-chap-ending__banner
-filecrypt.co###ddownload-fc-layer
+filecrypt.cc,filecrypt.co##div[data-dk-slot]
+filecrypt.cc,filecrypt.co##body > #page ~ iframe ~ div[id]
+filecrypt.cc,filecrypt.co##.container > .topback ~ div[style]:has(~ table)
+filecrypt.cc,filecrypt.co##div[id^="ddownload-"]
 chinagadgetsreviews.com##aside[aria-label="Partners and advertisement"]
 ibradome.com##.site-ad-slot
 moneycrashers.com##.sidebar-inner-wrap > .widget_block:has(> .mc-callout-slot)
@@ -26980,6 +26991,8 @@ w2g.tv##.w2g-doit
 tron-free.com##.ads > ins[class][style^="display:inline-block;"]
 images4u.cc##.adssquareag
 up-4ever.net,helpnetsecurity.com,files.im,readsnk.com,tokyoghoulre.com,demonslayermanga.com,thelittleslush.com,famousinternetgirls.com,fake-it.ws,sexasia.net,groundedtechs.com,lowendbox.com##img[width="300"][height="250"]
+lowendbox.com##.sidebar-ad-stack
+lowendbox.com###menu > .bsa-rectangle-block
 timesnownews.com##.ad-600-h
 allthatsinteresting.com##.around-the-web-section
 allthatsinteresting.com##div[style="margin-bottom: 0px; margin-top: 15px;"]
@@ -36159,7 +36172,7 @@ goal.com##[class*="-mpu__"]
 istheservicedown.in,istheservicedown.com##.section-promoted-head
 istheservicedown.in,istheservicedown.com##.promoted
 istheservicedown.in,istheservicedown.com##.section-promoted
-thestar.com,thespec.com,therecord.com,thepeterboroughexaminer.com,stcatharinesstandard.ca,niagarafallsreview.ca,wellandtribune.ca,bramptonguardian.com,caledonenterprise.com,cambridgetimes.ca,durhamregion.com,flamboroughreview.com,guelphmercury.com,hamiltonnews.com,insidehalton.com,insideottawavalley.com,mississauga.com,muskokaregion.com,mykawartha.com,newhamburgindependent.ca,niagarathisweek.com,northbaynipissing.com,northumberlandnews.com,orangeville.com,ourwindsor.ca,parrysound.com,sachem.ca,simcoe.com,theifp.ca,toronto.com,waterloochronicle.ca,yorkregion.com,legacy.com,edition.pagesuite-professional.co.uk,hub.metroland.com###tncms-region-article_container_bottom:has(> div[data-lpos$="-partners"])
+thestar.com,thespec.com,therecord.com,thepeterboroughexaminer.com,stcatharinesstandard.ca,niagarafallsreview.ca,wellandtribune.ca,bramptonguardian.com,caledonenterprise.com,cambridgetimes.ca,durhamregion.com,flamboroughreview.com,guelphmercury.com,hamiltonnews.com,insidehalton.com,insideottawavalley.com,mississauga.com,muskokaregion.com,mykawartha.com,newhamburgindependent.ca,niagarathisweek.com,northbaynipissing.com,northumberlandnews.com,orangeville.com,ourwindsor.ca,parrysound.com,sachem.ca,simcoe.com,theifp.ca,toronto.com,waterloochronicle.ca,yorkregion.com,legacy.com,edition.pagesuite-professional.co.uk,hub.metroland.com###tncms-region-article_container_bottom > div:has(div.tnt-ads-container)
 androidauthority.com##[class] > [class] > [class]:has(div[data-ad-type="leaderboard_atf"])
 androidauthority.com,soundguys.com##[data-ad-type]
 greatandhra.com##.entry-content > p > span[style="color: #ff0000;"]
@@ -55926,6 +55939,7 @@ drivencarguide.co.nz##.o-adunit
 lawandcrime.com,mediaite.com##.o-promo-unit
 deccanherald.com##.oPxJA
 webnovelworld.org##.oQryfqWK
+openapk.net##.oa-ad
 sentres.com##.oax_ad_leaderboard
 comiko.net##.ob-widget-items-container
 tennis.com##.oc-c-article__adv
@@ -58013,6 +58027,7 @@ daily-choices.com##[id^="sticky_"]
 alternet.org##[id^="story_page_incontent_"]
 thesaurus.com##[id^="tco"]
 topcpu.net##[id^="topcpu_net_in_page_repeat_responsive"][style="min-height: 300px;"]
+ansembed.net##[id^="uix_"]
 usdoku.com##[id^="usdoku-com_"]
 everythingrf.com##[id^="wallpaper_"]
 wuxiaworld.site##[id^="wuxia-"]

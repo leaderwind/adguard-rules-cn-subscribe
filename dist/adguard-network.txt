@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612041658
-! Last modified: 2026-12-04T16:58:28Z
+! Version: 202612042354
+! Last modified: 2026-12-04T23:54:33Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47509
+! Rules: 47508
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -21608,7 +21608,7 @@ $csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: www.googletagma
 @@||tawk.to^$stealth=referrer
 @@||cdpn.io^$stealth=referrer,domain=codepen.io
 @@||onli.anime-best.com^$stealth=referrer
-@@||app.mail.ru^$stealth=webrtc
+@@||e.mail.ru^$stealth=webrtc
 @@||rexdlfile.com/index.php?id=$stealth=referrer
 @@||realtime-chart.info^$stealth=referrer
 @@||media.videopolis.com/*/api/getById/$stealth
@@ -36210,7 +36210,6 @@ template/m1938pc/ads/*.js
 /pixel/view?
 /pixel/visit?
 /pixel2.gif?
-/pixel?clientId=
 /pixel?tag=
 /pixel_identifier.js
 /pixel_iframe.php

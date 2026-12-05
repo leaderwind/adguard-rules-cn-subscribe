@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Scriptlet
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612051710
-! Last modified: 2026-12-05T17:10:05Z
+! Version: 202612052313
+! Last modified: 2026-12-05T23:13:43Z
 ! Layers: scriptlet
 ! Mode: standard
-! Rules: 5706
+! Rules: 5705
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -462,7 +462,6 @@ themepluginblog.com,themezon.net#%#//scriptlet('trusted-suppress-native-method',
 knshow.com#%#//scriptlet('remove-node-text', 'script', 'abwall')
 peeplayer.com#%#//scriptlet('abort-current-inline-script', '__psAb', '__psAb')
 zeta-ai.io#%#//scriptlet('prevent-fetch', 'tpc.googlesyndication.com/sodar/sodar2.js')
-zeta-ai.io#%#//scriptlet('prevent-element-src-loading', 'script', 'securepubads.g.doubleclick.net/tag/js/gpt.js')
 f4splay.vip#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
 pzonehd.com#%#//scriptlet('prevent-fetch', '/poweredby\.jads\.co|cdn\.tsyndicate\.com/')
 retrovault.ch#%#//scriptlet('prevent-setTimeout', 'aclibLoaded')

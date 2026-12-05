@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612051710
-! Last modified: 2026-12-05T17:10:05Z
+! Version: 202612052313
+! Last modified: 2026-12-05T23:13:43Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109195
+! Rules: 109199
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -15884,8 +15884,11 @@ ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
 @@||peeplayer.com/psz/ad_$script
 @@||peeplayer.com/psz/ad$image
 @@$xmlhttprequest,domain=peeplayer.com
-@@||tpc.googlesyndication.com/sodar/sodar2.js$xmlhttprequest,domain=zeta-ai.io
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,domain=zeta-ai.io
+||securepubads.g.doubleclick.net/pagead/managed/js/gpt/m*/pubads_impl.js$script,redirect=noopjs,domain=zeta-ai.io
+||tpc.googlesyndication.com/sodar/sodar2.js$xmlhttprequest,redirect=noopjs,domain=zeta-ai.io
+@@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/m*/pubads_impl.js$script,domain=zeta-ai.io
+@@||tpc.googlesyndication.com/sodar/sodar2.js$xmlhttprequest,domain=zeta-ai.io
 @@||poweredby.jads.co^$domain=pzonehd.com
 @@||tsyndicate.com^$domain=pzonehd.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=akari46.com
@@ -96996,6 +96999,7 @@ otomi-games.com##.clean-grid-grid-post:has(> [id^="otomi-"] + .clean-grid-grid-p
 /fbpixel.js
 /fcp/v1/i
 /fdmg-tag-manager/tags.js
+/fdn/bootstrap/|$script
 /fe_logger?
 /feature/metrics$xmlhttprequest
 /federated-analytics.all.min.js

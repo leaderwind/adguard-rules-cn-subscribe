@@ -1,8 +1,8 @@
 ! Title: AdGuard Rules CN - Scriptlet
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612042354
-! Last modified: 2026-12-04T23:54:33Z
+! Version: 202612050737
+! Last modified: 2026-12-05T07:37:27Z
 ! Layers: scriptlet
 ! Mode: standard
 ! Rules: 5706
@@ -2404,8 +2404,8 @@ sa7eralkutub.com#%#//scriptlet('abort-current-inline-script', 'document.createEl
 elmarjaa.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', 'pagead2.googlesyndication.com')
 asd.ink,asd.pics,asd.homes#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', '_0x')
 asd.ink,asd.pics,asd.homes#%#//scriptlet('prevent-addEventListener', 'click', 'window.open')
-olympustaff.com#%#//scriptlet('prevent-window-open', '_blank')
-olympustaff.com#%#//scriptlet('prevent-setTimeout', 'testAd')
+fareeqx.com,olympustaff.com#%#//scriptlet('prevent-window-open', '_blank')
+fareeqx.com,olympustaff.com#%#//scriptlet('prevent-setTimeout', 'testAd')
 asiatv.one#%#//scriptlet('abort-current-inline-script', 'document.createElement', 'adblock')
 haafedkgsm.com,haafedk2.com#%#//scriptlet('prevent-setTimeout', '.offsetHeight === 0')
 wec.im#%#//scriptlet('prevent-element-src-loading', 'script', 'pagead2.googlesyndication.com')

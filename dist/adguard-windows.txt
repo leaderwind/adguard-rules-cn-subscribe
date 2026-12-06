@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Windows
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612060359
-! Last modified: 2026-12-06T03:59:07Z
+! Version: 202612061323
+! Last modified: 2026-12-06T13:23:35Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 117435
+! Rules: 117438
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -35756,6 +35756,7 @@ _800x80_
 ||w00tmedia.net^$third-party
 ||web3ads.net^$third-party
 ||webads.nl^$third-party
+||webalyse.org^$third-party
 ||webgains.com^$third-party
 ||weborama.fr^$third-party
 ||webshark.pl^$third-party
@@ -90822,6 +90823,7 @@ popculture.com,songfacts.com##.wp-block-savage-platform-raptive-ad
 hyperallergic.com,steamdeckhq.com##.wp-block-spacer
 thewrap.com##.wp-block-the-wrap-ad
 upworthy.com##.wp-container-30
+stratechery.com##.wp-image-20421
 rvguide.com##.wp-image-3611
 kiryuu.id##.wp-image-465340
 thecricketlounge.com##.wp-image-88221
@@ -114958,6 +114960,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sharesies.com/v1/track
 ||shavetape.cash/stat/
 ||shazam.com/services/metrics/
+||sheets.works/api/track
 ||shemale.com/api/metrics
 ||shipfa.st/js/script.js
 ||shobiddak.com/logging/

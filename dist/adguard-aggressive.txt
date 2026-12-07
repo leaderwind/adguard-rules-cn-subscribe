@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Aggressive
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612062150
-! Last modified: 2026-12-06T21:50:46Z
+! Version: 202612070326
+! Last modified: 2026-12-07T03:26:30Z
 ! Layers: network,content,scriptlet
 ! Mode: aggressive
-! Rules: 117524
+! Rules: 117533
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -37109,6 +37109,7 @@ _800x80_
 ||metatrckpixel.com^$popup
 ||mghkpg.com^$popup
 ||mgid.com^$popup
+||mgw5jk0m.xyz^$popup
 ||mhiiopll.net^$popup
 ||millustry.top^$popup
 ||mimosaavior.top
@@ -39702,6 +39703,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||draftkings.bbgi.com^$subdocument
 ||drive.com.au/ads/
 ||duplichecker.com/csds/
+||earnvidjavgg.xyz/ad?type=
 ||easymp3mix.com/js/re-ads-zone.js
 ||easytechguides.com/b/
 ||ebay.com/scl/js/ScandalLoader.js
@@ -40554,6 +40556,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||faptor.com/api/
 ||faptor.com/bump/
 ||fastfuckgames.com/aff.htm
+||fcjav.com/jav-popup.
 ||fennyboy.com/js/dabt.js
 ||fennyboy.com/negco-
 ||fetishshrine.com/js/customscript.js
@@ -40669,6 +40672,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||javideo.net/js/popup
 ||javlibrary.com/js/bnr_
 ||javmost.com/src/jpm.js
+||javplayer.org/jav-popup.
 ||javpornclub.com/images/banners/takefile72890.gif
 ||javslon.com/clacunder.js
 ||javynow.com/images/caribian.jpg
@@ -40793,6 +40797,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||pregchan.com/.static/pages/dlsite.html
 ||projectjav.com/scripts/projectjav_newpu.js
 ||ps0z.com/300x250b
+||pubjav.com/jav-popup.
 ||punishworld.com/prerolls/
 ||puporn.com/xahnqhalt/
 ||pussycatxx.com/tab49fb22988.js
@@ -93171,7 +93176,7 @@ themarysue.com##.primis-player-container
 eurogamer.net##.primis_wrapper
 iheart.com##.provider-stn
 businessinsider.com##.rail.has-video-ad
-foodrepublic.com,hunker.com,islands.com,mashed.com,nickiswift.com,thelist.com##.raptive-video-player
+foodrepublic.com,healthdigest.com,hunker.com,islands.com,mashed.com,nickiswift.com,thelist.com##.raptive-video-player
 pedestrian.tv##.recent-jobs-widget
 kidspot.com.au##.secondary-video
 ootrandomizer.com##.slot-top-video
@@ -94127,6 +94132,7 @@ todaygirls.co.uk##.addspace
 pornx.to##.ads-above-single-player
 video.laxd.com##.ads-container
 kawai-jav.com##.ads-here-right
+pubjav.com##.ads-player-300
 cumlouder.com##.ads__block
 porn87.com##.ads_desktop
 sextvx.com##.ads_onpause_container
@@ -94576,6 +94582,7 @@ javgg.co,javgg.net##.module > div[style="text-align: center;"]
 txxx.com##.mpululuoopp
 tikpornk.com##.mr-1
 xnxxvideos.rest##.mult
+fcjav.com,javplayer.org,pubjav.com##.mvic-ads
 javfor.tv,javhub.net##.my-2.container
 4kporn.xxx,crazyporn.xxx##.myadswarning
 gamcore.com##.native
@@ -94637,9 +94644,10 @@ camvideos.tv,jizzoncam.com##.place
 3movs.com##.player + .aside
 alotporn.com##.player + center
 xhamster.com##.player-add-overlay
-javct.net##.player-ads-col
+javct.net,javplayer.org##.player-ads-col
 katestube.com##.player-aside
 vivud.com##.player-aside-banners
+javplayer.org##.player-banner
 sexu.site##.player-block__line
 ok.xxx,pornhat.com,xxxonxxx.com##.player-bn
 theyarehuge.com##.player-cams-button
@@ -113006,6 +113014,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||terabox.fun/api/analytics
 ||terabox.fun/api/getsyscfg?*web_share_ads_adsterra_config
 ||terrific.live/shopify-analytics-sdk.min.js
+||tgalileo.com/collect
 ||th.bing.com/th/*&riu=$image,third-party
 ||the-group.net/aether/
 ||themesltd.com/online-users-counter/$third-party

@@ -1,8 +1,8 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612070326
-! Last modified: 2026-12-07T03:26:30Z
+! Version: 202612071508
+! Last modified: 2026-12-07T15:08:49Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
 ! Rules: 16906
@@ -8138,7 +8138,7 @@ discuss.com.hk##div[style="width:728px;height:90px;"]
 discuss.com.hk##iframe[src="/fb_page_plugin.php?interface=web"]
 jandan.net###random-ads
 juejin.im##.feedAdsense
-juejin.im##.banner-section
+gh-proxy.org,gh-proxy.com,juejin.im##.banner-section
 discuss.com.hk##div[id^="ad_"]
 discuss.com.hk##iframe[src^="yna"]
 kwongwah.com.my##.kp-adv-widget

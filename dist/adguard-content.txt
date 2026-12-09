@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Content
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612081638
-! Last modified: 2026-12-08T16:38:58Z
+! Version: 202612090234
+! Last modified: 2026-12-09T02:34:05Z
 ! Layers: content
 ! Mode: standard
-! Rules: 64298
+! Rules: 64303
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -53304,7 +53304,7 @@ cricketcountry.com##.add-box
 morningstar.in##.add-container
 indianexpress.com##.add-first
 watcher.guru##.add-header
-ians.in##.add-inner
+arynews.tv,ians.in##.add-inner
 ruralview.com.au##.add-item
 zeenews.india.com##.add-placeholder
 moneycontrol.com##.add-spot
@@ -53869,6 +53869,7 @@ lonestarlive.com##.below-toprail
 gobankingrates.com##.bestbanks-slidein
 stuff.co.nz##.between-ad-slot
 scribd.com##.between_page_portal_root
+gamesradar.com,pcgamer.com##.bf-banner
 nationalworld.com##.bfQGof
 mindbodygreen.com##.bftiFX
 theepochtimes.com##.bg-\[\#f8f8f8\]
@@ -55456,6 +55457,7 @@ edarabia.com##.leaderboard-728
 edarabia.com##.leaderboard-970
 roblox.com##.leaderboard-abp
 gothamist.com##.leaderboard-ad-backdrop
+arynews.tv##.leaderboard-ad-container
 cpbj.com##.leaderboard-ad-section
 chess.com##.leaderboard-atf-ad-wrapper
 howstuffworks.com##.leaderboard-banner
@@ -56235,6 +56237,7 @@ indiatimes.com##.product-cont
 g2.com##.product-head__leads
 bestbuy.com##.product-list-sponsored-wrapper-grid-view
 cnn.com##.product-offer-card-container_related-products
+technobezz.com##.product-recommendations-widget
 letsgodigital.org##.product__wrapper
 womansworld.com##.products-carousel-video__wrapper___2hfhX
 nymag.com##.products-package
@@ -56669,6 +56672,7 @@ panarmenian.net##.side_panner
 supermarketnews.co.nz,tutorialrepublic.com##.sidebar
 maison-et-domotique.com##.sidebar .widget_media_image
 coincodex.com##.sidebar-4skyscraper
+arynews.tv##.sidebar-ad
 becleverwithyourcash.com##.sidebar-ad-section
 jayisgames.com##.sidebar-ad-top
 autoguide.com,motorcycle.com##.sidebar-ad-unit
@@ -58998,6 +59002,7 @@ deliveroo.*#?#div[class^="HomeFeedScrollTracker-"]:has(span[class^="HomeFeedUILi
 hookerhillstudios.com##div.items-center:has(> #articlead)
 douglas.*##div.product-grid-column:has(button[data-testid="sponsored-button"])
 makemytrip.*##div:has(> .adBanner__img)
+instacart.*##div:has(> [data-content-wrapper] a > picture > img[src*="display.instacart.com"][alt*="Sponsored"])
 checkfelix.com,kayak.*,momondo.*,swoodoo.*##div[class$="-result-item-container"]:has(a[href*="/s/clickthrough.jsp?"])
 checkfelix.com,kayak.*,momondo.*,swoodoo.*##div[class$="-result-item-container"]:has(div[class$="-ad-badge"])
 kayak.*##div[class*="-sponsored-result"]

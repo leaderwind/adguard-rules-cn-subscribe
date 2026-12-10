@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612091628
-! Last modified: 2026-12-09T16:28:37Z
+! Version: 202612100650
+! Last modified: 2026-12-10T06:50:32Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47559
+! Rules: 47565
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -7577,6 +7577,7 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 ||claimfey.com/cryptonews/wp-content/uploads/bqanwcfp.js
 @@||static.trafficjunky.com/ab/ads_test.js$domain=bztube.com|hotovs.com|insuredhome.org|nudegista.com|pornluck.com|vidd.se|redtube.*|youpornru.com|tube8.com|tube8.es|tube8.fr|tube8.net|pornhub.com|pornhub.org|pornhub.net
 @@://www.exoclick.com/ads.js|
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=vidhigh-play.com|pornavhd.com
 ||mega4upload.net/js/dlcheck.js$important
 @@||mega4upload.net/*.js$domain=mega4upload.net
 @@||mega4upload.net/*.php$domain=mega4upload.net
@@ -13036,9 +13037,11 @@ $script,third-party,denyallow=ckeditor.com|fastly.net|statically.io|sharecast.ws
 ||moneyoyo.com^$third-party
 ||cliphotnews.*/uploads/images/*.gif
 ||truyensex*/anh/
-||danet.vn/_next/static/chunks/*.js$script,replace=/return!!t\.length/return false/
-@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=danet.vn
+@@||danet.vn^$generichide
 @@.js?_=$xmlhttprequest,domain=danet.vn
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=danet.vn
+||danet.vn/_next/static/chunks/*.js$script,replace=/=window\.google\?\.ima;if/=window.google?.ima;return false;if/
+||danet.vn/_next/static/chunks/*.js$script,replace=/performance\.now\(\);try\{let b=await fetch/performance.now();return false;try{let b=await fetch/
 ||tvhay.*/ads/popup-tt.js$~third-party,script
 ||biphim.mx/public/prom_ad/prom_ad
 ||phimmoisz.org/wp-content/uploads/tvc/*.xml
@@ -24189,6 +24192,7 @@ cdn.braun634.com^$third-party
 /ad-scripts--$script
 /ad-scroll.js$script
 /ad-server.$~script
+/ad-shield/e/*
 /ad.cgi?$~xmlhttprequest
 /ad.css?$stylesheet
 /ad.html?$~xmlhttprequest
@@ -30112,7 +30116,6 @@ _800x80_
 ||cdn.makemula.ai/js/mula.js
 ||cdn.neighbourly.co.nz/widget/$subdocument
 ||cdn.speakup.ai/cookie-sync.js
-||cdn.statically.io/gh/ad-shield/
 ||cdn.vaughnsoft.net/abvs/
 ||cdn.viously.com/js/sdk/boot.js
 ||cdn.yeahwebimobi.fun/r6.png
@@ -42232,6 +42235,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||glam.com^*/log.act?
 ||gleam.io/seen?
 ||gleam.io^$script,third-party
+||global.ketchcdn.com/web/v2/log?
 ||global.localizecdn.com/api/lib/*.gif?
 ||global.ssl.fastly.net/native/
 ||globalservices.conde.digital/p77xzrbz9z.js
@@ -42889,6 +42893,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sdk.getlimy.ai/p/limy-analytics.min.js
 ||sdk.mrf.io/statics/marfeel-sdk.js
 ||sdk.stackup-ai.com/collect
+||search-api.fie.future.net.uk/send_metrics
 ||searchcompletion.com/BannerHandler.ashx
 ||searchrys.com/dot.php
 ||searchunify.com/analytics/suanlytics.png
@@ -45150,6 +45155,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||startuphub.ai/api/discover/track
 ||startuphub.ai/api/track/
 ||starzplay.com/resources/js/analytics.js
+||static-assets.vinted.com/datadome/
 ||static.foxnews.com/static/leap/sites/fnc/metrics.js
 ||statista.com/data/ptm.gif
 ||statseggs.cdngeek.com^$domain=edugeek.net

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612111458
-! Last modified: 2026-12-11T14:58:33Z
+! Version: 202612120741
+! Last modified: 2026-12-12T07:41:14Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109306
+! Rules: 109316
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -15018,6 +15018,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com#?#.c-container:-abp
 boylov.xyz,boylove.cc,boyloves.fun#?#:-abp-has(> .adsbyexoclick)
 ddooo.com#?#span:-abp-has(> p:-abp-contains(高速))
 ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
+||app.mirozen.com^$third-party
 ||adfractal.com^$all
 ||pockett3.com^$third-party
 ||runative-syndicate.com^$popup
@@ -21648,6 +21649,7 @@ http://www.ads.$third-party
 ?tid=*&red=1&*&abt=
 /?&pid=*&subid=
 /?&subid=*&pid=
+.com/_default~widgets/$script,third-party,domain=nicovideo.jp
 ||prologuedrivers.com/js/california/dist/adShieldEdgeCacheABExp.*.js
 *$script,third-party,domain=base64decode.org
 ||wielerflits.*/api/site-loader/
@@ -21839,7 +21841,6 @@ $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com
 ||xmoviesforyou.com/dist/js/popup.js
 ||setup.ldrescdn.com/assets/js/ad-msg.js
 ||invest-tracing.com/banners/
-||portwatch-vi.xyz/assets/js/sponsor.js
 ||stuff.co.nz/api/ads/
 ||static.filecrypt.to/images/*.mp4
 ||gayforfans.com/ac.js
@@ -32012,6 +32013,7 @@ _800x80_
 ||voluumtrk.com^$document
 ||vulnerableimmigrateaboveaverage.com^$document
 ||w0we.com^$document
+||warthunder.com/*&utm_id=$document
 ||wbidder.online^$document
 ||wbidder3.com^$document
 ||we-offer.com^$document
@@ -32766,6 +32768,7 @@ _800x80_
 ||kargo.com^$third-party
 ||kiosked.com^$third-party
 ||klakus.com^$third-party
+||kleekr.com^$third-party
 ||komoona.com^$third-party
 ||kurzycz.care^$third-party
 ||laim.tv^$third-party
@@ -35451,6 +35454,7 @@ _800x80_
 ||wannaknowmysecret.com^$popup
 ||wantatop.com^$popup
 ||wargaming-aff.com^$popup
+||warthunder.com/*utm_id=$popup
 ||wasqimet.net^$popup
 ||watchadsfree.com^$popup
 ||watchcpm.com^$popup
@@ -37924,6 +37928,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||clicknplay.to/q3gSxw5.js
 ||clips4sale.com^$domain=mrdeepfakes.com
 ||cloud.hentai-moon.com/contents/hdd337st/$media
+||content.spmediacdn.com^$subdocument,third-party
 ||cover.ydgal.com/axfile/
 ||crossdresserhub.com/*.php$script
 ||cumlouder.com/nnubb.js
@@ -41324,6 +41329,7 @@ tiv1.am##.itbanner
 auto.am##.azd-top
 ##.ainsyndication
 az##.makerekframe
+azerbusiness.az##.azb-ad
 news.day.az##div[id^="DAY_Slot_"]
 news.day.az##.banner-wrapper
 ucuztap.az##a[rel="noopener nofollow sponsored"]
@@ -49187,6 +49193,8 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+portwatch-vi.xyz##.hero-copy > div:has(> div > a[rel~="sponsored"])
+portwatch-vi.xyz##main > section.wrap:has(> div a[rel~="sponsored"])
 komonews.com##div[class^="UserCommenting_commentingAd"]
 instasaver.io##.w-full > div.mt-2:has(> div.py-2 > div.flex > ins.adsbygoogle)
 elisworld.tv##.ew-ad
@@ -49212,7 +49220,6 @@ xmoviesforyou.com###downloads ~ div.items-center:has(> div.flex > div[class*="if
 xmoviesforyou.com##a[href^="https://aiformnode.com/"]
 omni.se##div[data-advertory-sticky-side]
 omni.se##.advertory-omni-wide-slot-wrapper
-portwatch-vi.xyz##aside[aria-label^="Sponsored:"]
 onntvhacks.com##.entry > div[style^="background:"]:has(> p#onntv-vpn-heading)
 firestickhacks.com###fsh-home > div[style^="box-sizing: border-box; width: 100%; max-width:"]:has(> a[rel~="sponsored"])
 runtimewire.com##section[data-rw-carbon-unit]
@@ -49233,7 +49240,6 @@ filecrypt.cc,filecrypt.co##div[id^="ddownload-"]
 chinagadgetsreviews.com##aside[aria-label="Partners and advertisement"]
 ibradome.com##.site-ad-slot
 moneycrashers.com##.sidebar-inner-wrap > .widget_block:has(> .mc-callout-slot)
-portwatch-vi.xyz###ig-deal
 gayxnow.com##.footer-box
 4gay.fans###page > .mobile[style*="text-align:center"]
 4gay.fans##div.flex > .clearfix.alldev:has(> .loop-item ins[data-width])
@@ -59780,7 +59786,7 @@ afly.pro##center > a[href*="?utm_source"]
 streamcr7.com##.container > a[href].btn-outline-primary
 sundryfiles.com##.download-timer-text + div[style="text-align:center;font-size:13px;color:#a1a1a1;"]
 news18.com##.pani-wid
-vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel^="sponsored"]
+vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
 healthcare-digital.com,telcomagazine.com,technologymagazine.com,fintechmagazine.com,zerohedge.com##div[class^="Advert_"]
 dfiles.eu##iframe[width="240px"][height="800px"]
 getnada.com###__layout > div > div > .pb-4.justify-center.w-full
@@ -82786,6 +82792,7 @@ deepai.org###primis-ads
 slashfilm.com###primis-container
 forums.redflagdeals.com###primisContainer
 walgreens.com###prod-sponsored
+nordstrom.com###product-recommendations-shelf-pdp-carousel
 programmerhumor.io###product-widget
 bluejaysnation.com,canucksarmy.com,dailyfaceoff.com,flamesnation.ca,oilersnation.com,theleafsnation.com###promo-container
 sslshopper.com###promo-outer
@@ -95779,6 +95786,8 @@ discord.com#?#.wrapper__0d616:has-text(Get Reward)
 gamedev.net#?#.dark\:border-gray-700:has-text(Advertisement)
 deliveroo.*#?#a[role="button"]:has(p:has-text(Sponsored))
 deliveroo.*#?#div[class^="HomeFeedScrollTracker-"]:has(span[class^="HomeFeedUILines-"]:has-text(Sponsored))
+pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .Flex_w + .Flex_w):not(:has([href*="/pin/"]))
+pinterest.com##[role="listitem"]:has(.box_k.marginTop0_1u + .box_k.marginTop100_1u):not(:has([href*="/pin/"]))
 advocate.com,out.com,pride.com#?#.component.module-headline:has-text(FROM OUR SPONSORS)
 character.ai#?#.space-y-4 > .w-full:has-text(Advertisement)
 cjleo.com#?#.alt-widget-title:has-text(advertisement)
@@ -97703,6 +97712,7 @@ otomi-games.com##.clean-grid-grid-post:has(> [id^="otomi-"] + .clean-grid-grid-p
 /metatraffic/track.asp?
 /metric/?mid=
 /metric/?wid=
+/metric/collector|
 /metrica/sp.js
 /metricool.js
 /metrics-backend/*
@@ -98251,8 +98261,7 @@ otomi-games.com##.clean-grid-grid-post:has(> [id^="otomi-"] + .clean-grid-grid-p
 /screencount?vcid=
 /scribd_events?
 /script.outbound-links.js
-/script.outbound-links.pageview-props.js
-/script.outbound-links.pageview-props.revenue.js
+/script.outbound-links.pageview-props.
 /script.tagged-events.js
 /script/pixel.js
 /scriptAnalytics.js
@@ -105629,6 +105638,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||myrealty.su/counter/
 ||niknok.ru/count.asp?
 ||open.ua/stat/
+||pay.yandex.ru/web/cl/click
 ||penza-online.ru^*/userstats.pl?
 ||pinnacle.com/ru/?btag=
 ||prime.rambler.ru^$~script

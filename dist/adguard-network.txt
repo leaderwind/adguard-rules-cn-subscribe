@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612111458
-! Last modified: 2026-12-11T14:58:33Z
+! Version: 202612120741
+! Last modified: 2026-12-12T07:41:14Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47580
+! Rules: 47586
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -6705,6 +6705,7 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 @@||criteo.com/delivery/ajs.php?zoneid=$script,domain=gaus.ee
 @@||jd.com/adclick?$popup,~third-party
 ||wnacg.com/game/$image,rewrite=abp-resource:1x1-transparent-gif,domain=wnacg.com
+||app.mirozen.com^$third-party
 ||adfractal.com^$all
 ||pockett3.com^$third-party
 ||runative-syndicate.com^$popup
@@ -13665,6 +13666,7 @@ http://www.ads.$third-party
 ||react-spring.dev/assets/components-*.js$replace=/throw Error\(.\(418\)\);/null;/,domain=react-spring.dev
 ||appcms-gxr.asset.viewlift.com/build/*/client.*.js$replace=/throw Error\(.\(418\)\);/null;/,domain=gxr.world
 ||cdn.weilf.cn/Templates/*/js/esplugin.js$replace=/type: "Json"\,//,domain=jingxuanyoucheng.com
+.com/_default~widgets/$script,third-party,domain=nicovideo.jp
 ||prologuedrivers.com/js/california/dist/adShieldEdgeCacheABExp.*.js
 *$script,third-party,domain=base64decode.org
 ||wielerflits.*/api/site-loader/
@@ -13868,7 +13870,6 @@ $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com
 ||xmoviesforyou.com/dist/js/popup.js
 ||setup.ldrescdn.com/assets/js/ad-msg.js
 ||invest-tracing.com/banners/
-||portwatch-vi.xyz/assets/js/sponsor.js
 ||stuff.co.nz/api/ads/
 ||static.filecrypt.to/images/*.mp4
 ||gayforfans.com/ac.js
@@ -25960,6 +25961,7 @@ _800x80_
 ||voluumtrk.com^$document
 ||vulnerableimmigrateaboveaverage.com^$document
 ||w0we.com^$document
+||warthunder.com/*&utm_id=$document
 ||wbidder.online^$document
 ||wbidder3.com^$document
 ||we-offer.com^$document
@@ -26714,6 +26716,7 @@ _800x80_
 ||kargo.com^$third-party
 ||kiosked.com^$third-party
 ||klakus.com^$third-party
+||kleekr.com^$third-party
 ||komoona.com^$third-party
 ||kurzycz.care^$third-party
 ||laim.tv^$third-party
@@ -29399,6 +29402,7 @@ _800x80_
 ||wannaknowmysecret.com^$popup
 ||wantatop.com^$popup
 ||wargaming-aff.com^$popup
+||warthunder.com/*utm_id=$popup
 ||wasqimet.net^$popup
 ||watchadsfree.com^$popup
 ||watchcpm.com^$popup
@@ -31879,6 +31883,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||clicknplay.to/q3gSxw5.js
 ||clips4sale.com^$domain=mrdeepfakes.com
 ||cloud.hentai-moon.com/contents/hdd337st/$media
+||content.spmediacdn.com^$subdocument,third-party
 ||cover.ydgal.com/axfile/
 ||crossdresserhub.com/*.php$script
 ||cumlouder.com/nnubb.js
@@ -35977,6 +35982,7 @@ template/m1938pc/ads/*.js
 /metatraffic/track.asp?
 /metric/?mid=
 /metric/?wid=
+/metric/collector|
 /metrica/sp.js
 /metricool.js
 /metrics-backend/*
@@ -36525,8 +36531,7 @@ template/m1938pc/ads/*.js
 /screencount?vcid=
 /scribd_events?
 /script.outbound-links.js
-/script.outbound-links.pageview-props.js
-/script.outbound-links.pageview-props.revenue.js
+/script.outbound-links.pageview-props.
 /script.tagged-events.js
 /script/pixel.js
 /scriptAnalytics.js
@@ -43903,6 +43908,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||myrealty.su/counter/
 ||niknok.ru/count.asp?
 ||open.ua/stat/
+||pay.yandex.ru/web/cl/click
 ||penza-online.ru^*/userstats.pl?
 ||pinnacle.com/ru/?btag=
 ||prime.rambler.ru^$~script

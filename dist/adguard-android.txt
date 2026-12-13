@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612130001
-! Last modified: 2026-12-13T00:01:17Z
+! Version: 202612131318
+! Last modified: 2026-12-13T13:18:15Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16918
+! Rules: 16917
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -6715,7 +6715,6 @@ helper-employer.com#@#ins.adsbygoogle[data-ad-client]
 dqzboy.com#@#.ad-unit:not(.textads)
 dqzboy.com#$#.adblock-modal { display: none !important; }
 dqzboy.com#$#body.adblock-modal-active { overflow: auto !important; position: static !important; }
-445nan.com#@#.ad-box:not(#ad-banner):not(:empty)
 colamanga.com#@#.ADFooter
 colamanga.com#@#.ADInfo
 colamanga.com#@#.ADLeader

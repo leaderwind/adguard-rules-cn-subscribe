@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Scriptlet
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612130001
-! Last modified: 2026-12-13T00:01:17Z
+! Version: 202612131318
+! Last modified: 2026-12-13T13:18:15Z
 ! Layers: scriptlet
 ! Mode: standard
-! Rules: 5736
+! Rules: 5737
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -2502,6 +2502,7 @@ tportal.hr#%#//scriptlet("remove-class", "advertisingActive", "div.gpElement.has
 tportal.hr#%#//scriptlet('json-prune', 'options.displayBannerAfterEntry')
 tportal.hr#%#//scriptlet('set-constant', 'Object.prototype.displayBannerAfterEntry', 'emptyObj')
 sultanovic.info#%#//scriptlet('set-constant', 'uShowAdBanner', 'noopFunc')
+titulky.com#@%#//scriptlet('ubo-set', 'xmxalr', '')
 seznam.cz#%#//scriptlet('set-cookie', '__nttd', '1')
 armyweb.cz#%#//scriptlet('abort-current-inline-script', '$', '24hpopup')
 bombuj.si#%#//scriptlet('remove-attr', 'href', '#players a[target="_blank"]')

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612131318
-! Last modified: 2026-12-13T13:18:15Z
+! Version: 202612140501
+! Last modified: 2026-12-14T05:01:43Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16917
+! Rules: 16919
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -1546,6 +1546,7 @@ wss://*/api/wss/GetNotReadCount$third-party
 ||205.209.138.102^
 ||23.231.151.252^
 ||trafficmanager.net/o.js
+||rrunion.com^$third-party
 ||1133.cc^$third-party
 ||1188.com^$third-party
 ||1fxs.com^$third-party
@@ -9362,6 +9363,7 @@ newduba.cn###jq_youxi
 ##a[href*=".xacg.info/"]
 ##button[onclick*=".xacg.info/"]
 159i.net##.a3
+91porna.com##.ssp-layout
 mousetester.cn##.sb
 mousetester.cn##.promos
 wenshushu.cn##.not-tree > .mer-item

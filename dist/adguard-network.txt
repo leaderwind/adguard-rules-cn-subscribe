@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612161856
-! Last modified: 2026-12-16T18:56:14Z
+! Version: 202612170056
+! Last modified: 2026-12-17T00:56:11Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47593
+! Rules: 47600
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -26264,6 +26264,7 @@ _800x80_
 ||adversal.com^$third-party
 ||adverticum.net^$third-party
 ||advertise.com^$third-party
+||advertise.sh^$third-party
 ||advertisespace.com^$third-party
 ||advertising365.com^$third-party
 ||advertnative.com^$third-party
@@ -30944,6 +30945,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||api.production.k8s.y3o.tv/nevarro/video-ads/$domain=yallo.tv
 ||api.thefinancialexpress.com.bd/api/ads/
 ||apkcube.com/loader.js
+||apkcube.com/vxcobygygr.js
 ||app.mps.vsnt.net/fetch/ext/load-rottentomatoes-web.js$domain=rottentomatoes.com
 ||appteka.store/api/banners?
 ||aps.dz/en/_next/*banner$image
@@ -32224,6 +32226,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||sexvid.pro/knxx/
 ||sexvid.pro/rrt/
 ||sexvid.xxx/ghjk/
+||sexvid.xxx/orca/
 ||simpcity.network/smp/
 ||simply-hentai.com/prod/
 ||sleazyneasy.com/contents/images-banners/
@@ -36630,6 +36633,7 @@ template/m1938pc/ads/*.js
 /shreddit/perfMetrics
 /sig/1?domain=
 /silveregg/js/cookie_lib.js
+/simple.gif?*&hostname=$image
 /simple_reach.js
 /simtracker.min.js
 /site24x7rum-min.js
@@ -43509,6 +43513,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||wieistmeineip.de/ip-address/$third-party
 ||wo-cloud.com^$ping
 ||xnewsletter.de/count/counter.php?
+||checkout.tabby.ai/dp-event-collector/
 ||shofonline.org/javashofnet/ti.js
 ||wsimg.com/signals/$script,third-party
 ||wsimg.com/traffic-assets/$script,third-party
@@ -44176,6 +44181,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||beforeitsnews.com/core/ajax/counter/count.php^
 ||behance.net/log
 ||behance.net/v2/logs
+||benzinga.com/www/data_collector
 ||bestpornsites.tv/i/js/extra/metrics.js
 ||bgro41vnmb.execute-api.us-east-2.amazonaws.com/production$domain=masterworks.com
 ||bhphotovideo.com/aperture/shared/js/dataLayer.js
@@ -46052,6 +46058,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||2m.ma/tracking/
 ||khamsat.com/ajax/account_stats?
 ||mosoah.com/analytics.js
+||razi.sa/_app/e/api/s/track
 ||strema.top/ping/?
 ||klix.ba/pixel/
 ||104.com.tw/log/

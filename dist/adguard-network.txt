@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612170056
-! Last modified: 2026-12-17T00:56:11Z
+! Version: 202612170712
+! Last modified: 2026-12-17T07:12:58Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47600
+! Rules: 47601
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -13492,6 +13492,7 @@ _ad_content.
 /getStartPageAds
 /getads?
 /tghr.js$script
+/wp-content/plugins/host-links-manager/assets/hlm-ads.js^
 ://link-file-*.*.*/*/$popup
 /services/*^ix=*&rt=$third-party,script
 /wp-content/plugins/bw-newstack-addon-monetization/*

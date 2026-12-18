@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Content
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612181743
-! Last modified: 2026-12-18T17:43:26Z
+! Version: 202612182157
+! Last modified: 2026-12-18T21:57:26Z
 ! Layers: content
 ! Mode: standard
-! Rules: 64441
+! Rules: 64445
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -18695,6 +18695,9 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+primevid.click##body > a#aaaa[target="_blank"]
+greatandhra.com###taboola-below-home-thumbnails
+greatandhra.com##.advertisement-slot
 androidauthority.com##div.e_d > div:has(> p > a[href="https://www.androidauthority.com/external-links/"])
 pornhub.org,pornhub.com##.livesex
 enf-cmnf.cc##.enfcmnf-adblock
@@ -20855,7 +20858,7 @@ pornbaker.com##.related-videos .row > div[class]:has(> #special-block)
 apespace.io##.contents > .flex > .border-b:has(> div[class^="h-"] > #display-header > a[href="https://apespace.io/advertise"])
 apespace.io##div[class^="mx-auto"][class*="h-"]:has(> div[data-display-source="apespace"] > a[href="https://apespace.io/advertise"])
 brighteon.com##.BrowseVideoAds
-travel.prayersbase.com##.code-block:has(> ins.adsbygoogle)
+greatandhra.com,travel.prayersbase.com##.code-block:has(> ins.adsbygoogle)
 etherscan.io##.d-flex.card-body > div[data-nosnippet=""] > div[style^="min-height:"]
 bscscan.com##.search-panel-ads
 solscan.io#?#div.items-stretch.shrink-0 > .box-border:has(> div.dark\:shadow-mDark > div.flex:contains(Sponsored))
@@ -60644,6 +60647,7 @@ dailystar.co.uk#$?#[data-testid="commercial-above-header-box-1"] { remove: true;
 datanodes.to#$#.bg-white\/50.border.p-8 { visibility:hidden !important; }
 distrowatch.com#$#.TablesTitle > div:not([style="padding"]) { width:100%; }
 hindustantimes.com#$#body { padding-top:0; }
+hltv.org#$#body[data-href] { background-image:none; }
 iflscience.com#$##Billboard { height:0px; }
 ilmeteo.it#$##banner-mnz-topleft { height:80px; }
 metoffice.gov.uk#$#.header { top:0; }

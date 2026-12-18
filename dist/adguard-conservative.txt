@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612181118
-! Last modified: 2026-12-18T11:18:13Z
+! Version: 202612181743
+! Last modified: 2026-12-18T17:43:26Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109446
+! Rules: 109452
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -329,7 +329,6 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 ||girigirilove.com/upload/banner*.gif
 ||javlibrary.com/img/bnr*.gif
 ||javlibrary.com/js/b3nr*.js
-.gif^$image,third-party,domain=4hu.tv|g655p8.com|d44t95.com
 ||ikanbot.com/resources/common.js?v=$script
 ||peachring.com/new-page/js/human-verify.js$script
 ||guazimanhua.com/assets/reader/mobile*-ad.js
@@ -790,6 +789,8 @@ xhtml?$domain=kanshu8.net
 ||s3.amazonaws.com/dmas-public/sitemaji/vast.xml$domain=dailymotion.com
 ||c.mipcdn.com/static/*/mip-ad/mip-ad.js
 ||mycodes.net/js/*.js
+.gif^$image,third-party,domain=4hu.tv|g655p8.com|d44t95.com|32y9de.com
+||portal.instruno.com/public3/json/a.json
 ||banzhu*.com/js/cdn.js$~third-party
 ||banzhu*.com/js/html*.js$~third-party
 ||banzhu*.net/js/cdn.js$~third-party
@@ -6937,8 +6938,6 @@ lupanda.tw##div[style="min-width: 300px; min-height:400px;"]
 xfastest.com##.xfastest-header-ad
 xfastest.com##div[class]:has(> div#xf728):not(#style_important)
 3dmgame.com##.downlwrap > div[style="width:274px;height:368px; overflow: hidden;float:right;position: relative;margin-top:  45px;"]
-g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
-g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
 huangguoai.com##.hg-ssp-slot
 programme.tvb.com##.tvb-ads--empty
 adersaytech.com##.adersay-ad
@@ -8467,6 +8466,8 @@ wmsj.pw##[class^="asb-"]
 baozimh.org,bzmh.org,g-mh.org,godamh.com,manhuafree.com,sportsplanetmag.com##.adshow
 csdn.net##li[data-type="ad"]
 csdn.net###footerRightAds
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
+32y9de.com,g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
 ##div[style^="position:fixed; bottom:"][style$="vw;background: #000;opacity:0.01;"]
 ~leynwell.top##body > [style^="display: block; width: 100%; height:"]:empty
 ~leynwell.top##body > [style^="display: block; width: 100%; height:"]:empty ~ :not(div)[style^="display: block; z-index: "]
@@ -25702,6 +25703,7 @@ jquery-1.8.3.min.js$domain=straemplay.*|stemplay.*|steamplay.*|steanplay.*|strea
 ||cdn.livetv*.me/img/tmp/1x.png
 ||cdn.livetv*.me/*/getbanner.php
 ||ii.apl*.me/js/pop.js
+||video-pr.xhcdn.com/*/prerolls/
 ||xhvid.com/*/vast?
 &spotPageType=$domain=xhamster44.desi|xhamster43.desi|fullxh.com|interxh.site|xhspot.com|xhwide5.com|xhchannel.com|xhtotal.com|xhtree.com|xhwide2.com|xhlease.world|xhamsterporno.mx|valuexh.life|xhdate.world|xhbranch5.com|galleryxh.site|xhbig.com|xhaccess.com|xhofficial.com|seexh.com|xhamster42.desi|xhvid.com|xhamster20.desi|xhamster19.desi|xhwebsite2.com|xhamster18.desi|xhadult3.com|xhadult2.com|xhmoon5.com|xhwide1.com|xhamster3.com|xhplanet2.com|megaxh.com|xhamster16.*|xhamster.com|xhamster2.com|xhamster7.com|xhamster8.com|xhamster9.com|xhamster10.com|xhamster12.com|xhamster13.*|xhamster14.com|xhamster15.com|xhamster17.*|xhamster18.*|xhamster19.com|xhamster1.desi|xhamster2.desi|xhamster3.*|xhamster4.desi|xhamster22.com|xhamster27.com|openxh.com|xhamster5.desi|xhopen.com|openxh1.com|xhamster40.com|xhamster.one|xhamster.desi|colourxh.site|tr.usbxh.life|tr.myxh.today|xhamster46.desi|xhplus.live|xhwebsite.com
 .json?status=null&message=request$domain=xhamster44.desi|xhamster43.desi|fullxh.com|interxh.site|xhspot.com|xhwide5.com|xhchannel.com|xhtotal.com|xhtree.com|xhwide2.com|xhlease.world|xhamsterporno.mx|valuexh.life|xhdate.world|xhbranch5.com|galleryxh.site|xhbig.com|xhaccess.com|xhofficial.com|seexh.com|xhamster42.desi|xhvid.com|xhamster20.desi|xhamster19.desi|xhwebsite2.com|xhamster18.desi|xhadult3.com|xhadult2.com|xhmoon5.com|xhwide1.com|xhamster3.com|xhplanet2.com|megaxh.com|xhamster16.*|xhamster.com|xhamster2.com|xhamster7.com|xhamster8.com|xhamster9.com|xhamster10.com|xhamster12.com|xhamster13.*|xhamster14.com|xhamster15.com|xhamster17.*|xhamster18.*|xhamster19.com|xhamster1.desi|xhamster2.desi|xhamster3.*|xhamster4.desi|xhamster22.com|xhamster27.com|openxh.com|xhamster5.desi|xhopen.com|openxh1.com|xhamster40.com|xhamster.one|xhamster.desi|colourxh.site|tr.usbxh.life|tr.myxh.today|xhamster46.desi|xhplus.live|xhwebsite.com
@@ -25809,6 +25811,7 @@ jquery-1.8.3.min.js$domain=straemplay.*|stemplay.*|steamplay.*|steanplay.*|strea
 ||daily-sun.com/assets/images/banner/
 ||hotscope.tv/_next/static/chunks/pages/go-$script,~third-party
 ||pornpaw.com/never.js
+||leeapk.com^$referrerpolicy=origin
 /^https?:\/\/pahe\.ink\/[0-9a-f]{10}\/[0-9a-f]{8}-[bp]/$script,domain=pahe.ink
 /^https?:\/\/pahe\.ink\/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]\/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]-[bp]/$script,domain=pahe.ink
 ||edgeservices.bing.com/edgesvc/turing/BingChatAdsFetch?showonlyads
@@ -34089,6 +34092,7 @@ _800x80_
 ||emotomalf.com^$popup
 ||endlessloveonline.online^$popup
 ||endorico.com^$popup
+||eng45.com^$popup
 ||enloweb.com^$popup
 ||enrtx.com^$popup
 ||entainpartners.com^$popup,third-party
@@ -39843,7 +39847,7 @@ wired.com#$#.ad.ad-body.ad-slot.ad-content.ad-frame.ad-item.ad-section.ad-text.a
 katfile.online###adb-overlay
 apkgep.com,djbasskingg.com,gcamupdater.com,livebiz.in,tvserialnews.in,gadii.in,dailycaptchawork.com,rlx32.com,primepropertynow.com,kdvqi.xyz,ehinditimes.com,rlx7.com,almafhm.online,androidonepro.com,bosejk.in,cinema-3d.xyz,everydaytechvams.com,gfx-station.com,hindisink.com,innateblogger.com,mobiranking.com,movies4u.*,princetechzone.in,rlxoff.com,rlxtech24h.com,stream2watch.*,to-travel.net,treasl.com,yjiur.xyz##.popup
 apkgep.com,djbasskingg.com,gcamupdater.com,livebiz.in,tvserialnews.in,gadii.in,dailycaptchawork.com,rlx32.com,primepropertynow.com,kdvqi.xyz,ehinditimes.com,rlx7.com,almafhm.online,androidonepro.com,bosejk.in,cinema-3d.xyz,everydaytechvams.com,gfx-station.com,hindisink.com,innateblogger.com,mobiranking.com,movies4u.*,princetechzone.in,rlxoff.com,rlxtech24h.com,stream2watch.*,to-travel.net,treasl.com,yjiur.xyz##.overlay
-apkgep.com,djbasskingg.com,gcamupdater.com,livebiz.in,tvserialnews.in,gadii.in,dailycaptchawork.com,rlx32.com,primepropertynow.com,kdvqi.xyz,ehinditimes.com,rlx7.com,almafhm.online,androidonepro.com,bosejk.in,cinema-3d.xyz,everydaytechvams.com,gfx-station.com,hindisink.com,innateblogger.com,mobiranking.com,movies4u.*,princetechzone.in,rlxoff.com,rlxtech24h.com,stream2watch.*,to-travel.net,treasl.com,yjiur.xyz##.popSc
+starballtv15.blogspot.com,apkgep.com,djbasskingg.com,gcamupdater.com,livebiz.in,tvserialnews.in,gadii.in,dailycaptchawork.com,rlx32.com,primepropertynow.com,kdvqi.xyz,ehinditimes.com,rlx7.com,almafhm.online,androidonepro.com,bosejk.in,cinema-3d.xyz,everydaytechvams.com,gfx-station.com,hindisink.com,innateblogger.com,mobiranking.com,movies4u.*,princetechzone.in,rlxoff.com,rlxtech24h.com,stream2watch.*,to-travel.net,treasl.com,yjiur.xyz##.popSc
 primepropertynow.com,kdvqi.xyz#@#div[id^="div-gpt-"]
 primepropertynow.com,kdvqi.xyz#@#[id^="div-gpt-ad"]
 airlive.net#$##rb-checktag > .adsbygoogle { display: block !important; }
@@ -49230,6 +49234,7 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+androidauthority.com##div.e_d > div:has(> p > a[href="https://www.androidauthority.com/external-links/"])
 pornhub.org,pornhub.com##.livesex
 enf-cmnf.cc##.enfcmnf-adblock
 upday.com##div[data-ad-unless]
@@ -95873,7 +95878,6 @@ yatu.tv##.dplayer-web-fullscreen-fix #tburl,#loadtop,[id^=myas],#myds1,#daohang
 ||35.227.234.222^
 ||35.232.188.118^
 ||betvictor.com*&utm_campaign=$popup
-||eng45.com^$popup
 ||wizslots.com*&utm_campaign=$popup
 ||130.211.$popup,third-party,domain=~in-addr.arpa
 ||216.21.13.$popup,domain=~in-addr.arpa
@@ -96189,6 +96193,7 @@ datanodes.to##.bg-white\/50.border.p-8 {visibility:hidden !important;}
 distrowatch.com##.TablesTitle > div:not([style="padding"]) {width:100%;}
 euronews.com###o-site-hr__leaderboard-wallpaper.u-show-for-xlarge {remove:true;}
 hindustantimes.com##body {padding-top:0;}
+hltv.org##body[data-href] {background-image:none;}
 iflscience.com###Billboard {height:0px;}
 ilmeteo.it###banner-mnz-topleft {height:80px;}
 metoffice.gov.uk##.header {top:0;}
@@ -99562,6 +99567,7 @@ _WebVitalsReporter_
 .umusic-online.com^*/o.gif
 .useinsider.com/pixel?$image
 .vzbv.de/-open2/$image
+.vzbv.de/-open3/$image
 .warehousefashion.com/warehouse/e/$image
 .webex.com/q/
 .wix.com/_api/ping/

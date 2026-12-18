@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612181118
-! Last modified: 2026-12-18T11:18:13Z
+! Version: 202612181743
+! Last modified: 2026-12-18T17:43:26Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16928
+! Rules: 16930
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -334,7 +334,6 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 ||girigirilove.com/upload/banner*.gif
 ||javlibrary.com/img/bnr*.gif
 ||javlibrary.com/js/b3nr*.js
-.gif^$image,third-party,domain=4hu.tv|g655p8.com|d44t95.com
 ||ikanbot.com/resources/common.js?v=$script
 ||peachring.com/new-page/js/human-verify.js$script
 ||guazimanhua.com/assets/reader/mobile*-ad.js
@@ -795,6 +794,8 @@ xhtml?$domain=kanshu8.net
 ||s3.amazonaws.com/dmas-public/sitemaji/vast.xml$domain=dailymotion.com
 ||c.mipcdn.com/static/*/mip-ad/mip-ad.js
 ||mycodes.net/js/*.js
+.gif^$image,third-party,domain=4hu.tv|g655p8.com|d44t95.com|32y9de.com
+||portal.instruno.com/public3/json/a.json
 ||banzhu*.com/js/cdn.js$~third-party
 ||banzhu*.com/js/html*.js$~third-party
 ||banzhu*.net/js/cdn.js$~third-party
@@ -6979,8 +6980,6 @@ lupanda.tw##div[style="min-width: 300px; min-height:400px;"]
 xfastest.com##.xfastest-header-ad
 xfastest.com##div[class]:has(> div#xf728):not(#style_important)
 3dmgame.com##.downlwrap > div[style="width:274px;height:368px; overflow: hidden;float:right;position: relative;margin-top:  45px;"]
-g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
-g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
 huangguoai.com##.hg-ssp-slot
 programme.tvb.com##.tvb-ads--empty
 adersaytech.com##.adersay-ad
@@ -8509,6 +8508,8 @@ wmsj.pw##[class^="asb-"]
 baozimh.org,bzmh.org,g-mh.org,godamh.com,manhuafree.com,sportsplanetmag.com##.adshow
 csdn.net##li[data-type="ad"]
 csdn.net###footerRightAds
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
+32y9de.com,g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
 ~github.com$$script:contains(_mJd5Y2FNOfYm62LY5FuY7O5Yc6)
 ~github.com$$script:contains(/document\.write[^|&%$#@!]{0,400}:8007"\+"\/cc\//)
 ~github.com$$script:contains(F6O2cY=Fa[67c}vFvvcY85cYaa)
@@ -15118,9 +15119,6 @@ xchina01.com#%#//scriptlet('set-constant', '__ad_free', 'true')
 nnyy.in#%#//scriptlet('m3u-prune', 'adjump', '.m3u8')
 17yoo.cn#%#//scriptlet('trusted-json-set', 'Object.prototype.hasOwnProperty', '$.adData.*', '$remove$', '', 'this', 'setState')
 vikacg.com#%#//scriptlet('json-prune', 'data.item data.ads')
-g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('set-local-storage-item', '/^__ad/', '$remove$')
-g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('set-constant', 'Object.prototype.getAd', 'noopFunc')
-g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('prevent-setTimeout', 'getAd')
 ikanbot.com#%#//scriptlet('prevent-window-open', '_blank')
 peachring.com#%#//scriptlet('remove-class', 'hv-pending', 'html')
 peachring.com#%#//scriptlet('prevent-navigation', '/popunder')
@@ -15197,6 +15195,10 @@ league-funny.com#%#//scriptlet('json-prune', 'pageProps.adSystem props.pageProps
 league-funny.com#%#//scriptlet('set-constant', '__NEXT_DATA__.props.pageProps.adSystem', 'emptyArr')
 nb.zol.com.cn#%#//scriptlet('set-cookie', 'getIsToJd', '1')
 ofiii.com#%#//scriptlet('json-prune-fetch-response', 'prerolls midrolls postrolls comm_ad house_ad pause_ad block_ad end_ad exit_ad pin_ad content_pool vertical_ad elements', '', 'api/v1/detail')
+32y9de.com,g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('ubo-set-local-storage-item', '/^__ad/', '$remove$')
+32y9de.com,g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('set-local-storage-item', '/^__ad/', '$remove$')
+32y9de.com,g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('set-constant', 'Object.prototype.getAd', 'noopFunc')
+32y9de.com,g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('prevent-setTimeout', 'getAd')
 banzhu1111111.com,banzhu2222222.com,banzhu3333333.com,banzhu4444444.com,banzhu5555555.com,banzhu6666666.com,banzhu7777777.com,banzhu8888888.com,banzhu9999999.com#%#//scriptlet('abort-current-inline-script', 'document.getElementsByTagName', '_mtj')
 fxshu.top,360lele.cc,huoqwk.com,wap.biqugewx.info#%#//scriptlet('prevent-setTimeout', 'addEventListener("touchstart"')
 enhuku.com#%#//scriptlet('set-constant', 'adObj', 'noopFunc')

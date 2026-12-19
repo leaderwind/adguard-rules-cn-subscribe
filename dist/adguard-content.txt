@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Content
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612191406
-! Last modified: 2026-12-19T14:06:55Z
+! Version: 202612191822
+! Last modified: 2026-12-19T18:22:25Z
 ! Layers: content
 ! Mode: standard
-! Rules: 64442
+! Rules: 64443
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -18750,8 +18750,8 @@ cumcams.cc##.author__ads
 redgifs.com##.liveAdButton
 wionews.com##div[class*="adsBlock"]
 graziamagazine.com##div[data-actirise-slot]:not(#style_important)
-portwatch-vi.xyz##.hero-copy > div:has(> div > a[rel~="sponsored"])
-portwatch-vi.xyz##main > section.wrap:has(> div a[rel~="sponsored"])
+portwatch-vi.xyz##.hero-copy > div:has(> div > a[href^="https://www.instant-gaming.com/"])
+portwatch-vi.xyz##main > section.wrap:has(> div a[href^="https://www.instant-gaming.com/"])
 komonews.com##div[class^="UserCommenting_commentingAd"]
 instasaver.io##.w-full > div.mt-2:has(> div.py-2 > div.flex > ins.adsbygoogle)
 elisworld.tv##.ew-ad
@@ -59695,6 +59695,7 @@ windowsreport.com##section.hide-mbl:has(a[href^="https://out.reflectormedia.com/
 hwbusters.com##section.widget:has(> div[data-hwbus-trackbid])
 thehansindia.com##section:has(> .to-be-async-loaded-ad)
 thehansindia.com##section:has(> [class*="level_ad"])
+wallapop.com##section:has(> article [class*="_RetrievalItemCard__highlighted"])
 pixiv.net##section:has(> div > div > iframe[name="illusttop_appeal"])
 tripadvisor.*##section[data-automation$="_AdPlaceholder"]:has(.txxUo)
 homedepot.com##section[id^="browse-search-pods-"] > div.browse-search__pod:has(div.product-sponsored)

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612191822
-! Last modified: 2026-12-19T18:22:25Z
+! Version: 202612192206
+! Last modified: 2026-12-19T22:06:47Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47633
+! Rules: 47630
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -9238,8 +9238,6 @@ $script,xmlhttprequest,redirect-rule=noopjs,domain=freesolana.top
 @@||googletagmanager.com/gtag/js$domain=faucetofbob.xyz
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=imagetotext.info
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,important,domain=imagetotext.info
-||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=noopjs,domain=itscybertech.com|premiumebooks.*
-@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=itscybertech.com|premiumebooks.*
 @@||tv.ads.spotx.tv^$domain=rakuten.tv
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=coin-free.com
 @@||ad.a-ads.com/*?size=$domain=larvelfaucet.com
@@ -15744,7 +15742,7 @@ $subdocument,third-party,domain=getthot.com|search.gametarget.eu
 ||webtorrent.io/img/supporters/express-vpn-banner.png
 ||biguz.net/vast*.php
 /fakethebitch\.com\/\d?\.php/$domain=fakethebitch.com
-/nb/*$script,domain=pornhex.com|159i.com|pornyfap.com|imgtorrnt.in|shameless.com|imgdone.com|webcamshows.org|ipicture.su|porndr.com|noodlemagazine.com|picmoza.com|cumlouder.com|hot-sex-photos.com
+/nb/*$script,domain=pornhex.com|159i.com|pornyfap.com|shameless.com|imgdone.com|webcamshows.org|ipicture.su|porndr.com|noodlemagazine.com|picmoza.com|cumlouder.com|hot-sex-photos.com
 ||filmdaily.co/wp-content/uploads/*/bovegas-banner-5500.jpg
 ||filmdaily.co/wp-content/uploads/*/Casino_Model_Theme_300x250px-gif.gif
 ||xxxadd.com/js/hrqst.js
@@ -16507,7 +16505,6 @@ stun:34.70.28.179^$domain=yts.lt
 ||gottanut.com/addons/blad.php
 ||gottanut.com/assets/js/fdl.js
 ||pornkino.cc/wp-content/themes/retrotube/nex1.js
-||chaturgirl.com/affiliates/$subdocument,redirect=nooptext,important,domain=imgtorrnt.in
 /poppy^$script,domain=pornq.com|see.xxx
 ||watchpornfree.info/wp-content/themes/toroflix/nex1.
 ||scatboi.com/banner/

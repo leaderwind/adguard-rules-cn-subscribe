@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612200054
-! Last modified: 2026-12-20T00:54:58Z
+! Version: 202612200615
+! Last modified: 2026-12-20T06:15:18Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16923
+! Rules: 16924
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -6076,6 +6076,7 @@ meijutt.*/js/pcjs/
 ||17ce.com^*_$image
 /exads-adblock-$image
 ||18comic.*/media/albums/*?$media
+||4hu.tv/json/i/*.json
 ||instruno.com/public3/json/i/*.json
 .gif|$domain=99re.com
 /99rejs/js/adv
@@ -14631,7 +14632,7 @@ guailie.com#@#.google-ad
 18comic.ink,18comic.org,18comic.vip,comic18j-ada.work##a[href*="//"]:not([href*="18c"]) > img + [style]
 18comic.ink,18comic.org,18comic.vip,comic18j-ada.work##div[data-group][data-width="300"]
 18comic.ink,18comic.org,18comic.vip,comic18j-ada.work##style + div[style="cursor: pointer; position: relative;"]
-###__nuxt img[decoding="async"][loading="eager"][src^="data"]
+###__nuxt img[decoding="async"][loading="eager"][src*="gif"]
 58.com###rightRetui
 58.com##.S_table_ding_box
 58.com##.topinfos

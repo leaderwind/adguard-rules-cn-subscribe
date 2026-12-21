@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612210201
-! Last modified: 2026-12-21T02:01:03Z
+! Version: 202612210848
+! Last modified: 2026-12-21T08:48:36Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109452
+! Rules: 109466
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -15887,6 +15887,10 @@ ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
 ||claimfey.com/cryptonews/wp-content/uploads/bqanwcfp.js
 @@||static.trafficjunky.com/ab/ads_test.js$domain=bztube.com|hotovs.com|insuredhome.org|nudegista.com|pornluck.com|vidd.se|redtube.*|youpornru.com|tube8.com|tube8.es|tube8.fr|tube8.net|pornhub.com|pornhub.org|pornhub.net
 @@://www.exoclick.com/ads.js|
+||playhdporn.com/payperview/js/ppv-track.js
+@@||starballtv15.blogspot.com^$generichide
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=starballtv15.blogspot.com
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=starballtv15.blogspot.com
 ||autoblog.com/.api/admiral
 @@||ssl.p.jwpcdn.com/player/plugins/vast/v/*/vast.js$domain=puregirl.tv
 @@.js|$xmlhttprequest,domain=anobii.com
@@ -15898,7 +15902,7 @@ ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
 ||mega4upload.net/js/dlcheck.js$important
 @@||mega4upload.net/*.js$domain=mega4upload.net
 @@||mega4upload.net/*.php$domain=mega4upload.net
-/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\/.+\.js/$script,~third-party,domain=fcportables.com|filecatchers.com
+/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\/.+\.m?js/$script,~third-party,domain=fcportables.com|filecatchers.com
 @@||fcportables.com^$generichide
 @@||filecatchers.com^$generichide
 @@.js|$xmlhttprequest,domain=fcportables.com|filecatchers.com
@@ -21841,6 +21845,8 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com|zinchanmanga.com|yaoimangaonline.com|tututweak.app|mangaraw.ai|eromanga-show.com|hentai-one.com|hentaipaw.com|nukibooks.com|paipancon.com|jgvdata.com|youtubevanced.com|pandamtl.com|mangaplus.shueisha.tv|shueisharaw.tv
 ||linksconsole.com/ad-system/
 ||misc-api.feathermc.com/*/ads/ad_units?
+||thedailystar.net/sites/default/files/*_banner/index.html
+||onlymilfporn.com/static/js/breakingbad.js
 ||bxpway.org/player/jw8/vast.js
 ||vidstur.com/ads/preroll?
 ||upday.com/api/ads/
@@ -22248,6 +22254,8 @@ $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com
 ||sourceforge.net/about/floating_sitewide
 ||sourceforge.net/about/sitewidetop
 ||sourceforge.net/about/sitewide_float
+||sourceforge.net/about/sitetop
+||sourceforge.net/about/mobile_unit
 ||nelomanga.net/videos/*.mp4
 /images/bns/*$domain=natomanga.com|nelomanga.net
 ||mangakakalove.com/js/ads/clck-adu-kklgg.js
@@ -49216,6 +49224,11 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+thedailystar.net##.block-dfp-block
+playhdporn.com##.container > .footer-margin:has(> div > div.bottom-adv)
+imhentai.xxx##.site-promo-banner
+indiansexstories3.com##ul.grid-temp > li:has(> .ad)
+indiansexstories3.com##.below-vid-ad
 dailymail.com##.watermark
 dailymail.com##li:has(> [position^="mpu_puff"])
 primevid.click##body > a#aaaa[target="_blank"]
@@ -50126,7 +50139,6 @@ masrawytrend.com###adx-interstitial
 underhentai.net#?#.row > article.post-card:has(> a[href] > div.img-wrapper > div.badge:contains(/^AD$/g))
 underhentai.net##menu > li:has(> a[href="/games/"])
 openinbox.io#?#.overflow-hidden.w-full:has(> div.text-center:contains(Advertisement))
-topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com##a[rel~="sponsored"]
 jerkmotion.com##div[style="min-height: 90px;"]
 babastream.top##a[href^="https://omg10.com/"]
 hunkypinoy.com##.a-wrap-base
@@ -50660,7 +50672,7 @@ kickasstorrents.to###sidebar > div.sliderbox:has(> ul#friendsLinks)
 elamigosedition.com##.side-b:has(> div[style] > a[href^="https://www.etsy.com/"])
 gayxnow.com##ul.grid-temp > li.livecam
 gayxnow.com##ul.grid-temp > li.spot
-kissjav.com,kissjav.li,kissjav.*,gayxnow.com##.col-asside
+indiansexstories3.com,kissjav.com,kissjav.li,kissjav.*,gayxnow.com##.col-asside
 trannymovs.com##.block-video > .video-holder > .sponsor
 kdvqi.xyz,ehinditimes.com##div[class^="stickyAd"]
 rclone.org##.col-sidebar > div.card:has(> div.card-body > a[href][target="_blank"][rel="noopener"])
@@ -51122,6 +51134,7 @@ sourceforge.net##[id][data-nosnippet]:not(#style_important):has(> div:is([class*
 sourceforge.net##[id*="-coding-bar"]
 sourceforge.net##body [id^="vibe-main-row"]:not(#style_important)
 sourceforge.net##.l-side-column .m-sidebar-widget:has(> .body > .standard > div[data-dest*="bannerid="])
+slashdot.org###top-banner-placeholder
 engadget.com##.items-start.flex > div.ml-0 > .flex-wrap > li.box-border:has(> div[data-test="streamad"])
 nelomanga.net##.js-banner-ai-home
 natomanga.com,nelomanga.net,mangakakalove.com,mangabats.com,manganato.gg##.ads-contain-v2
@@ -59866,7 +59879,7 @@ afly.pro##center > a[href*="?utm_source"]
 streamcr7.com##.container > a[href].btn-outline-primary
 sundryfiles.com##.download-timer-text + div[style="text-align:center;font-size:13px;color:#a1a1a1;"]
 news18.com##.pani-wid
-vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
+thedailystar.net,topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com,vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
 healthcare-digital.com,telcomagazine.com,technologymagazine.com,fintechmagazine.com,zerohedge.com##div[class^="Advert_"]
 dfiles.eu##iframe[width="240px"][height="800px"]
 getnada.com###__layout > div > div > .pb-4.justify-center.w-full
@@ -62257,7 +62270,7 @@ youjizz.com##a[href^="//"][target="_blank"]:not([href*="https://www.youjizz.com"
 proporn.com,drtuber.com##.abtext
 bobs-tube.com##a[onclick*="_gaq.push(['_trackEvent',"]
 bobs-tube.com##.social-bookmarks
-fapgoat.com,porn4fans.me,porn4fans.com,fyxxr.to,hihentaiporn.com,watchporn.to,camwhores.tv,japan-whores.com,thothub.vip,3dporndude.com,xcadr.tv,fapnow.xxx,bobs-tube.com##.fp-brand
+xmegadrive.com,fapgoat.com,porn4fans.me,porn4fans.com,fyxxr.to,hihentaiporn.com,watchporn.to,camwhores.tv,japan-whores.com,thothub.vip,3dporndude.com,xcadr.tv,fapnow.xxx,bobs-tube.com##.fp-brand
 popsugar.com,popsugar.co.uk###pubexchange_below_content
 weightlossgroove.com##.adsense_wrapper
 bleachernation.com##.row > .post-list > [class^="code-block code-block-"][style="margin: 8px auto; text-align: center; clear: both;"]
@@ -67359,6 +67372,7 @@ youtube.com#@#body > ytd-app > #content.ytd-app.style-scope > tp-yt-app-drawer#g
 javcrave.com#@#.widget_custom_html
 nybooks.com#@#.top-ad-wrapper
 nybooks.com##.ad-spacing
+onlymilfporn.com#@#.ad-link
 fextralife.com#@#.affiliate:not(body)
 convertcase.net#@#.ads-mobile
 convertcase.net#@#.ads-desktop

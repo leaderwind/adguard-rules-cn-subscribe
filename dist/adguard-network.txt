@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612210201
-! Last modified: 2026-12-21T02:01:03Z
+! Version: 202612210848
+! Last modified: 2026-12-21T08:48:36Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47631
+! Rules: 47639
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -7587,6 +7587,10 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 ||claimfey.com/cryptonews/wp-content/uploads/bqanwcfp.js
 @@||static.trafficjunky.com/ab/ads_test.js$domain=bztube.com|hotovs.com|insuredhome.org|nudegista.com|pornluck.com|vidd.se|redtube.*|youpornru.com|tube8.com|tube8.es|tube8.fr|tube8.net|pornhub.com|pornhub.org|pornhub.net
 @@://www.exoclick.com/ads.js|
+||playhdporn.com/payperview/js/ppv-track.js
+@@||starballtv15.blogspot.com^$generichide
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=starballtv15.blogspot.com
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=starballtv15.blogspot.com
 ||autoblog.com/.api/admiral
 @@||ssl.p.jwpcdn.com/player/plugins/vast/v/*/vast.js$domain=puregirl.tv
 @@.js|$xmlhttprequest,domain=anobii.com
@@ -7598,7 +7602,7 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 ||mega4upload.net/js/dlcheck.js$important
 @@||mega4upload.net/*.js$domain=mega4upload.net
 @@||mega4upload.net/*.php$domain=mega4upload.net
-/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\/.+\.js/$script,~third-party,domain=fcportables.com|filecatchers.com
+/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\/.+\.m?js/$script,~third-party,domain=fcportables.com|filecatchers.com
 @@||fcportables.com^$generichide
 @@||filecatchers.com^$generichide
 @@.js|$xmlhttprequest,domain=fcportables.com|filecatchers.com
@@ -13871,6 +13875,8 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com|zinchanmanga.com|yaoimangaonline.com|tututweak.app|mangaraw.ai|eromanga-show.com|hentai-one.com|hentaipaw.com|nukibooks.com|paipancon.com|jgvdata.com|youtubevanced.com|pandamtl.com|mangaplus.shueisha.tv|shueisharaw.tv
 ||linksconsole.com/ad-system/
 ||misc-api.feathermc.com/*/ads/ad_units?
+||thedailystar.net/sites/default/files/*_banner/index.html
+||onlymilfporn.com/static/js/breakingbad.js
 ||bxpway.org/player/jw8/vast.js
 ||vidstur.com/ads/preroll?
 ||upday.com/api/ads/
@@ -14278,6 +14284,8 @@ $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com
 ||sourceforge.net/about/floating_sitewide
 ||sourceforge.net/about/sitewidetop
 ||sourceforge.net/about/sitewide_float
+||sourceforge.net/about/sitetop
+||sourceforge.net/about/mobile_unit
 ||nelomanga.net/videos/*.mp4
 /images/bns/*$domain=natomanga.com|nelomanga.net
 ||mangakakalove.com/js/ads/clck-adu-kklgg.js

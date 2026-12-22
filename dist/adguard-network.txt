@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612221642
-! Last modified: 2026-12-22T16:42:47Z
+! Version: 202612222156
+! Last modified: 2026-12-22T21:56:10Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47654
+! Rules: 47656
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -7590,6 +7590,7 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 @@||static.trafficjunky.com/ab/ads_test.js$domain=bztube.com|hotovs.com|insuredhome.org|nudegista.com|pornluck.com|vidd.se|redtube.*|youpornru.com|tube8.com|tube8.es|tube8.fr|tube8.net|pornhub.com|pornhub.org|pornhub.net
 @@://www.exoclick.com/ads.js|
 ||westernjournal.com/_scrybr/v*/display/modals.json
+@@||static.doubleclick.net/instream/ad_status.js$xmlhttprequest,domain=zee5.com
 @@||pagead2.googlesyndication.com/pagead/show_ads.js$xmlhttprequest,domain=zee5.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=myupload.us
 ||playhdporn.com/payperview/js/ppv-track.js
@@ -20114,6 +20115,7 @@ $csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: www.googletagma
 @@||beinconnect.com.tr^$stealth
 @@||account.adobe.com^$document,domain=services.adobe.com,stealth=useragent
 @@||adguard.com^$stealth
+@@||amwine.ru^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'
 @@||edpb.europa.eu^$stealth=ip
 @@||bleepingcomputer.com^$extension
 @@||hencover.xyz/cover/$image,stealth=referrer

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612220124
-! Last modified: 2026-12-22T01:24:02Z
+! Version: 202612220849
+! Last modified: 2026-12-22T08:49:37Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16924
+! Rules: 16925
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -15108,6 +15108,7 @@ ggjav.com,porn87.com#%#//scriptlet('abort-current-inline-script', '$', 'popunder
 bde4.com#%#//scriptlet("adjust-setInterval", "timerAdCountdown", "", "0.02")
 5278.cc#%#//scriptlet("prevent-window-open", "88p2p.com")
 theav.xyz,69xx.one,theporn.cc#%#//scriptlet("set-constant", "is_show", "false")
+setn.com#%#//scriptlet('remove-node-text', 'script', 'GoogleADExecute')
 dszhibo.cc#%#//scriptlet('abort-on-property-read', 'PynfdU')
 xchina01.com#%#//scriptlet('set-constant', '__ad_free', 'true')
 nnyy.in#%#//scriptlet('m3u-prune', 'adjump', '.m3u8')

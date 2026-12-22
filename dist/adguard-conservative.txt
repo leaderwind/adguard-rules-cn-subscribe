@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612211854
-! Last modified: 2026-12-21T18:54:21Z
+! Version: 202612220124
+! Last modified: 2026-12-22T01:24:02Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109479
+! Rules: 109489
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -16003,6 +16003,14 @@ ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=1shortlink.com
 ||app.diagnoseo.com/tools/common-js/dsn.js
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=adslink.pw
+@@||pagead2.googlesyndication.com/pagead/show_ads.js$xmlhttprequest,domain=srnky.com|clksz.com|lnbzi.com|aii.sh|linegee.net|filecatchers.com|fcportables.com
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$xmlhttprequest,domain=srnky.com|clksz.com|lnbzi.com|aii.sh|linegee.net|filecatchers.com|fcportables.com
+@@||googleadservices.com/pagead/conversion_async.js$xmlhttprequest,domain=srnky.com|clksz.com|lnbzi.com|aii.sh|linegee.net|filecatchers.com|fcportables.com
+@@||s.amazon-adsystem.com/aax2/apstag.js$xmlhttprequest,domain=srnky.com|clksz.com|lnbzi.com|aii.sh|linegee.net|filecatchers.com|fcportables.com
+@@||googletagservices.com/tag/js/gpt.js$xmlhttprequest,domain=srnky.com|clksz.com|lnbzi.com|aii.sh|linegee.net|filecatchers.com|fcportables.com
+@@||googletagmanager.com/gtag/js$xmlhttprequest,domain=srnky.com|clksz.com|lnbzi.com|aii.sh|linegee.net|filecatchers.com|fcportables.com
+@@$generichide,domain=srnky.com|clksz.com|lnbzi.com|aii.sh|linegee.net|filecatchers.com|fcportables.com
+||gstatic.com/generate_204$domain=srnky.com|clksz.com|lnbzi.com|aii.sh|linegee.net|filecatchers.com|fcportables.com
 ||youtubetoolkit.com/js/adblock-
 @@||jwpcdn.com/player/*/googima.js$domain=weekendletters.store|xcandid.vip|xcandid.top
 @@||tradingref.com^$generichide
@@ -37752,7 +37760,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||cdn.ex.co^$third-party
 ||cdn.thejournal.ie/media/hpto/$image
 ||connatix.com^$third-party,domain=~accuweather.com|~businessinsider.de|~bz-berlin.de|~cheddar.tv|~deadline.com|~elnuevoherald.com|~finanzen.net|~fitbook.de|~heraldsun.com|~hollywoodreporter.com|~huffpost.com|~lmaoden.tv|~loot.tv|~miamiherald.com|~myhomebook.de|~olhardigital.com.br|~petbook.de|~sacbee.com|~stylebook.de|~techbook.de|~travelbook.de|~welt.de
-||content.viralize.tv/display^$domain=~fr.de|~merkur.de
+||content.viralize.tv/display^$domain=~fr.de|~merkur.de|~op-online.de|~suedwest24.de
 ||delivery.vidible.tv/jsonp/
 ||embed.ex.co^$third-party
 ||embed.sendtonews.com^$third-party,domain=~shmoop.com
@@ -49225,6 +49233,7 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+anywayanyday.com##.gatePromoBanner
 bunkr.cr##div[id^="__clb-spot_"]
 bunkr.cr##iframe[style^="width:100% !important;height:100% !important;position:fixed !important;left:0 !important;right:0 !important;top:0 !important;bottom:0 !important;z-index:"]
 liverpoolway.co.uk###snack-top
@@ -109182,6 +109191,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||bilder-a.akamaihd.net/ip/js/ipdvdc/ipdvdc.min.js$domain=n-tv.de|toggo.de|vip.de
 @@||businessclick.ch/index.js$domain=finanzen.ch
 @@||classic.comunio.de/clubImg.phtml/$image,~third-party
+@@||delivery.rocketcdn.me/wp-content/cache/min/1/wp-content/themes/gurus/elements/widgets/js/counter.js$script,domain=go-next.de
 @@||digitale-sammlungen.gwlb.de^*/pageview.js$script,domain=digitale-sammlungen.gwlb.de
 @@||dmp.theadex.com^*/adex.js$domain=kino.de
 @@||dynamicyield.com/scripts/*/dy-coll-nojq-min.js$domain=gigasport.at|gigasport.ch|gigasport.de

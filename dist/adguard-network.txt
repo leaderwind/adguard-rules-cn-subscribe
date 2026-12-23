@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612231714
-! Last modified: 2026-12-23T17:14:54Z
+! Version: 202612232253
+! Last modified: 2026-12-23T22:53:59Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47663
+! Rules: 47672
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -6703,6 +6703,7 @@ $script,third-party,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkit
 @@||criteo.com/delivery/ajs.php?zoneid=$script,domain=gaus.ee
 @@||jd.com/adclick?$popup,~third-party
 ||wnacg.com/game/$image,rewrite=abp-resource:1x1-transparent-gif,domain=wnacg.com
+||agentlik.az^$third-party
 ||ipfounder.net^$all
 ||grandiose-object.com^$third-party
 ||heroagigo.com^$all
@@ -7974,6 +7975,9 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 @@||ezojs.com/ezoic/sa.min.js$domain=simpmusic.org
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=simpmusic.org
 @@||google-analytics.com/collect$image,domain=simpmusic.org
+@@||googletagmanager.com/gtag/js$xmlhttprequest,domain=simpmusic.org
+@@||track.vcommission.com^$xmlhttprequest,domain=simpmusic.org
+@@||cdn.taboola.com/webpush/publishers/$xmlhttprequest,domain=simpmusic.org
 @@||kissjav.$generichide
 @@||asianporn.li^$generichide
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=kissjav.com|kissjav.li|asianporn.li
@@ -31420,6 +31424,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||nitter.space/js/ads.js
 ||nordstromrack.com/sponsoredads/
 ||northsidesun.com/init-2.min.js
+||northstar.cr/js/s.js
 ||norwaypost.no/images/banners/
 ||notebrains.com^$image,domain=businessworld.in
 ||nrl.com/siteassets/sponsorship/
@@ -31982,6 +31987,8 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||familyporner.com/prerolls/
 ||fanhub.com/_xa/ads_batch?
 ||fapclub.sex/js/hr.js
+||fapfolder.club/includes/ajax/ads/
+||fapfolder.club/includes/ajax/users/vast_fetch.php
 ||fapnado.com/api/
 ||fapnado.com/bump
 ||fappenist.com/fojytyzzkm.php
@@ -47584,8 +47591,10 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 @@||yu.xyz.mn/images/event.gif?$image,~third-party
 @@||zinro.net/m/log.php
 @@||naver.net/wcslog.js$domain=fragpunk.com|m.tv.naver.com
+@@||pc.wooricard.com/dcpc/js/cmn/nlogger.js$~third-party
 @@||ssl.pstatic.net/sstatic/sdyn.js$script,domain=search.naver.com
 @@||gemius.pl/gplayer.js$script,third-party
+@@||eportal.pmf.uns.ac.rs/app/js/modules/piwik.js$script,domain=uns.ac.rs
 @@||motika.com.mk/wp-content/plugins/ajax-hits-counter/display-hits.rapid.php$~third-party
 @@/ga-tracking.min.js$script,domain=boots.no|checkout.platekompaniet.no
 @@||cat.telia.no/gtm.js$script,domain=telia.no

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Content
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612231714
-! Last modified: 2026-12-23T17:14:54Z
+! Version: 202612232253
+! Last modified: 2026-12-23T22:53:59Z
 ! Layers: content
 ! Mode: standard
-! Rules: 64489
+! Rules: 64504
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -10653,6 +10653,8 @@ tiv1.am##.itbanner
 auto.am##.azd-top
 ##.ainsyndication
 az##.makerekframe
+valyuta.az##div:has(> script[src*="api.agentlik.az/"])
+valyuta.az##.agentlik-slot
 azerbusiness.az##.azb-ad
 news.day.az##div[id^="DAY_Slot_"]
 news.day.az##.banner-wrapper
@@ -13671,6 +13673,8 @@ setopati.com###modalbox-banner
 setopati.com##.top-main-ads > .mast-head
 annapurnapost.com##.advertisement
 annapurnapost.com##.sticky-footer
+finansavisen.no##[data-fa-annonse]
+finansavisen.no##div[id^="fa-px-wrap-finansavisen_fa-dsk-front-parallax-"]
 vg.no,e24.no,bt.no##div[class^="advertory-"]
 prisjakt.no##.pjra\:hidden
 prisjakt.no##.max-w-page-content-incl-ads > div[data-sentry-component="Section"]:empty
@@ -54554,6 +54558,8 @@ coincarp.com##.customspon
 stuff.co.nz##.cw-hp-top-banner-container
 citywire.com##.cw-top-advert
 futurecurrencyforecast.com##.cwc-tor-widget
+cxtvlive.com##.cxa
+cxtvlive.com##.cxa-old
 marketwatch.com##.cxense-loading
 usmagazine.com##.cy-storyblock
 bleepingcomputer.com##.cz-toa-wrapp
@@ -55004,6 +55010,7 @@ thechainsaw.com##.gam-ad-container
 carsauce.com##.gam-ad-responsive
 drive.com.au##.gam-ad-wrapper
 locksmithledger.com,waterworld.com##.gam-slot-builder
+amasian.tv##.gam-slot-placeholder
 narrow.one##.game-ad-wrapper
 geoguessr.com##.game-layout__in-game-ad
 chess.com##.game-over-ad-component
@@ -56563,6 +56570,7 @@ esports.gg##.relative.esports-inarticle
 cyberscore.live##.relative.flex.h-\[130px\].w-full.items-center.justify-center.overflow-hidden.rounded-\[4px\].bg-gradient-to-r.from-\[\#142428\].to-\[\#2D150E\].p-\[15px_260px\].nb\:p-\[15px_170px\].tb\:p-\[15px_80px\].mb\:h-auto.mb\:min-h-\[138px\].mb\:from-\[\#2D150E\].mb\:to-\[\#381A11\].mb\:p-\[15px_135px_15px_15px\]
 cyberscore.live##.relative.grid.h-\[168px\].grid-cols-\[1fr_300px_1fr\].gap-\[5px\].overflow-hidden.rounded-\[4px\].border.border-solid.border-color3.nb\:h-\[150px\].nb\:grid-cols-\[1fr_270px_1fr\].tb\:h-\[136px\].tb\:grid-cols-\[1fr_220px_1fr\].mb\:flex.mb\:h-auto.mb\:flex-col.mb\:items-center.mb\:justify-center.mb\:gap-\[5px\].mb\:p-\[10px_15px_20px_15px\]
 astrozop.com##.relative.z-5
+weebcentral.com##.relative:has(> a[rel~="sponsored"])
 miragenews.com##.rem-i-s
 4shared.com##.remove-rekl
 boldsky.com,mykhel.com##.removeStyleAd
@@ -57255,6 +57263,7 @@ coincarp.com##.text-native-ad
 geeksforgeeks.org##.textBasedMannualAds_2
 sciencedaily.com##.textrule
 kyis.com,thesportsanimal.com,wky930am.com##.textwidget
+pcbshopper.com##.textwidget > div[style]:has(> a[rel="sponsored"])
 tftcentral.co.uk##.tftce-adlabel
 trendhunter.com##.tha__adph
 thejakartapost.com##.the-brief
@@ -57546,6 +57555,7 @@ swisscows.com##.web-results > .a8r-web-page
 northernvirginiamag.com##.website-header__ad--leaderboard
 probuilds.net##.welcome-bnr
 taskcoach.org##.well
+pcbshopper.com##.well > aside.enhanced-text-widget:has(> div > a[rel="sponsored"])
 pcguide.com##.wepc-takeover-sides
 pcguide.com##.wepc-takeover-top
 cpu-monkey.com,gpu-monkey.com##.werb
@@ -61291,6 +61301,7 @@ porngamesverse.com##.game-aaa
 tubator.com##.ggg_container
 tallermaintenancar.com##.girl
 pornflix.cc,pornstarwarshentai.com,xnxx.army##.global-army
+fapfolder.club##.global-promo-banner
 leakgallery.com##.golove-header
 bravoteens.com,bravotube.net##.good_list_wrap
 ashemaletube.com,boyfriendtv.com,fetishpapa.com,pornoxo.com##.grid:has(a[href*="faphouse.com"])
@@ -61963,6 +61974,7 @@ teenmushi.org##a[href^="http://keep2share.cc/code/"]
 babesandstars.com##a[href^="http://rabbits.webcam/"]
 adultgifworld.com,babeshows.co.uk,boobieblog.com,fapnado.com,iseekgirls.com,the-new-lagoon.com##a[href^="http://refer.ccbill.com/cgi-bin/clicks.cgi?"]
 f95zone.to,pornhub.com,pornhubpremium.com,redtube.com##a[href^="https://ads.trafficjunky.net/"]
+fapfolder.club##a[href^="https://adsbrothermonnk.lat/"]
 wankoz.com##a[href^="https://as.fontheader.com/"]
 imgsen.com##a[href^="https://besthotgayporn.com/"]
 socialmediagirls.com##a[href^="https://bongacams.com/"]
@@ -61991,6 +62003,7 @@ smutr.com##a[href^="https://smutr.com/?action=trace"]
 pornlizer.com##a[href^="https://tezfiles.com/store/"]
 allaboutcd.com##a[href^="https://thebreastformstore.com/"]
 muchohentai.com##a[href^="https://trynectar.ai/"]
+fapfolder.club##a[href^="https://undress.cc/"]
 forums.socialmediagirls.com##a[href^="https://viralporn.com/"][href*="?utm_"]
 f95zone.to##a[href^="https://www.deepswap.ai"]
 myreadingmanga.info##a[href^="https://www.dlsite.com/"]
@@ -61999,6 +62012,7 @@ myreadingmanga.info,yaoimangaonline.com##a[href^="https://www.gaming-adult.com/"
 gotporn.com##a[href^="https://www.gotporn.com/click.php?id="]
 spankbang.com##a[href^="https://www.iyalc.com/"]
 tporn.xxx##a[href^="https://www.juicyads.in/"]
+fapfolder.club##a[href^="https://www.kc4xmp9o.com/"]
 imagebam.com,vipergirls.to##a[href^="https://www.mrporngeek.com/"]
 pimpandhost.com##a[href^="https://www.myfreecams.com/"][href*="&track="]
 socialmediagirls.com##a[href^="https://www.puatraining.com/"]
@@ -64161,6 +64175,7 @@ discord.com#?#.wrapper__0d616:has-text(Get Reward)
 gamedev.net#?#.dark\:border-gray-700:has-text(Advertisement)
 theblock.co#?#.bg-repeat-y:has-text(SPONSORED)
 theblock.co#?#.text-center:has-text(Advertisement)
+thecanadianpressnews.ca#?#.tnt-content-width-container.emphasis-h3:has-text(Sponsored Content)
 deliveroo.*#?#a[role="button"]:has(p:has-text(Sponsored))
 deliveroo.*#?#div[class^="HomeFeedScrollTracker-"]:has(span[class^="HomeFeedUILines-"]:has-text(Sponsored))
 maisonsdumonde.com##[data-el="product-recommend-carousel__complementary"] li > article:has([data-el="product-card__sponsored"]) {visibility:hidden;}

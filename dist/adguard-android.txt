@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612230952
-! Last modified: 2026-12-23T09:52:58Z
+! Version: 202612231714
+! Last modified: 2026-12-23T17:14:54Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16926
+! Rules: 16919
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -1552,9 +1552,7 @@ wss://*/api/wss/GetNotReadCount$third-party
 ||rrunion.com^$third-party
 ||1133.cc^$third-party
 ||1188.com^$third-party
-||1fxs.com^$third-party
 ||2529.com^$third-party
-||258zw.com^$third-party
 ||2hiu.com^$third-party
 ||3798.com^$third-party
 ||50bang.org^$third-party
@@ -1570,7 +1568,6 @@ wss://*/api/wss/GetNotReadCount$third-party
 ||awifi.cn^$third-party
 ||balmoralmkt.com^$third-party
 ||birdmedia.com^$third-party
-||dian500.com^$third-party
 ||duomai.com^$third-party
 ||easou.com^$third-party
 ||fenxi.com^$third-party
@@ -1588,11 +1585,9 @@ wss://*/api/wss/GetNotReadCount$third-party
 ||superfish.com^$third-party
 ||szlite.cn^$third-party
 ||u7u9.com^$third-party
-||uniicreative.com^$third-party
 ||vlion.cn^$third-party
 ||ze5.com^$third-party
 ||zhangyuyidong.cn^$third-party
-||zlongad.com^$third-party
 ||114la.com^$third-party,domain=~ylmf.com
 ||114lm.com^$third-party
 ||16m.cc^$third-party
@@ -6325,8 +6320,6 @@ $script,subdocument,third-party,websocket,xmlhttprequest,domain=bhshu.net|louzho
 ||ysxs8.vip/js/play_db.js
 ||zanghaihua.org/js/
 ||zhenben.cc/2000/
-$image,third-party,domain=258zw.com
-&xhtml?$script,third-party
 .cc/js/dj1*.js
 .cc/js/dj2*.js
 .cfd/$script,third-party,domain=twkan.com
@@ -6903,6 +6896,8 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div[id^="notice_modal"]
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div:has(> img[src$=".gif"])
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div.m0auto > div > div.grid + div > div:empty
+ifeng.com##div[class^="index_box_r_"] > div.clearfix > div[class^="index_center_box_"]:has(> div[class^="index_title_box_"] > a[href^="https://shop41119535.m.youzan.com/"])
+x6g.com##ul[role="tabpanel"] > li:has(> a[rel~="sponsored"])
 cars.tvbs.com.tw##div.min-h-\[250px\]:has(> div.tmadsdk-slot)
 gh-proxy.com##.block.w-full > a[target="_blank"]:has( > img + span)
 china.co,xchina01.com##div[id^="core-zone-"]
@@ -9364,8 +9359,6 @@ newduba.cn###jq_youxi
 ##a[href*="/h91.tv"]
 ##a[href*="/kt169.com"]
 ##a[href*="/l1y9.com"]
-##a[href*="/lesi151.cc"]
-##a[href*="/lesi198.com"]
 ##a[href*="/uu5566.cn.com/"]
 ##a[href*="/vv88.life"]
 ##a[href*="/yigeyuming3880.top"]

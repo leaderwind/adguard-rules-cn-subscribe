@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612230952
-! Last modified: 2026-12-23T09:52:58Z
+! Version: 202612231714
+! Last modified: 2026-12-23T17:14:54Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47665
+! Rules: 47663
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -1552,9 +1552,7 @@ wss://*/api/wss/GetNotReadCount$third-party
 ||rrunion.com^$third-party
 ||1133.cc^$third-party
 ||1188.com^$third-party
-||1fxs.com^$third-party
 ||2529.com^$third-party
-||258zw.com^$third-party
 ||2hiu.com^$third-party
 ||3798.com^$third-party
 ||50bang.org^$third-party
@@ -1570,7 +1568,6 @@ wss://*/api/wss/GetNotReadCount$third-party
 ||awifi.cn^$third-party
 ||balmoralmkt.com^$third-party
 ||birdmedia.com^$third-party
-||dian500.com^$third-party
 ||duomai.com^$third-party
 ||easou.com^$third-party
 ||fenxi.com^$third-party
@@ -1588,11 +1585,9 @@ wss://*/api/wss/GetNotReadCount$third-party
 ||superfish.com^$third-party
 ||szlite.cn^$third-party
 ||u7u9.com^$third-party
-||uniicreative.com^$third-party
 ||vlion.cn^$third-party
 ||ze5.com^$third-party
 ||zhangyuyidong.cn^$third-party
-||zlongad.com^$third-party
 ||114la.com^$third-party,domain=~ylmf.com
 ||114lm.com^$third-party
 ||16m.cc^$third-party
@@ -6325,8 +6320,6 @@ $script,subdocument,third-party,websocket,xmlhttprequest,domain=bhshu.net|louzho
 ||ysxs8.vip/js/play_db.js
 ||zanghaihua.org/js/
 ||zhenben.cc/2000/
-$image,third-party,domain=258zw.com
-&xhtml?$script,third-party
 .cc/js/dj1*.js
 .cc/js/dj2*.js
 .cfd/$script,third-party,domain=twkan.com
@@ -7589,6 +7582,9 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 ||claimfey.com/cryptonews/wp-content/uploads/bqanwcfp.js
 @@||static.trafficjunky.com/ab/ads_test.js$domain=bztube.com|hotovs.com|insuredhome.org|nudegista.com|pornluck.com|vidd.se|redtube.*|youpornru.com|tube8.com|tube8.es|tube8.fr|tube8.net|pornhub.com|pornhub.org|pornhub.net
 @@://www.exoclick.com/ads.js|
+@@||authenticateme.xyz^$generichide
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=authenticateme.xyz
+@@||pagead2.googlesyndication.com/pagead/managed/js/adsense/$domain=authenticateme.xyz
 ||westernjournal.com/_scrybr/v*/display/modals.json
 @@||static.doubleclick.net/instream/ad_status.js$xmlhttprequest,domain=zee5.com
 @@||pagead2.googlesyndication.com/pagead/show_ads.js$xmlhttprequest,domain=zee5.com
@@ -12026,6 +12022,7 @@ $script,redirect-rule=noopjs,domain=173.249.8.3
 ||eagle.mn/uploads/banner_/
 @@||vijesti.me^$generichide
 ||img.setopati.org/uploads/bigyapan/$domain=setopati.com
+||services.api.no/api/mnemonic/v*/render/?url=*scripts.contimo.app*
 @@||static.finncdn.no/*/travel/*/_next/static/chunks/pages/ad.html-*.js$domain=finn.no
 ||vg.no/vgc/cdn/vgno/assets/feature/_astro/GiftHelperPymFrame.
 @@||v.fwmrm.net/ad/g/1$domain=embed.viaplay.com
@@ -20121,6 +20118,7 @@ $csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: www.googletagma
 @@||beinconnect.com.tr^$stealth
 @@||account.adobe.com^$document,domain=services.adobe.com,stealth=useragent
 @@||adguard.com^$stealth
+@@||auchan.ru^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'
 @@||amwine.ru^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'
 @@||edpb.europa.eu^$stealth=ip
 @@||bleepingcomputer.com^$extension

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612241025
-! Last modified: 2026-12-24T10:25:32Z
+! Version: 202612241743
+! Last modified: 2026-12-24T17:43:26Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47676
+! Rules: 47675
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -14361,7 +14361,6 @@ $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com
 ||freeuseporn.com/player/videojsx.vast.
 ||forum.sbenny.com/js/sbenny/affiliate-links.json
 ||forum.sbenny.com/affredirect.php
-||sulasok.cz/00BANNER_UJDVNKOK3U.gif
 ||download.cnet.com/revamp.js
 ||interestingengineering.com/js/recovery.js
 ||tik.porn/popunder.js
@@ -20123,6 +20122,7 @@ $csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: www.googletagma
 @@||beinconnect.com.tr^$stealth
 @@||account.adobe.com^$document,domain=services.adobe.com,stealth=useragent
 @@||adguard.com^$stealth
+@@||waa-pa.clients6.google.com/$rpc/google.internal.waa.v1.Waa/Create$stealth=referrer
 @@||auchan.ru^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'
 @@||amwine.ru^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'
 @@||edpb.europa.eu^$stealth=ip
@@ -21220,7 +21220,6 @@ $csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: www.googletagma
 @@||mgpm.macaotourism.gov.mo^$stealth=ip
 @@||cdnv*.byteblaze.me^$stealth=referrer
 @@||alkalimetricsink-pa.clients6.google.com/$rpc/google.internal.alkali.applications.metricsink.v1.MetricService/RecordMetrics$domain=matrix.itasoftware.com,stealth=referrer
-@@||waa-pa.clients6.google.com/$rpc/google.internal.waa.v1.Waa/Create$domain=matrix.itasoftware.com,stealth=referrer
 @@||cdn.bcebos.com/passApi/$stealth=referrer
 @@||yellowmap.de/api_rst/$stealth=referrer|3p-auth
 @@||health.yandex.ru^$stealth=webrtc

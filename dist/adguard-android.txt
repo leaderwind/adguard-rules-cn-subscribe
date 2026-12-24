@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612241025
-! Last modified: 2026-12-24T10:25:32Z
+! Version: 202612241743
+! Last modified: 2026-12-24T17:43:26Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16920
+! Rules: 16926
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -6897,6 +6897,10 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div[id^="notice_modal"]
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div:has(> img[src$=".gif"])
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div.m0auto > div > div.grid + div > div:empty
+opendata.vip###mpFootAd
+opendata.vip##.mpAd
+opendata.vip##.mpSlot
+opendata.vip##.mpSlim
 ifeng.com##div[class^="index_box_r_"] > div.clearfix > div[class^="index_center_box_"]:has(> div[class^="index_title_box_"] > a[href^="https://shop41119535.m.youzan.com/"])
 x6g.com##ul[role="tabpanel"] > li:has(> a[rel~="sponsored"])
 cars.tvbs.com.tw##div.min-h-\[250px\]:has(> div.tmadsdk-slot)
@@ -9368,6 +9372,8 @@ newduba.cn###jq_youxi
 ##a[href*=".xacg.info/"]
 ##button[onclick*=".xacg.info/"]
 159i.net##.a3
+169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
+169bbs.com##.wp[style="width:1200px;"]
 91porna.com##.ssp-layout
 mousetester.cn##.sb
 mousetester.cn##.promos

@@ -1,8 +1,8 @@
 ! Title: AdGuard Rules CN - Scriptlet
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612240313
-! Last modified: 2026-12-24T03:13:43Z
+! Version: 202612241025
+! Last modified: 2026-12-24T10:25:32Z
 ! Layers: scriptlet
 ! Mode: standard
 ! Rules: 5767
@@ -465,7 +465,7 @@ ahmedmode.net#%#//scriptlet('abort-current-inline-script', 'document.createEleme
 norwaywebcam.com#%#//scriptlet('prevent-fetch', 'imasdk.googleapis.com')
 luplaylu.com#%#//scriptlet('remove-node-text', 'script', 'showADBOverlay')
 autto.at#%#//scriptlet('prevent-setTimeout', 'alert', '200')
-vidhigh-play.com#%#//scriptlet('trusted-replace-fetch-response', '"allow_adblock":false', '"allow_adblock":true', 'api/stream')
+vidhigh-embed.com,vidhigh-play.com#%#//scriptlet('trusted-replace-fetch-response', '"allow_adblock":false', '"allow_adblock":true', 'api/stream')
 mega4upload.net#%#//scriptlet('set-constant', '__mpv', '1')
 mega4upload.net#%#//scriptlet('prevent-setTimeout', 'st.bait')
 mega4upload.net#%#//scriptlet('abort-on-property-write', '__u4AbInit')
@@ -2156,9 +2156,9 @@ protrumpnews.com#%#//scriptlet("set-constant", "zsfel", "true")
 scat.gold#%#//scriptlet("set-constant", "adsbygoogle", "true")
 keralatelecom.info#%#//scriptlet('abort-on-property-read', 'blogantiadblock')
 desktophut.com#%#//scriptlet("abort-current-inline-script", "document.getElementById", "test-block")
-vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.to#%#//scriptlet('set-constant', 'adsbygoogle', 'emptyObj')
-vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.to#%#//scriptlet('prevent-fetch', '/pagead2\.googlesyndication\.com|doubleclick\.net/')
-vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.to#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', '/_0x|adsBlocked|custom-overlay/')
+vidmoly.org,vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.to#%#//scriptlet('set-constant', 'adsbygoogle', 'emptyObj')
+vidmoly.org,vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.to#%#//scriptlet('prevent-fetch', '/pagead2\.googlesyndication\.com|doubleclick\.net/')
+vidmoly.org,vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.to#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', '/_0x|adsBlocked|custom-overlay/')
 top.gg#%#//scriptlet('adjust-setTimeout', 'readyToVote', '12000')
 kickassanime.*#%#//scriptlet("set-constant", "appData.ftg", "true")
 kickassanime.*#%#//scriptlet("set-constant", "ifmax", "true")
@@ -4930,7 +4930,7 @@ cum.st#%#//scriptlet('trusted-set-local-storage-item', 'popunderEpmTimestamp', '
 hooporn.com#%#//scriptlet('prevent-addEventListener', 'click', 'window[_0x')
 4gay.fans#%#//scriptlet('trusted-click-element', 'span.overlay-close > button.btn-close', '', '1000')
 pioqthn.com,isbfga.store#%#//scriptlet('prevent-addEventListener', 'click', '/popup/i')
-vidhigh-play.com#%#//scriptlet('json-prune', 'stream.ads')
+vidhigh-embed.com,vidhigh-play.com#%#//scriptlet('json-prune', 'stream.ads')
 dzapk.com#%#//scriptlet('prevent-addEventListener', 'click', 'Popup')
 weloma.*#%#//scriptlet('set-constant', '_popAdInitialized', 'true')
 leeapk.com#%#//scriptlet('abort-on-property-write', '__lxCfg')
@@ -5090,7 +5090,6 @@ totalsporteki.st,totalsportekhd.st,player.videasy.*,player.videasy.to#%#//script
 theyarehuge.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', 'interstitial')
 rootz.so#%#//scriptlet('trusted-create-element', 'body', 'div', 'id="rootz-ad"')
 multiup.io#%#//scriptlet('abort-current-inline-script', 'window.atob', '')
-repack-games.com,zpaste.net,datavaults.co,fuckingfast.net,fuckingfast.co,uploadrar.com#%#//scriptlet('abort-current-inline-script', 'document.defaultView.atob', '')
 torrentio.to,old-young.net#%#//scriptlet('prevent-window-open', '_blank')
 lustfocus.net,onionplay.ae,onionplay.*#%#//scriptlet('remove-attr', 'href', '#clickfakeplayer')
 onionplay.ae,onionplay.*#%#//scriptlet('set-constant', 'scds', '0')
@@ -5689,6 +5688,7 @@ telewizjada.top#%#//scriptlet('abort-on-stack-trace', 'Array', 'runInPagePush')
 pahe.ink#%#//scriptlet('abort-current-inline-script', 'localStorage.getItem', 'adserverDomain')
 uqload.*#%#//scriptlet('abort-current-inline-script', 'Node.prototype.appendChild', 'aclib')
 [$path=/sd0embed/*]#%#//scriptlet('abort-on-property-read', 'AtcshAltNm')
+repack-games.com,zpaste.net,datavaults.co,fuckingfast.net,fuckingfast.co,uploadrar.com#%#//scriptlet('abort-current-inline-script', 'document.defaultView.atob', '')
 thetrainline.com#%#new MutationObserver((_,o)=>{const c=document.getElementById('bookingPromo');c?.checked&&(c.click(),o.disconnect())}).observe(document,{childList:true,subtree:true});
 thetrainline.com#%#//scriptlet('trusted-create-element', 'head', 'script', '', '(()=>{new MutationObserver((_,o)=>{const c=document.getElementById("bookingPromo");c?.checked&&(c.click(),o.disconnect())}).observe(document,{childList:true,subtree:true});})();')
 softpedia.com#%#//scriptlet('set-constant', 'ads_skipped_due_policy', 'true')

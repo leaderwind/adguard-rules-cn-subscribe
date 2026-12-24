@@ -1,8 +1,8 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612240313
-! Last modified: 2026-12-24T03:13:43Z
+! Version: 202612241025
+! Last modified: 2026-12-24T10:25:32Z
 ! Layers: network
 ! Mode: standard
 ! Rules: 47676
@@ -7602,11 +7602,11 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 @@||javcoco.vip^$generichide
 @@*$xmlhttprequest,domain=elisworld.tv
 @@||autto.at^$generichide
-@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=vidhigh-play.com|pornavhd.com
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=vidhigh-play.com|pornavhd.com|vidhigh-embed.com
 ||mega4upload.net/js/dlcheck.js$important
 @@||mega4upload.net/*.js$domain=mega4upload.net
 @@||mega4upload.net/*.php$domain=mega4upload.net
-/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\/.+\.m?js/$script,~third-party,domain=fcportables.com|filecatchers.com
+/^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\//$script,~third-party,domain=fcportables.com|filecatchers.com
 @@||fcportables.com^$generichide
 @@||filecatchers.com^$generichide
 @@.js|$xmlhttprequest,domain=fcportables.com|filecatchers.com
@@ -13889,6 +13889,7 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com|zinchanmanga.com|yaoimangaonline.com|tututweak.app|mangaraw.ai|eromanga-show.com|hentai-one.com|hentaipaw.com|nukibooks.com|paipancon.com|jgvdata.com|youtubevanced.com|pandamtl.com|mangaplus.shueisha.tv|shueisharaw.tv
 ||linksconsole.com/ad-system/
 ||misc-api.feathermc.com/*/ads/ad_units?
+||classicrank.com/assets/ads/
 ||wowroms.com/arkzup-modal/
 ||vast.*.com/t/*?SpotName=$xmlhttprequest,third-party
 ||wikily.gg/*/r.js^
@@ -13974,7 +13975,6 @@ $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com
 ||digitaloceanspaces.com/dtek/$all
 ||hosthentai.xyz/todo/ad/
 ||imgpv.com/*.html?v=$subdocument,domain=imgpv.com
-||nhentai.to/js/combined.*.js?
 ||nhentai.to/ads/
 ||ser-46-host.store/v1/megamax-98412-tag.js
 ||boyfriend.tv/*/b/?videoId=$subdocument

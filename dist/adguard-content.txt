@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Content
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612241743
-! Last modified: 2026-12-24T17:43:26Z
+! Version: 202612242248
+! Last modified: 2026-12-24T22:48:58Z
 ! Layers: content
 ! Mode: standard
-! Rules: 64515
+! Rules: 64519
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -10451,6 +10451,8 @@ filma24.*##center > a[target="_blank"] > img
 filma24.*##.watch-movie > .widgets > .widget > h2
 filma24.*#?#.watch-movie > .movie-info[style]:has(> center > a[target="_blank"])
 gjirafa.com##div[id^="an-holder-"]
+tanja7.com#@#.ad-slot
+tanja7.com###detect-modal
 share4max.com###adfox-cover
 deve-point.com#@#.google-ad
 deve-point.com#$#body { overflow: auto !important; }
@@ -51059,6 +51061,7 @@ gifmagic.com,lalovings.com#@##adcontainer
 about.com#@##adcontainer1
 guloggratis.dk#@##adcontent
 jardinsdubreil.fr#@##adhesion
+focus-news.net#@##ads-container
 ads.nipr.ac.jp#@##ads-header
 miuithemers.com#@##ads-left
 finvtech.com,herstage.com,sportynew.com,travel13.com#@##ads-wrapper
@@ -56255,6 +56258,7 @@ arrivealive.co.za##.partnersheading
 magma.com##.partnership-content-wrapper
 liveuamap.com##.passby
 passiveincomemd.com##.passi-pimdcon-ad-placement
+patchtv.com##.patchtv-preroll
 pluto.tv##.pauseAdContainer
 writerscafe.org##.pay
 nhentai.com##.pb-0.w-100[style]
@@ -61985,7 +61989,7 @@ teenmushi.org##a[href^="http://keep2share.cc/code/"]
 babesandstars.com##a[href^="http://rabbits.webcam/"]
 adultgifworld.com,babeshows.co.uk,boobieblog.com,fapnado.com,iseekgirls.com,the-new-lagoon.com##a[href^="http://refer.ccbill.com/cgi-bin/clicks.cgi?"]
 f95zone.to,pornhub.com,pornhubpremium.com,redtube.com##a[href^="https://ads.trafficjunky.net/"]
-fapfolder.club##a[href^="https://adsbrothermonnk.lat/"]
+fapfolder.club##a[href^="https://adsbrothermonnk"]
 wankoz.com##a[href^="https://as.fontheader.com/"]
 imgsen.com##a[href^="https://besthotgayporn.com/"]
 socialmediagirls.com##a[href^="https://bongacams.com/"]

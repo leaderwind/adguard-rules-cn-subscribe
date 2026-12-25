@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612250304
-! Last modified: 2026-12-25T03:04:08Z
+! Version: 202612251022
+! Last modified: 2026-12-25T10:22:40Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109579
+! Rules: 109589
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -9319,6 +9319,8 @@ newduba.cn###jq_youxi
 ##a[href*=".xacg.info/"]
 ##button[onclick*=".xacg.info/"]
 159i.net##.a3
+oursogo.com###wp > .none
+oursogo.com##.mn > .none
 169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
 169bbs.com##.wp[style="width:1200px;"]
 91porna.com##.ssp-layout
@@ -15022,6 +15024,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com#?#.c-container:-abp
 boylov.xyz,boylove.cc,boyloves.fun#?#:-abp-has(> .adsbyexoclick)
 ddooo.com#?#span:-abp-has(> p:-abp-contains(高速))
 ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
+||kastropolites.com^$all
 ||agentlik.az^$third-party
 ||ipfounder.net^$all
 ||grandiose-object.com^$third-party
@@ -21698,6 +21701,8 @@ http://www.ads.$third-party
 /^https:\/\/[a-z][a-z][a-z]+\.[a-z][a-z][a-z][a-z][a-z][a-z][a-z]+\.[bcimp][a-z][a-z]?[a-z]?\/[a-z][a-z]+\/[a-z][a-z]+\/[a-z][a-z]+\/[-._a-zA-Z0-9][-._a-zA-Z0-9][-._a-zA-Z0-9][-._a-zA-Z0-9][-._a-zA-Z0-9][-._a-zA-Z0-9][-._a-zA-Z0-9][-._a-zA-Z0-9][-._a-zA-Z0-9][-._a-zA-Z0-9][-._a-zA-Z0-9]+$/$script,third-party,match-case,domain=variety.com|deadline.com|billboard.com|wwd.com|artnews.com|rollingstone.com|robbreport.com|vibe.com|indiewire.com|goldderby.com|sportico.com|hollywoodreporter.com
 /^https:\/\/[a-z]{3,}\.[a-z]{7,}\.[a-z]{2,4}\/.{12,}/$script,third-party,denyallow=ai|au|be|br|de|hr|io|it|jp|pl|ru|tv|uk|edu|gov|net|adobedtm.com|amplitude.com|ampproject.org|amazonaws.com|bootstrapcdn.com|chartbeat.com|cleverpush.com|cloudflare.com|connatix.com|cookiebot.com|cookielaw.org|dailymotion.com|dianomi.com|facebook.com|fullcontact.com|googleapis.com|googletagmanager.com|gstatic.com|instagram.com|intentiq.com|jwplatform.com|jwplayer.com|lrcontent.com|musixmatch.com|onesignal.com|onetrust.com|outbrain.com|paypalobjects.com|quantserve.com|recurly.com|scorecardresearch.com|spot.im|thecontentserver.com|tinypass.com|twitter.com|uservoice.com|wpmucdn.com|youtube.com|zdassets.com,_____,domain=calgaryherald.com|calgarysun.com|canada.com|canoe.com|driving.ca|edmontonjournal.com|edmontonsun.com|financialpost.com|intelligencer.ca|leaderpost.com|lfpress.com|montrealgazette.com|nationalpost.com|ontariofarmer.com|ottawacitizen.com|ottawasun.com|pembrokeobserver.com|recorder.ca|standard-freeholder.com|thegrowthop.com|theprovince.com|thestarphoenix.com|thewhig.com|timminspress.com|tj.news|torontosun.com|vancouversun.com|windsorstar.com|winnipegsun.com
 ||fokstatic.nl/fp/global/*adshield.js
+||ads.rapt-c-1.net/abd/abd.js$xmlhttprequest,redirect=noopjs
+||ads.rapt-c-0.net/abd/abd.js$xmlhttprequest,redirect=noopjs
 ||ads.adthrive.com/abd/abd.js$xmlhttprequest,redirect=noopjs
 @@||ads.adthrive.com/abd/abd.js$xmlhttprequest
 /^https:\/\/(?:[a-z]{3,4}\.)?[0-9a-z-]{6,}\.com\/script\/(?=[0-9a-z]{0,29}[A-Z])[0-9A-Za-z]{10,30}\.js$/$script,third-party,match-case
@@ -31607,6 +31612,7 @@ _800x80_
 ||ak-is2.net^$document
 ||albonsa.com^$document
 ||alexatracker.com^$document
+||allblock.app^$document
 ||allsportsflix.$document
 ||animeloundry.com^$document
 ||antiadblocksystems.com^$document
@@ -32335,6 +32341,7 @@ _800x80_
 ||adswizz.com^$third-party
 ||adtarget.com.tr^$third-party
 ||adtarget.market^$third-party
+||adtasukaru.com^$third-party
 ||adtdp.com^$third-party
 ||adtear.com^$third-party
 ||adtech.de^$third-party
@@ -32711,6 +32718,7 @@ _800x80_
 ||fast-redirecting.com^$third-party
 ||fast2earn.com^$third-party
 ||feature.fm^$third-party
+||fidia-ads.com^$third-party
 ||fireflyengagement.com^$third-party
 ||fireworkadservices.com^$third-party
 ||firstimpression.io^$third-party
@@ -47568,6 +47576,7 @@ asilmedia.org##a[href^="http://yangi-kinolar.ru/"]
 asilmedia.org##a[href^="https://yourbonus.online/"]
 asilmedia.org#$#.site-wrap { margin-top: 0 !important; }
 asilmedia.org###banner
+film4k.net##.unit-guard
 harukitv-fansub.site###htvAbModal
 chophim.fit,chophim.*##footer ~ div.fixed[class*="inset-"]:not([data-popunder-exempt])
 chophim.fit,chophim.*##a[rel~="sponsored"]
@@ -49268,6 +49277,7 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+gtahub.st##.gt-prose
 creazilla.com##div[style*="max-width:728px;height:90px;"]
 creazilla.com##div[style="position: relative; min-height: 280px;"]
 creazilla.com##div[style="position:relative;min-height:280px"]
@@ -81659,6 +81669,7 @@ tapahtumat.iijokiseutu.fi,tapahtumat.kaleva.fi,tapahtumat.koillissanomat.fi,tapa
 hulu.com#@#.ad-root
 cermakfreshmarket.com,gov.uk,honor.com#@#.ad-section
 wiki.fextralife.com#@#.ad-sidebar
+wowcalc.net#@#.ad-slot
 wegotads.co.za#@#.ad-source
 gqjapan.jp#@#.ad-stickyhero
 gqjapan.jp#@#.ad-stickyhero--standard
@@ -83477,7 +83488,6 @@ smh.com.au##.BGXXr
 photonics.com##.BOX_CarouselAd
 imgur.com##.BannerAd-cont
 dashfight.com##.BannerPlayware_block__up1Ra
-coffeeordie.com##.BannerPromo-desktop
 mp3andvideoconverter.com##.BannerReAds_horizontal-area__5JNuE
 bloomberg.com##.BaseAd_baseAd-dXBqvbLRJy0-
 cnbc.com##.BoxRail-styles-makeit-ad--lyuQB
@@ -83853,6 +83863,7 @@ cnn.com##.ad-slot-dynamic
 cnn.com##.ad-slot-header__wrapper
 goal.com##.ad-slot-live-score
 barandbench.com##.ad-slot-row-m__ad-Wrapper__cusCS
+wowcalc.net##.ad-slot:not([data-ad-position$="-sidebar"])
 cnn.com##.ad-slot__ad-wrapper
 freepressjournal.in##.ad-slots
 usnews.com##.ad-spacer__AdSpacer-sc-nwg9sv-0
@@ -84778,6 +84789,7 @@ youloveit.com##.btop
 lifestyleasia.com##.btt-top-add-section
 livemint.com##.budgetBox
 business-standard.com##.budgetWrapper
+coffeeordie.com##.builder-block > picture
 bulinews.com##.bulinews-ad
 businessmirror.com.ph##.busin-after-content
 businessmirror.com.ph##.busin-before-content
@@ -85681,7 +85693,7 @@ tvcancelrenew.com##.h-72
 lolalytics.com,thenewdaily.com.au##.h-\[100px\]
 emojipedia.org##.h-\[112px\]
 nextchessmove.com##.h-\[112px\].flex.justify-center
-posemaniacs.com##.h-\[250px\]
+posemaniacs.com,pros.lol##.h-\[250px\]
 freemalaysiatoday.com##.h-\[260px\]
 emojipedia.org##.h-\[282px\]
 op.gg##.h-\[287px\]
@@ -86016,6 +86028,7 @@ bowenislandundercurrent.com,coastreporter.net,delta-optimist.com,griceconnect.co
 newegg.com##.item-sponsored-box
 pocketgamer.com##.item-unit
 presearch.com##.items-center.bg-transparent
+freetv.studio##.items-center.flex-col:has(> div > [rel~="sponsored"])
 slidehunter.com##.itm-ads
 itweb.co.za##.itw-ad
 indianweekender.co.nz##.iw-ad-image
@@ -86070,7 +86083,6 @@ mamieastuce.com##.k39oyi
 qz.com##.k3mqd
 news12.com##.kBEazG
 ticketmaster##.kOwduY
-easypet.com##.kadence-conversion-inner
 plagiarismchecker.co##.kaka
 hellogiggles.com##.karma_unit
 flysat-live.com##.kayanyazi
@@ -86643,7 +86655,7 @@ nowtoronto.com##.nt-ad-wrapper
 designtaxi.com##.nt-displayboard
 newtimes.co.rw##.nt-horizontal-ad
 newtimes.co.rw##.nt-vertical-ad
-english.nv.ua,kyivindependent.com##.nts-ad
+english.nv.ua,kyivindependent.com,mezha.ua##.nts-ad
 english.nv.ua##.nts-video-wrapper
 forbes.com##.ntv-loading
 ntv.cx##.ntvx-sheet
@@ -88153,7 +88165,7 @@ bestlifeonline.com,bodynetwork.com,hellogiggles.com##.widget_gm_karmaadunit_widg
 inlandvalleynews.com##.widget_goodlayers-1-1-banner-widget
 faroutmagazine.co.uk##.widget_grv_mpu_widget
 gizmodo.com,kotaku.com##.widget_keleops-ad
-appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
+appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,greekreporter.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
 palestinechronicle.com##.widget_media_image > a[href^="https://www.amazon.com/"]
 cracked-games.org##.widget_metaslider_widget
 washingtoncitypaper.com##.widget_newspack-ads-widget
@@ -88844,7 +88856,6 @@ tenforums.com##[style="height:280px;"]
 geekzone.co.nz##[style="height:90px"]
 apkcombo.com##[style="margin-bottom: 10px; max-height: 260px; min-height: 260px; overflow: hidden"]
 thespoken.cc##[style="margin-bottom: 25px;"]
-builtbybit.com##[style="margin-top: 20px; display: flex; justify-content: center;"]
 pixiv.net##[style="margin: 48px auto 8px; width: 728px; line-height: 0; font-size: 0px;"]
 realitytvworld.com##[style="margin: 5px 0px 5px; display: inline-block; text-align: center; height: 250;"]
 gpfans.com##[style="margin:10px auto 10px auto; text-align:center; width:100%; overflow:hidden; min-height: 250px;"]
@@ -89104,22 +89115,16 @@ petmd.com##aside[aria-label="advertisement"]
 bluejaysnation.com,canucksarmy.com,dailyfaceoff.com,flamesnation.ca,oilersnation.com,theleafsnation.com##bam-inline-promotion
 bluejaysnation.com,canucksarmy.com,dailyfaceoff.com,flamesnation.ca,oilersnation.com,theleafsnation.com##bam-inline-promotion-block
 bluejaysnation.com,canucksarmy.com,dailyfaceoff.com,flamesnation.ca,oilersnation.com,theleafsnation.com##bam-promotion-list
+blockchair.com#?#.justify-items-start.flex-col:contains(Sponsored)
+blockchair.com#?#.mt-md.flow-gap-xs:contains(Sponsored)
 nbcsports.com##bsp-reverse-scroll-ad
-dustinabbott.net##center > a > img
 sailingmagazine.net##center > font
-greekreporter.com##center > p > [href]
-pricehistoryapp.com##center[class^="min-h-"]
-builtbybit.com##center[style="margin-top: 20px"]
 hltv.org##csmoney-skins-widget
 cvs.com##cvs-shop-product-shelf-container[shelf-type*="criteoType"]
 discord.com#?#.wrapper__0d616:contains(Get Reward)
-weatherbug.com##display-ad-widget
-wings.io##div > [href="https://mechazilla.io"]
 readonepiece.com##div > b
-coffeeordie.com##div.HtmlModule > [href]
 web.telegram.org##div.bubbles > div.scrollable > div.bubbles-inner > div.is-sponsored
 gearspace.com##div.deal__unit
-easypet.com##div.kt-inside-inner-col > div.wp-block-kadence-rowlayout
 baking-forums.com,windows10forums.com##div.message--post.message
 whattomine.com##div.mt-3.card:has([rel*="sponsored"])
 thehackernews.com##div.rocking
@@ -89973,7 +89978,6 @@ businessinsider.com##.rail-container:has(> .ad-label)
 olx.com.pk##.react-swipeable-view-container:has([href*="http://onelink.to"])
 openalternative.co##.relative.rounded-lg:has(a[href^="/advertise"])
 openalternative.co##.relative.rounded-lg:has(img[src*="cdn.revinel.com"])
-builtbybit.com##.resourceSidebar-belowContent > div > .block:has(.block-container a[href="https://tebex.io/"])
 metager.org##.result:has(a[href^="https://metager.org"][href*="/partner/r?"])
 metager.org##.result:has(a[href^="https://r.search.yahoo.com/"])
 qwant.com##.result__ext > div:has([data-testid="adResult"])
@@ -96008,6 +96012,8 @@ justjared.com##.banner-spacer-top {max-height: 50px !important;}
 temp-mail.io##.fixed.bottom-0.\[\@media\(max-width\:1350px\)\]\:hidden
 complex.com##.lg\:top-\[var\(--sticky-top\)\]
 justjared.com##[role="banner"] {top:0 !important}
+blockchair.com#?#.justify-items-start.flex-col:has-text(Sponsored)
+blockchair.com#?#.mt-md.flow-gap-xs:has-text(Sponsored)
 discord.com#?#.wrapper__0d616:has-text(Get Reward)
 gamedev.net#?#.dark\:border-gray-700:has-text(Advertisement)
 theblock.co#?#.bg-repeat-y:has-text(SPONSORED)
@@ -99358,7 +99364,6 @@ otomi-games.com##.clean-grid-grid-post:has(> [id^="otomi-"] + .clean-grid-grid-p
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
-://dd.*/tags.js
 ://dwh-prod.*/de.npg/
 ://elqtrk.
 ://fallback.*/collector
@@ -100931,6 +100936,7 @@ omni.soundestlink.com$image
 ||inphonic.com^$third-party
 ||inpwrd.com^$third-party
 ||inside-graph.com^$third-party
+||insightech.com^$third-party
 ||insightera.com^$third-party
 ||insightgrit.com^$third-party
 ||insitemetrics.com^$third-party
@@ -103204,6 +103210,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tgknt.com^$third-party
 ||thesmilingpencils.com^$third-party
 ||track.robee.tech^$third-party
+||tracker-ec-force.com^$third-party
 ||trackfeed.com^$third-party
 ||uncn.jp^$third-party
 ||valis-cpx.jp^$third-party
@@ -103536,6 +103543,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||affirm.com/api/v2/cookie_sent
 ||affirm.com/api/v2/session/touch_track
 ||afterpay.com^*/v1/event
+||airwallex.com/airtracker/
 ||akamaihd.net/p1lakjen.gif
 ||akamaized.net/cookie_check/
 ||aktion.esprit-club.com^$image
@@ -103628,6 +103636,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api.sided.co/embed/registerDebateEvent
 ||api.sided.co/embed/updateSession
 ||api.sovendus.com/js/landing.js
+||api.tagembed.com/embed/log-uri
 ||api.tally.so/forms/*/events
 ||api.transtore.app/api/v2/storefront/tracking
 ||api.usestoryteller.com/api/app/activity/recordActivity?
@@ -105973,6 +105982,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||9gag.com/track/
 ||a.sputniknews.com/js/sputnik.js
 ||a.streamed.pk/js/script.js
+||a.www.walmart.com/analytics
 ||aa.com/aileron/api/log
 ||aawsat.com/pageview/
 ||aax-eu-dub.amazon.com^$script
@@ -106061,6 +106071,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||apester.com/cookie/bundle.js
 ||api-router.kaspersky-labs.com/logger2/metrics/
 ||api.audio.com/analytics/event
+||api.browser.lol/*/client/logs
 ||api.channel.io/*/events
 ||api.deepai.org/log_stat
 ||api.doodle.com/data-layer/track
@@ -106421,6 +106432,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||extendoffice.com/analytics.js
 ||extremetech.com/js/ga.js
 ||ezoicanalytics.com/analytics.js
+||ezremove.ai/common/js/ga.js
 ||facebook.com/a/bz?
 ||facebook.com/ajax/*/log.php
 ||facebook.com/ajax/*logging.
@@ -108883,8 +108895,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||datadoghq-browser-agent.com^$script,domain=bbcgoodfood.com|cdn.spatialbuzz.com|dashboard.getdriven.app|espn.com|goindigo.in|hungryroot.com|usa.experian.com|wirecutterstore.nytimes.com
 @@||datadome.monster.com.first-party-js.datadome.co^$script,domain=monster.com
 @@||dc.services.visualstudio.com/v2/track$xmlhttprequest,domain=aiskillsnavigator.microsoft.com
-@@||dd.auspost.com.au/tags.js$script,~third-party
-@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dekra-akademie.de/resource/*/eCom_FrontendV3/assets/js/gtm.js$~third-party
 @@||delta.com/dlhome/ruxitagentjs$~third-party
 @@||dishtv.in/scripts/adobeAnalytics.js$~third-party

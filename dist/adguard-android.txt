@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612251022
-! Last modified: 2026-12-25T10:22:40Z
+! Version: 202612251743
+! Last modified: 2026-12-25T17:43:08Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16928
+! Rules: 16929
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -15383,6 +15383,7 @@ ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
 ||adv0*.msa.cdn.mediaset.net^
 /adunion/*
 ||54.222.186.106^
+||stamye.tech
 .libaishuo.com^$third-party
 ||adapi*.boomplaymusic.com^
 ||get*bannerads-6egeg2u34q-du.a.run.app^

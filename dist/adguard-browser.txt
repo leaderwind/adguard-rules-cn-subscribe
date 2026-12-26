@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Browser
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612260949
-! Last modified: 2026-12-26T09:49:47Z
+! Version: 202612261620
+! Last modified: 2026-12-26T16:20:19Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 117900
+! Rules: 117902
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -50340,7 +50340,7 @@ film4k.net##.unit-guard
 harukitv-fansub.site###htvAbModal
 chophim.fit,chophim.*##footer ~ div.fixed[class*="inset-"]:not([data-popunder-exempt])
 chophim.fit,chophim.*##a[rel~="sponsored"]
-cobephim.homes##.sspp-area
+cobephim.help##.sspp-area
 motchille.ws##div.fixed.inset-0
 vnjpclub.com##.vnjp-ad-slot
 rophim1.vip##a[href="https://colatv99.live"]
@@ -89214,6 +89214,7 @@ pride.com##.magazine__banner
 imyfone.com##.magicmic-banner-2024
 curseforge.com##.maho-container
 methodshop.com##.mai-aec
+cyberinsider.com##.mai-notice
 wccftech.com##.main-background-wrap
 mathgames.com##.main-banner-adContainer
 jpost.com##.main-banner-container
@@ -89306,6 +89307,7 @@ wethegeek.com##.mfp-content
 analyticsinsight.net##.mfp-ready
 majorgeeks.com##.mg-giveaway-banner
 earth911.com##.mg-sidebar
+futurism.com##.mgid-container
 timesofindia.indiatimes.com##.mgid_second_mrec_parent
 independent.ie##.mh-ad-label
 cryptoreporter.info,palestinechronicle.com##.mh-header-widget-2
@@ -104306,7 +104308,6 @@ complex.com##.\[\@media\(min-width\:520px\)\]\:px-\[20px\]
 justjared.com##.banner-spacer-top {max-height: 50px !important;}
 temp-mail.io##.fixed.bottom-0.\[\@media\(max-width\:1350px\)\]\:hidden
 complex.com##.lg\:top-\[var\(--sticky-top\)\]
-cyberinsider.com##.mai-notice
 justjared.com##[role="banner"] {top:0 !important}
 blockchair.com#?#.justify-items-start.flex-col:has-text(Sponsored)
 blockchair.com#?#.mt-md.flow-gap-xs:has-text(Sponsored)
@@ -116739,6 +116740,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||muragon.com/js/normal/gtag-event.js
 ||mwed.jp/assets/packs/js/measurements/
 ||mxmkitchen.com/in/pcl/track.php
+||nasubi-no-oniwa.com/daitai/measure.js
 ||netkeiba.com/img.dir//ndtracker/
 ||next.rikunabi.com/api/logRecommendRealtimeI2AV2
 ||nhk.or.jp/mpulse/boomerang/

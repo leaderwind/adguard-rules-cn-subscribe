@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Windows
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612271943
-! Last modified: 2026-12-27T19:43:52Z
+! Version: 202612272348
+! Last modified: 2026-12-27T23:48:47Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 116550
+! Rules: 117908
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -87232,6 +87232,7 @@ biz.chosun.com##.arcad-wrapper
 theepochtimes.com##.arcanum-widget
 whatculture.com##.area-x__large
 arkadiumhosted.com##.arena-ad-col
+pewpewtactical.com##.armanet-ad-unit
 thehindu.com##.artShrEnd
 ggrecon.com##.artSideBgBox
 ggrecon.com##.artSideBgBoxBig
@@ -89317,6 +89318,7 @@ spectator.com.au##.middle-promo
 coincodex.com##.middle9
 searchenginejournal.com##.middle_p_txt
 fruitnet.com##.midpageAdvert
+pewpewtactical.com##.midpost-ad__2
 golfdigest.com##.midslot
 gizmodo.com##.min-h-\[1000px\]
 op.gg,thenewdaily.com.au##.min-h-\[100px\]
@@ -101109,6 +101111,1365 @@ seirsanduk.com#%#//scriptlet('set-constant', 'canRunAds', 'true')
 bg-gledai.*#%#//scriptlet('set-constant', 'chp_adblock_browser', 'noopFunc')
 play.nova.bg#%#//scriptlet("set-constant", "_spabia", "true")
 news.bg,lifestyle.bg,topsport.bg,webcafe.bg#%#//scriptlet('remove-node-text', 'script', 'function initsite')
+||molpmh.xyz|
+||wdadad.cn
+||121.43.235.135^
+||154.22.214.2^
+||163487*.qmgmw.com^
+||bjkedv*.xyz^
+||gtlpa*.com^
+||js.*2023*.live^
+||js.*2023*.xyz^
+||opnked*.xyz^
+||p26.gejulm*.com^
+||sd.yhzzzs*.com^
+||tencent.xn--io0a7i^
+||thezbpe5*.xyz^
+||toutiao.xn--fiqs8s^
+||tupian888.*.bcebos.com^
+||www.xxmh*.com^
+||xn--2qu92fhtxsxexqab.xn--fiqs8s^
+||xn--2qux23cwrdmnaz3gj3w.xn--fiqs8s^
+||xn--wxtr9fwyxk9c.xn--fiqs8s^
+||xn--wxtr9fwyxk9c.xn--io0a7i^
+||xn--wxtr9fwyxk9co4hbua.xn--fiqs8s^
+||yhsfsdv*.com^
+||zabdybod*.club^
+||zahrvfbd*.xyz^
+||zaqlovh*.xyz^
+||zazgbqg*.xyz^
+||zazgiyoh*.world^
+||zazgiyoh*.xyz^
+||zbc6hy*.live^
+||zbc6hye*.xyz^
+||zcchyr*.xyz^
+||zcchyw*.xyz^
+@@||themoviedb.org/assets/
+@@gimg*.baidu.com/gimg/app=$domain=kimivod.com
+@@||iqiyi.com/static/js/adfe.5aa3302c.js
+@@||qhres2.com^$domain=www.n.cn
+@@||lobechat.com/_next/static/chunks/
+@@googlesyndication.com$domain=bilinovel.com
+@@||cqshuda.com/template/conch/asset/js/conch.vip.js
+@@||cloudflare.com/cdn-cgi/trace$domain=net.ljxnet.cn
+@@||ecmb.bdimg.com/*.jpg
+@@||ecmb.bdimg.com/*.png
+@@.cn:8005/$domain=www.ntdm9.com|www.mxdm9.com|mxdm6.com|ntdm6.com
+@@.com/o.js$domain=2biqu.com
+@@||/template/conch/asset/js/hlhtml.js$domain=www.lldm.net|1anime.me
+@@||css.yhdmtu.xyz^$domain=iyinghua.io|yinghua8.tv
+@@||jstatic.3.cn^$domain=m.jd.com
+@@||api.nocturnal-narwhal.buzz^$domain=webtor.io
+@@||cdn-msp*.18comic*.*^
+@@||cdn-msp*.18comic.*^
+@@||miaozhen.com^$domain=miaozhen.com
+@@https://static.ws.126.net/163/frontend/libs/antanalysis.min.js
+@@guokr.com/apis/flowingboard/item/guokrapp_download_source.json
+@@||qhres2.com^$domain=baike.so.com
+@@||stripe.com^$domain=pay.openai.com
+@@||aliyuncs.com/*.png
+@@||f*.baidu.com/it/u=*,*&fm=$domain=baidu.com
+@@||guokr.com/apis/flowingboard/item/m_article
+@@||guokr.com/apis/flowingboard/item/m_home_
+.xyz/$domain=pan.huang1111.cn
+.cn/*/o*.js?t=*$domain=12ju.com
+||172.247.208.87/js/head.js
+||cupfox*.com/statics/js/ing.js
+||qishula.com/css/ding.js
+||aiqu2727.com/da/
+.cn/d/o*.js?t=*
+.cn/e/o*.js?t=*
+||www.hdmp4.cc/js/foot.js
+||huakai2025.com/color.js
+.fun/*/17*/*.css?r=0$third-party
+.fun/*.jss?17*&r=0$third-party
+.top/*_*_vw*sbjs?$third-party
+.top/gluinfo.php?s=$third-party
+||google-analytics.com/analytics.js
+||www.cartoon18.com/assets/*/jquery.js
+||onesignal.com^$third-party
+||hotjar.com^$third-party
+||sentry.io^$third-party
+||browser.sentry-cdn.com^$third-party
+||ifeng.com/*&adids=
+.xyz$domain=btsj6.com|yinghua8.tv|iyinghua.io|yhdmba.net|xiakexsw.com
+.buzz$domain=btsj6.com|yinghua8.tv|iyinghua.io|yhdmba.net
+.xyz/svelte?$third-party
+.xyz/alpine?$third-party
+/_xa/ads
+||nunuyy11.com/xx/d.js
+||boshishuwu.com/js/middlestyle.js
+||boshishuwu.com/js/zhuanhua.js
+||www.288txt.com/da/*.js
+.cyou/redbaiduct.com
+/sinaads/release/sinaads.js
+/js/news2zz.js
+/js/lmdas.js
+/static/83zg/tss.js
+.com/5y*/31*.$~third-party
+:*/xcdn*/js/_init.js?$third-party
+.vip/happyxia.js
+.vip/facaishang.js
+.vip/facaishen*.js$~third-party
+.com:8001/*/*?*=$third-party
+||static.missav.com/js/plyr.js
+||boxmp4.com/js/foot.js
+/site/mov*$third-party
+||156zw.com/css/js/tools.js
+||dadatuwz.com^$third-party
+||n5m5.com/static/js/playcon.js
+/js/ads
+/banners/pr_advertising_ads_banner
+.ru/ads/
+||palmertx.com/template/js/img-1.php
+:800*/d/*n=$third-party
+:800*/sc/*n=$third-party
+||tongji.trafficmanager.net/?
+unpkg.com/aladug/*.js
+/index.html?channelCode=
+.com/js/g.js
+:8008/*/*?is_not=
+.cn:8005/cc/*?is_not=
+||myqcloud.com/uploads/m3u8/*.ts$third-party
+.cn/2023/*/*.txt$third-party
+.cn/2022/*/*.txt$third-party
+.xyz/qby_*.js?$third-party
+.xyz/get?$third-party
+.xyz/ty/*-*-*$third-party
+/assets/publish/chart.1.js$~third-party
+/assets/publish/react.3.js$~third-party
+/assets/publish/d3.2.js$~third-party
+||ciliyinqing.top^$third-party
+||feijisu*.com/js/huimi-
+://gg.*/*.js$third-party
+/api/LM/Report?placeUUID=$third-party
+.icu/pssbk?$third-party
+/vhyoydie_*_*.js$third-party
+yhdm*.com/js/wap2-jm-ms.js?ver=
+.com:8008/sc/*?n=$third-party
+.com:8003/d/*&n=$third-party
+||5dscw.com/public/
+||baimakanshu.com/assets/public/
+||lengmen.cc/assets/public/
+||aiqu222.com/da/
+||liuyingtv.com/common/api_getAcode.php
+||anluyg.net/static/js/channel*.js
+||google-analytics.com$third-party
+||killcovid2021.com/*.mp4
+||lewenma.com/js/read.js
+||58jingxuan.top/115
+xmh/200/200-*.gif
+||missav.com/pop?url=
+/scripts/snstyle.js?v=2$~third-party
+.com/qq.js$third-party
+.xyz/st?gp=*$third-party
+||zhhbqg.com/xxgg/*.js
+||zhhbqg.com/ee/*.js
+||trafficstars.com$third-party
+||58jingxuan.top/dhbioperhbvoprwm
+/statics/js/hth1111.html
+||asacdn.com/prod/redirect.html
+||img.bzzyx.cn/dipiao.js
+||hhdmh.net/bd/36mh.js
+||hhdmh.net/js/g1.js
+||deqixs.com/config/v7.js
+/hm.html?s=*=http
+||m.yinghuacd.com/bar
+||haoyu666.top/uploads*%E7%B2%BE%E5%93%81%E5%BD%B1%E8%A7%86.apk?
+/360mse/360mse_*.apk?
+/app/*/%E6%B5%8F%E8%A7%88%E5%99%A8.apk
+/app/market/*/%E9%AB%98%E9%80%9F%E6%B5%8F%E8%A7%8%A8.apk
+||pstatp.com/toutiao/push.js
+chen-xing/figure_bed*
+/api/ad/*
+/js/mts66.js
+.live/r/*/*_r=*
+.xyz/hm.js?$third-party
+/Distribute/Distribute_g/butterfly/*
+/js/mts.js
+/bugsnag.min.js$third-party
+.icu/biyys*.js$third-party
+/bigREDcat.js?$third-party
+.cn/redbaiduct.com?s=$third-party
+/stats.php?adsid=$third-party
+.xyz/*_*_1_*.js?$third-party
+||aiqu28.com/da/
+.cn:*/vh5$third-party
+/js/gd.js
+||qchannel03.cn$third-party
+||templates_pc/default/scripts/chapter_bottom.js
+||zxzj.me/slade2.js
+||xbiqu5.com/12345678.js
+||1biqug.com/js/ajax.js
+/matomo.js$third-party
+hanman/static/dist/ppm/js/main.js
+.com:10446/*/get*.html
+/ht.js?site_
+||aiqu321.com/da/*.js
+/*/*.add.*.add
+/_xa/ads?
+||moegirl.org.cn/insight/moegirlinsight.
+com:8891/c.php?s=*$third-party
+/gameapk/*/hongbao.apk
+/dibu.adadadad
+||sudugu.com/config/tj.js
+||imanhuapi.com/style/js/mpmh.js
+?adspot_
+://pic*.com/upload/*.js$third-party
+||scupio.com/js/ad.js
+||www.lezhutv.com/static/jquerys.js
+/template/mytheme/statics/js/listing.js
+/asfile/m/gudings.js
+?local_ga_js=
+||555ysys.com/gg/g.js
+.xyz/xling_*_*_*.js?
+||pinyuege.net/template/pinygm/public/js/
+.com:8005/*&n=$third-party
+||myhaitang.xyz/assets/public/
+||www.ykjyyy.com/8888/
+/statics/js/guding.js
+/statics/js/dddd.js
+||x4jdm.tv/mdp.js
+||uuoozz.com/L7QQ.js
+||cbu01.alicdn.com/img/ibank/2020/714/563/22725365417_967741881.jpg
+||xinxindm.com/gog.js
+||manhuabei.com/assets/xiwang.js
+||yhdm.tv/bar/yfyh.js
+/js/js4.js
+.com:*.js?v=17*$third-party
+.top/*/*.js?ts=*$third-party
+/yinghuacd/bottom.js
+chusixs.com/5ygsh/
+/hm.js?$third-party
+||www.pkmp*.xyz/template/piankuwap/js/afoot.js
+||download.2345.cn/2345yd1/apk/
+||ifeng.com/showcode
+||baidu.com/api/wapui/getrelatedbusiness
+||music.163.com/weapi/activity/downloadpage/config/get
+||pianyuan.la/slade.js
+||pianba.tv/api/web_htmls.js
+||snailok.com/template/stui_tpl/sdfsdfzxxsa/heade.js
+||snailok.com/template/stui_tpl/sdfsdfzxxsa/dxf.js
+||5nj.com/js/cnzz33.js
+||5nj.com/js/cnzz22.js
+||wandouys.com/slade.js
+||kukudm.com/mg/show2.js
+||daishudy.com/js/g/b_1.js
+||zwdu.com/getuserinfo.php
+||pstatp.com/growth/fe_sdk/bannersdk
+||ikkdm.com/mg/show2.js
+||cocomanga.com/js/atmp.html
+||shimo.im/*/ads?
+||shimo.im/kong-api/ads
+||yxdm.tv/js/gad.js
+||277txt.com/da/*.js
+/assets/public/*.3.js$~third-party
+/assets/public/*.2.js$~third-party
+/assets/public/*.1.js$~third-party
+.xyz:*/bug?*=$third-party
+xyz:9002/*?x=$third-party
+.live/ty/*-*-*$third-party
+||sump4.cc/js/wcount.js
+:8891/v*$third-party
+.cyou/xling_*_$third-party
+/m.html?rmid=*&yd=
+/m.html?shareName=*&proxyAccount=
+.top/*/2022*/.js$third-party
+.com/sh/*.js$third-party
+||3zmmm.net/ggxx/
+.top:*/js.php?z=*=$third-party
+||qushucheng.com/public/
+/biyys*hh.js$third-party
+/vj3/*$third-party
+||luohxs.com/*/*.kkvvxn
+||novret.com/?clickid=
+.cn/bid?url=*$third-party
+||wcanj.com/2345/
+/hm/ytymer?x=
+/xtub_*_rony.js$third-party
+/app/get*?t=*http$third-party
+.xyz/*?16$third-party
+||tinghao8.com/assets/publish/
+||sofunlib.com/assets/publish
+||91mjw.com/hy-66-90.php
+||omlube.com/O/1000970O3001405O1O.js
+||5dm.tv/html/5dmm.jpg
+||domp4.cc/js/wcount.js
+/gg/gg.js
+/tong*ji.js
+.com:*/cc/*?is_not=*&target=*
+.com:*/d/*?t=
+.com:*/bug?*=$third-party
+/template/piankuwap/js/afixed.js
+://tj.*.com$third-party
+/astyle/wap.js$~third-party
+||www.*yydstxt*/js/cdn.js
+://*mp4*/js/wcount.js$~third-party
+||bimiacg4.net/template/JOELEO/asset/js/jquery.common.js
+||milimili.tv/js/loadjs/jquery10.4.js
+||milimili.tv/js/loadjs/jquery10.7.js
+||yxdm.tv/js/mbootstrap_nei.js
+||halihali2.com/js/wap2-jm-100ftop.js
+||pufei8.com/skin/t6.html
+||sp5vip.com/h.js
+||baikebcs.bdimg.com/*banner*.jpg
+||milimili.tv/js/loadjs/jquery10.8.js
+||dlili.tv/ufile/22222.js
+/Public/wap/zymk/js/guanggao.js
+||manhuapi.com/style/js/common.js
+||97kpz.com/js/bbk/g.js
+||tutufu.com/bd/b-c1.js
+||pufei.cc/skin/footer.js
+||pufei.cc/skin/middle.js
+js/yys/Pfhl365.js
+||ffdm2.cc/ht_cpc.js
+||zokjds.com/js/xiao.js
+/static/jietiandixs/jtd.js$~third-party
+||xsbiquge.la/js/detail.js
+/vj1/*$third-party
+||mediav.com$third-party
+||baidu.com/baidu.php?url=
+/vj2/*$third-party
+/v2/stats/9*$third-party
+/vh2/*$third-party
+.xyz:*/hm$third-party
+.top/*cx?17$third-party
+/js/hf.js
+||2biqu.com/static/*/*.js
+.com:*/api/v4/*?*=$third-party
+://*.yinghua*.*/bar$~third-party
+/v2/stats/1*/1*$third-party
+||axutongxue.com/js/uuiiio.js
+.com:*/sc/*?n=$third-party
+.com:*/d/*?c=*$third-party
+.cn:*/sc/*?n=$third-party
+.cn:*/d/*?c=*$third-party
+||tz659.com/js/chapte*.js
+||tz659.com/js/html*.js
+||tz659.com/js/cdn.js
+Mplay/kk1.js
+.com:8005/cc/*?*=$third-party
+||ffdm*.cc/dd.js
+||wodeshucheng5.com/*/1
+/resolve?type=*&short=*&name=$third-party
+.com/hm/*?*=*$third-party
+bytegoofy.com/goofy/*/push.js?
+cloudflareinsights.com$third-party
+/theme/damn_b.js$~third-party
+||hax.co.id/dist/js/ajax.js
+.live/hm.js$third-party
+||dbmp4.com/js/foot.js
+||halihali*.com/js/wap2-jm-ms.js
+||verysadfun.com/assets/publish/jquery.*.js
+.com/candy*.js$third-party
+||627txt.com/da/*js
+.js?*&ssid=$third-party
+||qsptv.net/tpl/newstyle/js/pv.js
+||y3600.cc/js/jquery.min.js
+||shimo.im/lizard-api/ads
+/adjs
+/tjjs.js
+/xx/d.js
+/xx/f12.js
+/assets/js/se.js$~third-party
+/assets/publish/*.2.js$~third-party
+/assets/publish/*.1.js$~third-party
+/assets/publish/*.3.js$~third-party
+||pki.net.cn/public/1/plugins
+.com/xz/*?token8=
+||zhanzhang.baidu.com/push.js
+||qhimgs4.com/*.gif$domain=www.jiaozi.me
+||qhimgs4.com/*.gif$domain=hdmoli.com
+*.lijie.*/*_*?$third-party
+.xyz/hm.html?s=
+:8007/*/*?is_not=
+/delivery/afr.
+mobi*.*.cyou/*_$third-party
+mobi*.*.cam/*_$third-party
+mobi*.*.xyz/*_$third-party
+mobi*.*.top/*_$third-party
+/*_*_aubi.js$third-party
+mumu*.com/js/cdn.js$~third-party
+/public/tingshu/foor.js$~third-party
+dingbu.*.*.com/dingbu.$third-party
+.xyz/jque*.js?$third-party
+/blxn_*_*_*?*$third-party
+.top/*q=*form=*&*url=http*$third-party
+_/bigREDdog.js
+://*banzhu*/js/cdn.js$~third-party
+/js/htmlk*.js$~third-party
+/js/htmlka.js
+/js/htmlkb.js
+/js/htmlkc.js
+.com/click/object.js$~third-party
+||statics.123*.com/static/ks/
+.com/17*?rid=17$third-party
+||www.aiqu*.com/da/*.js
+||zzccseo.com/statics/js/di.js
+||txtyuzhaiwu.com/astyle/wap.js
+.xyz//qby_*.js$third-party
+/redbaiduct.com?s=
+/exads-adblock-3.10
+/config/tj.js
+||*.org/config/v7.js
+||jjjxsw.com/js/common.*
+/js/0x1a2b3c4d.js
+.com:30009/*t*$third-party
+/js/j*s*r*u*n*n*e*r.js$~third-party
+/js/kaixin.js
+.net/vh1/1*$third-party
+.net/v2/stats/1*$third-party
+.com/c.php?s=*=*=$third-party
+*/blsx_*_*_*?*$third-party
+dingbu.*.*.*/*.add$third-party
+.icu/*_*_*.js$third-party
+.xyz/base*.js?$third-party
+/show_ads_
+.cn/ack?s=*$third-party
+/js/pingbi.js
+||ininav.com/sites/default/files/js/js
+/css/ad.
+/*.css?*r=0$third-party
+/statics/govv.js$~third-party
+.jkn0*loi.com$third-party
+||hhplayer.com/cdn/fb.js
+_/bigREDcat.css?
+.xyz/bid?url=*$third-party
+.xyz/gif$third-party
+.xyz/ack?s=$third-party
+/baidu/tg.js
+.com:8*/mj*$third-party
+/js/tj.js
+_300x250.js
+||auete.pro/js/mcenter/
+.xyz:*/js/b.php?v=*
+||hongosi.xn--*.cc$third-party
+||diyibanzhu*/js/cdn.js$~third-party
+/baidu/189/999.php
+/bigREDdog.css?
+||cgdyw.net/xx/
+||golengmen.com/assets/publish/
+.com:7891/stats$third-party
+.xyz/*0*0*==$third-party
+.xyz/foundation?$third-party
+.xyz/gatsby?$third-party
+.xyz/mithril?$third-party
+.xyz/xefeliffng_$third-party
+91porny.com/api/getPos?jspath=/
+/api/getPos?jspath=/videos/view//*
+/v0/amp-addthis-*.js
+.com:8010/cc/
+.com/00*00*00*_*c*p*v*.js$~third-party
+.com/11*11*11*_*c*p*v*.js$~third-party
+.com/22*22*22*_*c*p*v*.js$~third-party
+.com/33*33*33*_*c*p*v*.js$~third-party
+.com/44*44*44*_*c*p*v*.js$~third-party
+.com/55*55*55*_*c*p*v*.js$~third-party
+.com/66*66*66*_*c*p*v*.js$~third-party
+||3qxsa.cc/js/news2.js
+/static/lbsite/*/*.js?v=$third-party
+||dytt8.com/js*
+||aiqu288.com/da/
+.buzz/*0*0*0*==$third-party
+.shop:*/bid?url=
+.shop:*/ack?s=
+||missav.*/pop?url=
+x.com/*/videoads/
+/xxgg/gd*.js
+/poster/zj-gd.js
+/poster/zj-mhz-ding.js
+||addthis.com/live/
+||xn--*.xn--fiqs8s:
+/template/piankuwap/js/afoot.js
+||zhenbuka.com/gg/lunbo.js
+||zd518.cn/template/qpg6080/baidufx/baidufx.js
+||ykmh.com/js/aajquery.img01.js
+||zd518.cn/statics/js/home.js
+template/m1938pc/ads/*.js
+||dyxz*.com/static/jquery.js?
+||dyxz*.com/static/gdw.js
+.vip/shenshang.js
+||mipcdn.com/c/s/by.manhuachi.com
+||qimiaomh.com/muban/m/static/js/hhh.js
+||qimiaomh.com/muban/m/static/js/common.js
+||mhhanman.xyz/data/my/myjs.js
+||zhhbqg.com/ww/*.js
+||liweidianqi.com/a*.js
+||www.5nj.com/js/cnzz*.js
+||duodada.com/Tpl/default/system.js
+||5dyx.com/static/js/deny.js
+||5dyx.com/static/jquery.js
+||90mh.com/mip/qdbao77.js
+||manmanju.com/mg/show*.js
+/js/statistics/user_ad.js
+/static/js/miniyyrtv-config.js
+@@||developer.apple.com$generichide
+18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group#.bot-per-times
+projectinfinity-x.com#@#[class$="ads-container"]
+play.google.com#@#a[href^="intent://"]
+cloud.189.cn#@#.ad-container
+hax.co.id#@#.ad-box
+hanime1.me#@#[class*="juicyads"]
+colamanga.com#@#.gg_950
+facebook.com#@#script:not([src]) + style + div[id]:not([class]):not([style])
+91porn.com#@#.vjs-preroll
+manwa.me#@#.ad-area
+greasyfork.org#@#body .ad
+myqqjd.com##.adsbygoogl
+www.jianshu.com#@#div[class$="_0"]
+bilibili.com#@#[class^="footer-ad"]
+baidu.com#@##results > div[class]:not(.result):not(.result-op):not(.sp-rslt-bar):not(.s-group-result):not(.hint-unsafe)
+baidu.com#@#div[class*="ads"]
+baidu.com#@##header > div:last-child
+baidu.com#@##page-pre
+hentaicomic.ru#@#.pcd_ad
+hentaicomic.ru#@#.Flagrow-Ads-under-header
+baidu.com##.cos-rich-video-player-video
+baidu.com##[data-tpl='adv_wenku_fc']
+baidu.com##DIV.c-container.ec-container
+baidu.com##.ec-ad
+baidu.com##div.ad-wrapper
+baidu.com###J-super-layer-promote
+baidu.com###page-copyright.se-page-copyright.se-copyrig
+baidu.com##.c-result.result[srcid='mkt_ad_space']
+baidu.com##[class^='ball-wrapper']
+baidu.com##DIV[class='qrcode call']
+baidu.com##.ec_wise_ad *
+baidu.com##.ec-result-inner
+baidu.com##.ec_ad_results
+baidu.com##.brand-entry
+baidu.com##.drag-wrap
+baidu.com###qtqy_container
+baidu.com##.se-recommend-word-list,#se-recommend-word-list-container
+baidu.com##a.ball-wrapper__3BTBO.c-blocka
+baidu.com##DIV[data-module='swan-ad-fc-feed'] DIV[sid][posid][prank]
+baidu.com##.barea-ad
+baidu.com##.detail-banner-new
+baidu.com###page-copyright.se-page-copyright
+baidu.com##.ec_resitem *
+baidu.com##[data-log-view*='swan-ad-fc-ad-item']
+baidu.com###bdrainrwDragButton
+baidu.com##[data-video-player='true']
+baidu.com##DIV[data-module='rec:undefined-undefined']
+baidu.com##[class*='index_godCard'][class*='index_noGuaranteeTag'][class*='index_adTextPosition'],[class^='index_brandEntry__'],[data-show*='swan-ad-fc-swiper-banner']
+baidu.com###page-copyright.se-page-copyright.se-copyright-zbios[style='margin-bottom: 50px;']
+baidu.com##.page-head-queryarea
+hanyu.baidu.com###fengchao_els.c-container.card.fengchao-els
+hanyu.baidu.com##.fengchao-el
+fanyi.baidu.com##H1,H3,.intro-nav.clearfix,.intro-copyrigh,A.app-bar,.intro-copyright
+cpu.baidu.com##A[href*='cpro.baidu.com']
+wk.baidu.com##.fc-ad-wrap
+wk.baidu.com##.middle-box-root
+tieba.baidu.com##.tbui_slideshow_slide
+tieba.baidu.com##.activity_head
+tieba.baidu.com##DIV[id^='aside-ad']
+tieba.baidu.com##div[class*='-ad-pb-']
+tieba.baidu.com##DIV[id^='mediago-tb-frs-list']
+zhidao.baidu.com###wap-youx-change-asp
+zhidao.baidu.com##[class$='-ecom-ads']
+jingyan.baidu.com##.ad-card
+jingyan.baidu.com##.asp-self-rander > .asp-wrap
+jingyan.baidu.com###wrapper > .exp-container:nth-child(2) > aside.wgt-ad-guess.content-box:nth-child(2)
+baike.baidu.com###J-attention-wrapper
+baike.baidu.com##[onclick^="page.Mixedor.mixedOpen(this,"]
+baike.baidu.com##[class="qtqy-container"],[class="yitiao-content J-yitiao-content"],[class="yitiao-title"]
+zhidao.baidu.com###knowledge-answer-list
+zhidao.baidu.com##.doodle-container,.feed-recommend,.wgt-recommend-business,[class*="-ads"],[class*="related-yxiao-item"],[class*="icon-bdad"],[class*="-youx"]
+wen.baidu.com##.wap-youx-change-asp
+wen.baidu.com##.related-asp-new
+pan.baidu.com##A.active-msg
+pan.baidu.com##div.content DIV.photo-banner
+mobile.baidu.com##SECTION.detail-banner.banner-ck
+bing.com,cn.bing.net###bnp_rich_div
+bing.com,cn.bing.net##.b_ans:has([class^="xm_"][class*="_ansCont"])
+bing.com,cn.bing.net##.pa_sb
+bing.com,cn.bing.net##.adsMvC
+bing.com,cn.bing.net###uaanswer
+bing.com,cn.bing.net##.b_bza_pole
+bing.com,cn.bing.net##li:has(a[h$=",Ads"])
+bing.com,cn.bing.net##.b_algo:has([tabindex="0"][role="link"])
+bing.com,cn.bing.net##.b_algo:has(.b_ads1line)
+bing.com,cn.bing.net##a[h$=",Ads"]
+bing.com,cn.bing.net##a[href*="/aclick?ld="]
+bing.com,cn.bing.net##.b_algo:has(.rms_img[src*="/th?id=OADD2."][src$="21.2"])
+bing.com,cn.bing.net##.b_algo:has(.rms_img[src*="=AdsPlus"])
+bing.com,cn.bing.net##li.b_ad
+bing.com,cn.bing.net##.ad_sc
+sogou.com##.qb-download-banner-non-share
+sogou.com##.pc-brand-wrapper
+sogou.com##.ips-overwrite-width
+sogou.com##.banner-container
+sohu.com##IFRAME[frameborder='0']
+sohu.com##A[href='javascript:void(0);']
+sohu.com###bottomBanner[data-spm='b-mb'][data-spm-stop='init']
+sohu.com##IFRAME[width='325'][frameborder='0']
+sohu.com###middleBanner[data-spm='a-mb'][data-spm-stop='init']
+sohu.com##.top-bill-wrapper[data-spm='a-tb'][data-spm-stop='init']
+sohu.com##[data-spm^='ad-']
+sohu.com##.cbd-plate-bill.common-ad
+sohu.com##.nice-img-clz
+sohu.com##.f:has([assporiginsrc])
+sohu.com##DIV[id^="ceans_"]
+sohu.com##.float-discuss-up.float-discuss-enter
+sohu.com##.float-discuss-container
+sohu.com##.feedback
+sohu.com##[data-spm-content='ad']
+sohu.com###recommendSearch
+tv.sohu.com##.actv-banner.js-app-topbanner,.banner_yunying,.js-oper-pos,IMG.vrs-banner-act-img
+axutongxue.com##a[href^="https://axu.simhaoka.com/phone/index?id=B956B2050EAA74084CC3FE6EF37C57CF"],img[src^="https://wework.qpic.cn/wwpic3az/846587_PMCu545RQwifXal_1712199121"],img[src^="https://wework.qpic.cn/wwpic3az/600855_1TyhIR25RbqC90L_1725602260/0"],img[src^="http://cbu01.alicdn.com"],a[href^="https://ibiling.cn/paper?from=axpaper"],a[href^="https://flowus.cn/share/f35316bd-0af5-490a-a755-ff3538e868f3?code=CZ3ECT"],a[href^="https://marscode.cn/?utm_source=axutongxue.com&utm_medium=xycpa&utm_campaign="],a[href="https://mp.weixin.qq.com/s/ZARDTFAmy2mM7ExgcXOl-w"]
+axutongxue.com##ASIDE[style*='height:58px;overflow:hidden;width:322px;border:dashed .5px']
+axutongxue.com##DIV[style*='z-index: 9999999;display: flex;justify-content: center;align-items: center;']
+axutongxue.com##DIV[style*='px;position:relative;box-shadow:rgb(0 0 0/24%)0px 3px 8px;']
+sina.com.cn##[id^="fake_div_"].xxl-card
+sina.cn###float-btn.callApp_fl_btn
+sina.cn##SECTION.sw_c0.sina_sliders_pos
+sina.cn##.wap-msg-bar-wap-bottom,#m-sentiment3,.broadcast,.animated.pluse
+sina.cn##[sax-type='proxy'][data-pos][data-saxname][loaded='loaded']
+18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group##[data-group^='photo_center_']
+18comic.vip##IMG[src^='//18comic.vip/media/albums/']
+18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group##.bot-per-context
+18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group##[data-group^='album_related'],[data-group^='all_bottom']
+cibaipuki.com##IMG[border='0'][width='100%']
+cibaipuki.com##SECTION[id^='download_']
+cibaipuki.com##A[href^='/article-list-id']
+cibaipuki.com##.topnotice a:not([href='http://7a7c.com'])
+cibaipuki.com##[href*=":"]
+cibaipuki.com##.table2
+ithome.com##.visited-link-color-fixed:has(.tip-gray)
+ithome.com##.op
+ithome.com##.j_iframe_show > iframe
+ithome.com##.placeholder:has([data-original*='newsuploadfiles'])
+bohe.cn##IFRAME[width='400'][height='200']
+bohe.cn##.ml-30
+bohe.cn##.mt20
+m.qidian.com##P.text-content
+m.qidian.com##A.catalog-download
+m.qidian.com##I.icon-logo
+m.hupu.com##A[href^='https://mobile.yangkeduo.com/duo_transfer_channel.html']
+m.hupu.com##IMG[alt='NBA英雄'][width='94%']
+m.hupu.com##[class^="show_ad"]
+ip.sb##[style='text-align: center;margin: 20px 0;width: 100%;']
+ip.sb##.wwads_abp
+www.xvideos.com###ad-footer
+www.xvideos.com##.thumb-ad
+pornhub.com##.adContainer
+pornhub.com##.topAdContainter
+www.apkmirror.com##DIV[style$=' display: flex; justify-content: center; font-family: Roboto, Arial;']
+www.apkmirror.com##.ains.ains-has-label
+guancha.cn##.g_swiper_container
+guancha.cn##.g_header44
+so.com##.c-title-tag
+so.com##.res-mediav-right
+so.com##.inner_left
+so.com###so-activity-entry
+so.com##.e_result
+so.com##.tg-wrap
+so.douyin.com##[class*='h5-ad-']
+so.douyin.com##[class^='layout-']
+so.douyin.com##X-VIEW.inner.PrimaryBG-light
+so.toutiao.com##.relative.pointer-events-none
+so.toutiao.com##section.commonbox.hasfooter
+so.toutiao.com##DIV[id^='ad_']
+www.xhfz2.com##A[href^='https://www.xhfz2.com/ad.php']
+www.xhfz2.com##span.lileft > A[style^='float:left;color:']
+www.xhfz2.com##DIV.pctext
+www.xhfz2.com##DIV.HomeTuList
+www.xhfz2.com##DIV#topcont
+v11av.xyz##.row.q-ma-none A[rel='noopener nofollow'][href][style='display: block;']
+v11av.xyz##.content__body [rel='nofollow'][href][target='_blank']
+www.itdog.cn##IMG[src^='/upload/images/'][width='270'][height='80'],.gg_link,.top_link_hidden,[src$='.gif']
+apkcombo.com##[data-d-ad-id]
+izaiwen.cn##DIV[carousel-item]
+izaiwen.cn##.item-box
+jianshu.com##[aria-label='lwa-ad-one']
+jianshu.com##.app-float-btn
+blog.csdn.net##.passport-login-container
+blog.csdn.net##[class^='mobileContainer_']
+huya.com###template
+huya.com##A[data-edesc='点击/推荐/左侧导航推荐图']
+smartapps.cn##swan-nest-banner-ad.ad-expose
+smartapps.cn##.sw-22__bdad-wrap,.sw-22__ad-expose
+www.zhihu.com##.KfeCollection-VipRecommendCard
+www.zhihu.com##A.MBannerAd
+zhihu.com##.zhihuAdvert-MBanner-wordDownload
+www.zhihu.com##A.MHotFeedAd,.MRelateFeedAd,.WeiboAd-wrap,.AdvertImg.AdvertImg--isLoaded.MBannerAd-image,.Banner-adTag,[href='https://maimai.cn/']
+www.zhihu.com##.OpenInAppButton
+manwa1.me,manwa2.me,manwa.me##.ad-area-close
+manwa1.me,manwa2.me,manwa.me##[data-group^='ad_chapter'][data-width='300'][data-height='250']
+manwa1.me,manwa2.me,manwa.me##[style*='15px'][style*='background-color:'][style*='margin: 10px'][style*='margin-top: 14px'][style*='border-radius: 20px'],.fas.fa-times
+manwa1.me,manwa2.me,manwa.me##[style='transform-origin: left top; margin: 0px auto;']
+manwa1.me,manwa2.me,manwa.me##.swiper-container.swiper-container-horizontal
+www.huadongty.com##DIV[id$=' img-containers']
+www.huadongty.com##SECTION
+m.jd.com##DIV.modal__mask
+m.jd.com##DIV.modal__wrap
+ifeng.com##IFRAME[frameborder='0'][border='0']
+ifeng.com##[class^='index_fixSlideBox']
+ifeng.com##[href^='https://mall.ifeng.com'],IMG[class^='picMark-'][src^='https://x0.ifengimg.com/']
+ifeng.com##[class^='index_bottom_box']
+ifeng.com##[class^='index_wutong']
+ifeng.com##[class^='index_pageBottomBrand']
+91porny.com###playerJsvLayer.jsv-layer
+91porny.com##.mobile-jsv-bottom,.mb-3.p-0,.d-sm-none,.mb-0.p-0
+91porny.com##A.display.d-block[href^='http'],A.display.d-block[href^='http'] ~ *
+www.ghxi.com##DIV[style^='padding:10px;position: fixed;bottom: 0;left: 0;right:0;z-index: ']
+www.ghxi.com##.wpcom_ad_wrap
+qq.com##.ad-cell-common
+qq.com##.VideoArticleBottomAdContainer,.ssp.nospl[data-boss-once='true'],DIV[data-boss-expo*='ad&s_or'],DIV[id^='App_WAP_share_page_']
+qq.com##A[dt-eid^='em_item_ad']
+qq.com##[id^='App_WAP_share_page']
+stbemucode.com##IFRAME[frameborder='0'][marginheight='0']
+stbemucode.com##DIV.header-ads
+jav777.cc,jav777.xyz##P[style='margin-left:5px; margin-right:5px; text-align:center']
+jav777.cc,jav777.xyz###playertopads
+jav777.cc,jav777.xyz##.myad_alert_82_box
+jav777.cc,jav777.xyz##[src='/close.gif']
+jav777.cc,jav777.xyz##.myad_alert_82
+163.com##.js-open-app
+163.com##.freeVip
+eastmoney.com##.dc-layer-tc
+eastmoney.com###dc-result-tc
+webtor.io##DIV.ad
+webtor.io##[data-element='empty']
+webtor.io##IFRAME[scrolling='no']
+qushucheng.com##.hotcmd-wp
+qushucheng.com##.appguide-wrap
+achaec.cc##[style*='px; top: 0px; left: 0px; z-index:']
+achaec.cc##[style*='px; bottom: 0px; left: 0px; z-index: ']
+cqjschungao.com##[style='bottom: 132px;']
+cqjschungao.com##[style*='px no-repeat; position: relative;']
+quark.cn##.ad-wolong-container
+www.meijuii.cc##DIV[style*='vw; display: block;']
+www.hzw.com.cn##.xfb_close_icon,#xfb_lbox,.xfb_close_btn
+www.hbhtyl.com##P[style^='width: 100% !important; margin: 0p']
+www.ydyse.com##.left,.bottom,.right,.ad,.adimage
+m.kdslife.com###app.Card.DownloadGuide
+m.guancha.cn##.g_header.go-to-app
+120ask.com##IFRAME[width='400']
+thepaper.cn##[class^='index_footer_banner']
+www.wenshushu.cn##A[href^='https://wenshushu.cn/ad/']
+cupfox.app##IMG[class^='jsx-'][width='100%'],.swiper-wrapper img[class^='jsx-'][class*='a']:only-child,.cupfox-content.right,.cupfox-content.left
+youtube.com##AD-SLOT-RENDERER
+iplark.com##div.search-container > [style='display: block;']
+90mh.org##[style$='background-size: 393px 125px !important;']
+118pan.com##.card.mt-2:nth-child(2)
+m.autohome.com.cn##section > ol
+xxooo.cf###overlay
+www.3ppp.net##DIV.bottom_fixed
+apkpure.net,apkpure.com##DIV.js-ad-slot
+dongmanhuayuan.myheartsite.com##.card-body
+baike.so.com##section#business-flow.business-flow
+chinaso.com##.wrap-toolbar
+momxs.com###inglestore.inglestore
+moegirl.org.cn##[class^='stevrhgmNo']
+imgur.com##.Ad.sas.Smart
+soshu888.net##[style$='width: 100vw; position: relative;']
+axutongxue.com##DIV[style='text-align:center']
+www.xda-developers.com##.adzone-above-latest
+www.lezhutv.com##[style='bottom: 132px;']
+woozooo.com##.ves
+olevod.com##.ads-bg
+m.smzdm.com##.damo-footer-open-app__fixed-logo
+ai-chatbot.top##.right-14
+pianbas.com##.nopc.cpcad
+eastday.com##DIV.lfyinliu
+moegirl.org.cn##[style*='box-shadow: rgb(136, 136, 136) 0px 0px']
+baifumeiba.com##DIV#ad
+applnn.cc##DIV.html-box
+familydoctor.com.cn##IFRAME[width='400']
+ckizma.com###post-card-64841,#post-card-50163,.post-card-ads,.popup-container
+heiliao346.pro###post-card-1234,#post-card-518,#post-card-1000,#post-card-666,#post-card-1588,#post-card-1555,#post-card-1118,#post-card-618,#post-card-888,#post-card-999
+www.67tool.com##.footer-banner
+mini.yyrtv.com##.right-gg
+oss-cn-hangzhou.aliyuncs.com##A.hm_item[href^='https://tcs-devops.aliyuncs.com/thumbnail/']
+www.jmhongyan.com##ins[class],.container p
+www.jjtyss.com##ins[class],.myui-player.clearfix p,.container p
+www.olevod.com##.B1Lss,.B1Rss
+www.ksksy.com##[style$='vw;background:#000;opacity:0.01;']
+5dm.app##[src*="sinaimg.cn"]
+wn01.uk##IMG[alt][style='width: 100%; height: 100%;']
+www.wdbay.com##[class][classname]
+mefcl.com##article:has(span.sticky-icon)
+423down.com##LI.item:has(.sticky-post)
+ddzzxs.com###inglestore.inglestore
+yemancomic.com##div > center > strong > button[onclick^="window.location.href"]
+share.acgnx.se##IMG[src*='share.acgnx.se']
+zol.com.cn##A.dingtong.xianshiyouhui
+dm530p.net##DIV[style$='; display: block;']
+m.iqiyi.com##.iqyGuide-content,.cover
+acglala.me##.topm,.donghua_info > DIV[style='width:100%;'],.donghua_info > a
+ali213.net##.placeholderforpromotion
+happymh.com##[src="https://c.nationaltcm.com/ad/tm1111dd.png"]
+skyroad.downallbook.com##IMG[height='60'][width='98%']
+mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !important;'],[style$='bottom: 127px;']
+ximalaya.com##.change-logo.S_q,.packet-container._PC,.less-tips._PC *
+douban.com##div.center [style*='padding: 4px;']
+douban.com##IFRAME[width='315']
+m.sm.cn##DIV[ad_seid],.dl-banner-lg.card
+www.dbbqb.com##.MuiPaper-root
+www.haijiao.com##.addbox,.bannerliststyle,.van-swipe-item,.crossbutton
+boylove.today,boylove1.cc,boyloves.fun,boylove3.cc##DIV[style='bottom: 80px;']
+bimibimi.cc##[src^='https://dd-static.jd.com']
+hao123.com##.popup
+soutubot.moe##.bg-gray-800.overflow-hidden
+ix6080.com##DIV[style$='vw; display: block;']
+nxnba.com##.bootom-fixed
+ifeng.com##div[class^="ad_"]
+docin.com##.moneyBox
+match.tdping.com##P[style='text-align:left;margin:0;'],td.livetitle > L
+pabopa.com##DIV[style='width: 100%;'],DIV[carousel-item],#slide.layui-carousel,.closeable
+luoqiuzw.com##DIV[id^="a-loading-"]
+qilishusong.cn##[style*='display: block'],[style*='position: absolute; width: 100%;'],[style*='height:120px;']
+javbus.com##.container-fluid:nth-child(9) > .row > .ad-list:nth-child(3)
+##DIV[data-text-ad]
+###bottom_ads.hl_bottom_ads
+##A[href*='jialu6699h.vip']
+##DIV.adj
+##A[href*='aducx.com']
+##A[rel='nofollow'][href='/play/tv.php']
+##.tp_advertising
+##A[rel='nofollow'][href='/play/player-2-1.php']
+##body#chapterbody.novel_chapter [style='padding-top: 150px;']
+##[style='position:absolute !important;padding:0px !important;margin:0px !important;width:100% !important;font-size:0px !important;line-height:0px !important;']
+##A[href*='ixeeo.com']
+##[style*='px; top: 0px; left: 0px; animation: 1.5s ease 0.2s infinite normal none running shakegwegs; z-index:']
+##A[href*='youqu.buzz']
+##A[href^='https://tv2356.cc']
+##DIV[class$='_ad_wrap']
+##DIV[class^='ads_border_']
+##body > A[ontouchstart='this.click();'][href]
+##div[id*='cat_'][id*='_ad']
+##IMG[alt^='kaiybet']
+##DIV.myui-content__acc[style='position: relative;padding: 0 10px']
+##[style^='bottom: 0px; width: 100%; height: 50vw; position: fixed; left: 0px; right: 0px; margin: 0px; background: url("https://']
+##[href='/aga2/1661087']
+##[href^='http://jg.awaliwa.com/']
+##.player_pic_link > [src*='/player.gif']
+##div.close-player_pic[onclick="document.getElementById('player_pic').style.display='none'"]
+##[href^='https://jincai.sohu.com/']
+##[href*='sohu.com/hy-op']
+##[href='/jump.html']
+##[href='/ad.html']
+##DIV._42701c0173
+##DIV._4e544f1dde
+##[href='https://okok.com.tw/']
+##div.m0auto div.s_h,div.m0auto div.s_h + *
+##secion#ly LI[role='group'],secion#ly > H2
+##div.play_boxbg div[class$='_acmsd']
+##DIV.bot-per-context[data-width='728'][data-height='90']
+##DIV.fixed-bottom.d-block.d-sm-none.movies_ad
+##DIV.col-4.col-sm-2.col-xl-2.px-1.px-sm-2.pb-3.pt-3.pt-sm-0.d-block.d-sm-none
+##[href*='.lookxmh3']
+##[href='https://dpurl.cn/HifSTUtz']
+##[href^="openapp.jdmobile://virtual?params="]
+##[onclick*="trackEvent', 'ad"]
+##[src^='https://ae01.alicdn.com/'][alt='歪歪漫画']
+##UL[style='margin: 0px; padding: 0px; font-size: 0px; display: flex;']
+##.ssr1
+##body.conch-hasone section > span > video
+##div.stui-pannel__bd > #t-img-box
+##P[style$='transparent !important; font-size: 0px !important; text-indent: -10000px !important; height: 125px !important;']
+##DIV[style^='width:100%;height:100%;line-height: 100%;overflow:hidden; margin:auto;border:1px #']
+##[src$='/dibu.adadadad']
+##.ayx[style="position: fixed;bottom: -10px;right:0;z-index:999;width:250px"]
+##[href*="/entry/register/?i_code="]
+##[style$='auto;text-align: center;line-height: initial;margin-bottom: 10px;margin-left: 20px;margin-right: 20px;']
+##[style$="both;margin: auto;text-align: center;line-height: initial;margin-bottom: 10px;"]
+##DIV#mhbottom_ad_box
+##[href^='https://w5979.com:']
+##[href^='https://dc.vvsmse72']
+##oxk
+##body > a[id*='hudie_']
+##div.synopsisArea > a[id*='hudie_']
+##div.recommend > a[id*='hudie_']
+##div.poi-row a > IMG[width='100%'][height='auto'][src]
+##div.row > div[id] > ul > li.cpn > a
+##SPAN[style$='font-size: 6vw; color:#fff; text-align: center; transform: rotate(-90deg);']
+##div.page.player > div.main > div.content > div.module.module-player > div.module-main > div.player-box > div.player-rm.rm-list > a > img
+##IMG[src*='/gg/'][src$='180.gif'][src*='800']
+##[onclick="window.open('http://682kg.com/')"]
+##[href^='https://www.00285164.com']
+##[href^='https://97749516.com/']
+##[href^='https://www.00426740.com']
+##[href^='https://tz.kefuyuming.vip/']
+##[href^='https://gougew.lanzoub.com/']
+##[href='/ad/bfy.html']
+##[href='/my/gd.html']
+##[style^="pointer-events: none;background-image:url(': 2147483647; height: 123px; "]
+###ad-header-mobile-contener
+###downapp1
+##.banner-container-h5 > .banner_all_wrap
+##[data^='/banners/pr_advertising_ads_banner']
+##[src^='/banners/pr_advertising_ads_banner']
+##body > DIV[class][style='top: 132px;']
+##body > DIV[style*='height: 33px'][style*='132px !important;']
+##body > DIV[style='display: block; width: 100%; height: 132px;']
+##[href^='https://www.qlspx.com:']
+##[href^="https://9996867.com"]
+##[href="/ad/007.html"]
+###ad-index.position-relative
+##[src^='https://l.bt5v.com/v.php']
+##div.container > div.row div.yalayi_box
+##center > [href^='https://docs.qq.com/doc'][target='_blank']
+##A[href='/hth.html']
+##[alt="要恰饭的嘛"]
+##img#hth[onclick^="window.open"]
+##[onclick*='https://i.opiwb.com:']
+##[href='https://click.aliyun.com/m/1000332699/']
+##[src^='https://qwe0231141.bj.bcebos.com/']
+##.gr_slide_car_inner
+##.__isboostOverContent
+##IMG[referrerpolicy='no-referrer'][style='box-sizing: border-box;height:calc(10vh); width:100%;padding: 0px 15px 10px 15px;']
+##.C1U,.C1M,.C2L,.C2R
+##[src^='/Uploads/ad/'][src$='.gif'][alt='广告']
+##img#hth[onclick$="hth.html')"]
+##A[onclick$='()'][target='_top'][style*='.gif) no-repeat;background-size:100% 100%;']
+##body#nr_body.nr_all.c_nr > div[class] > DIV[style='height:90px;width:100%;']
+##IMG[src$='.dl'][style='width:100% !important;height:90px'][onclick]
+##A[style='width: 100%;height: 150px;z-index:1000;position: absolute;display:block;top: 0px;'][onclick$=';this.style.display="none";']
+##[src^='https://play.cdn6.buzz/js/']
+##[href='https://www.aiwajbh.com/mh.php']
+##div#reader-scroll.acgn-reader-chapter.v>div>center>strong>button
+##[onclick^="window.location.href='https://apps.apple.com/cn/app/%E9%80%9F%E9%98%85%E5%B0%8F%E8%AF%B4"]
+##.fed-part-advs.fed-text-center.fed-font-xvi
+##A[href^='http'][style^='display:block;left:0;right:0;position:fixed;border-left:']
+###hongbao20201217
+###whYuTlxF
+###t4>a
+##[href^='https://kcc.qrjxween.com/cc/']
+##.zozoads
+##[src='http://m.guangzhoubingqing.com/88888.jpg']
+###bl_mobile_float[style='height: 152px;']
+###sOIcquIT
+##[src^='/MDassets/images/']
+##DIV.ec-ad.tim-box
+##DIV.box-width.ec-ad
+##[class^="chapter_"] > .baiduCenter
+##[href*="/?channelCode="] > [referrerpolicy='no-referrer']
+##[href^='http://mm.alameinv.com/']
+##[onclick='gourl()'][src^='/images/bfq/']
+##[onclick="window.open('https://docs.qq.com/doc/DZGtmWUxpamJGTnNY');"]
+###coupletBox
+##.advertise
+##[href^='https://xcc.'][href*='cn/']
+##a.gggg[href^="https"]
+###adDisabledBtn
+###Page-1[stroke='none'][fill='none'][fill-rule='evenodd']
+##DIV#bl_mobile_float
+##[href^='https://iluluweb.club']
+##.width.imgs_1
+##[href^='https://jd.dangbei.com/']
+##[href^='https://dt.mydrivers.com/b.ashx']
+##.bottom-pic,.col-pd.mb10
+##.mi_btcon.ad
+##.fc_foot
+##SPAN#VuMk2.IgpuN2
+##[href^='https://fcc.hxaxfcc.cn/']
+##SPAN[style^="position: fixed; bottom: 30vh; z-index: 2147483647; right: 0px; margin-right: 6vw; padding: 0px; text-decoration: none; background-color: red; width: 7vw; height: 7vw; border-radius: 7vw; font-size: 6vw; color:"]
+##SPAN#qdSZ2
+##div[class^="is_"] > a > img[referrerpolicy="no-referrer"][src*="hdslb.com"]
+##[alt='ACG里番']
+##[alt='52bl']
+##[alt='西瓜社']
+##VIDEO[loop='true'][muted='true'][autoplay='true'][playsinline='true'][preload='auto']
+##[href^="https://lantianyong"]
+##[href='http://ky53362.com/']
+##[href^='https://js.xiaobaofei.com']
+##[href^='https://tz.jingjiezhenkong.com']
+##[href^='http://j6597v.hjlego.com']
+##[href^='https://xxx.nunxun.com']
+##div.row.col5.clearfix:nth-of-type(2) > dl:nth-of-type(1)
+##[at*='尼斯人注册送']
+##DIV.ads.ads_w
+##body#nr_body a[href*="/?utm_source="]
+##[style*='width:9.6vw;height:8.5vw;background:#000;opacity:0.01;']
+##IMG[url][onclick='window.open(this.url)'][src$='.gif'][width='100%']
+##body.active > div.myui-panel > DIV#home_slide
+##div.page.player > div.main > div.content > div.module.module-player DIV[style='width:100%;height:180px']
+##div.page.view > div.main > div.content > DIV[style='width:100%;height:100px']
+##div.homepage > div.main > div.content > DIV[style='width:100%;height:180px']
+##div.main div.content div[id].is_mb a[id] img[id]
+##[src='/images/c_l.png']
+##A[href^='http://h5.shangjinssp.com/sjprom'][style='display:block;']
+##.clearfix > a > IMG[referrerpolicy='no-referrer'][src]:not([style='display: block;'])
+##A[target='_blank'][href*='/auth/register?code=']
+##[href='/my/dp.html']
+##A[href='http://8hgpro.vip/']
+##A[href='http://95710.vip']
+##A[href^='http://www.kyty1119.com']
+##A[href='http://kkyty29.cc/']
+##[href*='.xacg.info/']
+##[style='box-sizing: border-box; position: relative; left: 0px; z-index: 912944; text-indent: -10em;']
+##body#nr_body.nr_all.c_nr > section[id]
+##A[href^='https://chmjmff.com/']
+##div.container > IFRAME[align][width][src][border][height]
+##A[href^='https://d1-dm.online/go/']
+##DIV.appdownload_ad
+##A[href^='https://yongle008.com']
+##DIV#bfad
+##DIV.hidden-lg[style='position: absolute;bottom: 0px;z-index: 10;']
+##A[href^='https://js.pico4pro.com']
+##IMG[alt='155.fun']
+##div#detail.selector-zero > div > DIV[style]
+##DIV.ad-area.ad-area-fix-bottom
+##div.ad-area > [href]
+##center > a > IMG[alt$='到期']
+##body#nr_body font > [id]
+##IMG.cupfox[src$='gif']
+##[href='https://ttaxz087b.xyz']
+##[href^='https://luodi.aitaokeji.top/']
+##[poster^='https://dingbu.bj.bcebos.com/']
+##[src^='https://dingbu.bj.bcebos.com/']
+##IMG[onclick='golh()'][src$='.gif']
+##div.callApp_fl_btn.an
+###ad-1,#ad-2,#ad-3,#ad-4,#ad-5,#ad-6,#ad-7
+##[src='https://pnm.hpvitycz.cn/00.jpg']
+###mobile-index > div[id^="ins"]
+###mobile-index > div#vodbm
+##[onclick*='www.l4lui.com'],.col-12.position-relative>b
+##.theme-dark > .ayx > a
+##DIV.ad_js
+##A[href='http://x5123.cc/']
+##a > IMG[src$='.gif'][wapsrc][style^='width: 100%']
+##a > I.gg-icon
+##ul > li > A[href$='_list.html']
+##div.bf_qy DIV.copy_div_btn
+##DIV#advertisings.advertising
+##A[href^='http://cszb420.tinawd81.com/']
+##A[href^='https://www.nonstopclub.xyz']
+##A[href^='https://js.iconiclee.com']
+##[alt='ad']
+##body > DIV.ad3
+##A[href*='zbkrv.com']
+##div.container > DIV.t-img-box
+##A[href='/?'][target='_blank']
+##DIV#video-player-ads-wrap
+##div.flex-1.order-first > DIV.under_player
+##DIV[style*='.xyz/gif/']
+##DIV.module-adslist
+##DIV.JS_mid_ad
+##IFRAME[src^='https://mydisplay.ctfile.com/popview.php']
+##div[id$='ad1'][class^='text'],div[id$='ad2'][class^='text'],div[id$='ad3'][class^='text'],div[id$='ad4'][class^='text'],div[id$='ad5'][class^='text'],div[id$='ad6'][class^='text']
+##span > A[href='###']
+##IMG[style='width: 100%;'][src^='https://ad.']
+##A[href='http://k023055.com']
+##DIV#bannerCtrl.source_container.swiper-wrapper
+##IMG[src*='.xyz/tupian/'][src$='/h5.gif']
+##[href^='https://65564535.com']
+##div.ad-frame-container
+##iframe.ad-frame
+##DIV#tads
+##body > DIV[class][style='top: 133px;']
+##DIV[style*='display: block; width: 100%; left: 0px; position: fixed; z-index:'][style*='height: 25px; top: 133px;']
+##body > DIV[style='display: block; width: 100%; height: 133px;']
+##DIV[style*='height: 33.25px; top:'][style*='background-size: 400px 133px !important;']
+##DIV.footer-appload.js-footer-appload
+##BODY > DIV.ggcontainer
+##body > DIV[class][style^='bottom: '][style$='vw; display: block;']
+##body > [id][style*='width:100%'][style*='min-height:120px']
+##DIV.col-lg-3.col-md-3.col-sm-4.col-12.item.p-0.px-1
+##DIV#links.links.my-1.row[style='font-size:20px']
+##[class$="_main_outstream"][style="right: 0px;"]
+##DIV#div1.div-relative[style='display:block;']
+##[href^='https://analytics.woozooo.com/jump.php?url=']
+##[href^='https://ccs.holor0803.cn']
+##[href$='/ads.aspx']
+##div.post_list_ajax > A[target='_blank']
+##body.bg_xin > A[href*='com:'][target='_blank']
+##DIV.index_adpic
+##[onclick*='pypyj.com']
+##DIV.div_adhost
+##[href*='baidugg123.cc']
+##DIV.stui-player__item.clearfix > img[url]
+##[style*='width: 100% !important; margin: 0px !important; padding: 0px !important; display: flex !'] *
+##[style='width:100%;height:auto;min-height:120px;position:relative;display:block;']
+##div.row > DIV.md-r-panel
+##A.toptxt[target='_blank']
+##SPAN.closebox1,SPAN.closebox2,SPAN.closebox3,SPAN.closebox4
+##A[target='_blank'] > IMG[width='100%'][src*='.gif']
+##body.chapter > div.container div.slide-baidu *
+##ASIDE[id^='custom_html-']
+##DIV.code-block[style='margin: 8px 0; clear: both;']
+##DIV[style^='position: fixed; bottom: 50%; z-index: 19999 !important; ']
+##DIV[class*='id_ads__']
+##DIV#recommend-float.player-recommend-float > a
+##body.page.player > DIV.shortcuts-mobile-overlay
+##body.page.player > div.popup.popup-tips.popup-icon.open
+##div.player-rm.rm-two.rm-list > a
+##A[href='/statics/js/ky-a.html']
+##DIV[class*='home'][class*='Ads']
+##div[class*='bookid_ads']
+##div[id] > div[style*='z-index: 2147483647; width: 100vw; background: url']
+##div#content.content div[id] > DIV[style*='z-index: 2147483647']
+##div#apage.apage > div > ul > li > a
+##div.module-list-right-title-wrap > div.normal-title-wrap > div > a
+##div#beijing.article_content.layui-clear > div.left > div > a
+##ul#page-list.layui-clear.page-wz > ul > li:not([class])
+##body.no_overflow strong
+##DIV[style='position: fixed; bottom: 0px; left: 0px; width: 100%; height: 5.85rem; z-index: 99999;']
+##A[href*='//v.wanfumei.net']
+##IMG[src='/js/imgs/taote.jpg']
+##IMG[src*='//img4.qv1.ru/data/game/']
+##IMG[src*='/ds3/ssmh/']
+##IMG[src='/adBanner']
+##div.slide-baidu IMG[src='/images/aw1.gif']
+##div#gmright
+##[style='top: 0vw; display: block;']
+##[style='top: 8.2vw; display: block;']
+##[style='top: 16.4vw; display: block;']
+##[style='top: 24.6vw; display: block;']
+##DIV[style*='animation: 1s ease 0.2s infinite normal none running shakegwegs; z-index:'][style*='background: url']
+##INS.adsbygoogle
+##body#nr_body div.fixed ~ *
+##[style='width: 100%; height: auto; position: fixed; left: 0px; top: 0px; z-index: 2147483647;']
+##[style='width: 100%; height: 123.75px;']
+##A[href*='/adjump/?']
+##IMG[alt='五一特惠']
+##[ad_dot_url]
+##DIV#pos_nei_content
+##[src*='zdmbl.xyz']
+##IMG#diads
+##[style='display: block; width: 100%; left: 0px; position: fixed; z-index: 2147483646; height: 49px; bottom: 132px;']
+##body.fed-min-width.website-read > [style='bottom: 132px;']
+##center > div.hengfu
+##DIV.ad-content
+##div.layout-box a > IMG[src*='.gif']
+##div.stui-player.col-pd DIV[style='text-align:center']
+##div#hengfu_wap_vod_xia > a
+##div.maomi-content A[href='/baidu/index.html']
+##section > SPAN[style='display: block; clear: both; overflow: hidden;']
+##[style^='position: fixed; bottom: 20%; z-index: 19999 !important; ']
+##div.mobile > div.content IMG[src*='.gif']
+##[style*='width: 100% !important; margin: 0px !important; padding: 0px !important; display: flex !']
+##body#nr_body.nr_all.c_nr > div > div[id][class] > [href]
+##[style='text-align: center; margin: 40px 0; color: blue; font-size: larger;']
+##[style*='line-height: 115px; left: 0px; z-index: 0; width: 100vw; background: url']
+##DIV[style='position: fixed; line-height: 100vh; width: 100vw; top: 0px; left: 0px;']
+##[style='width: 100%;height:660px;z-index:2147483647;position:fixed;display:block;bottom:0px;']
+##IMG[src^='http://socos.gitee.io/ss/poster'][alt][style='width: 100%;']
+##IMG[src*='qmfcybwbf']
+##div.appad
+##[src^="https://img.sobot.com/chatres/"][title="sb"]
+##[style='z-index: 99999; text-indent: -10em;position: relative; left: 0px;box-sizing: border-box;']
+##a[href^="/ad.html?url="]
+##html.wap [style='left: 40%;']
+##body > DIV[style='bottom: 130px;']
+##[style^='position: fixed; z-index: 2147483616; width: 10%; height: 32.5px;']
+##body#wrapper A[ontouchstart='this.click();']
+##DIV.row.no-gutters.m-0
+##DIV#top-ads
+##[style*='width: 100vw; background: url'][style$='no-repeat; position: fixed;'][style*='0px 0px / 100vw ']
+##A#floating-banner
+##[style$='display:block;width:9.6vw;height:8.5vw;background: #000;opacity:0.01;']
+##DIV.loc_banner.only-app
+##div.swiper-slide > A[rel='nofollow noopenner']
+##div#liveline > l,div#liveline > ll
+##DIV.duilian[style*='z-index: 9999; top: 0px; ']
+##div#header-wrapper.header_b > div#header
+##a[href^="https://91keep.tv"]
+##DIV#bottom-ads
+##.guding312
+##section.wrap > section.f0
+##DIV#googleads-popup.popup.visible
+##DIV[style='clear: both; position: relative; width: 396px; height: 130px;']
+##[style*='display: block; width: 100%; left: 0px; position: fixed; z-index: 2147'][style*='bottom: 132px;']
+##div#nr_body.nr_all.c_nr div.show-app2
+##[style^='position: fixed; color: transparent; line-height: 100vh; width: 100vw; z-index: '][style*='; top: 0px; left: 0px;']
+##a[href*=".com?s="]
+##div.my-ad > a
+##[src$='anyhosthub-480x90.gif']
+##div#playlistbtn > A[href='/ht.html']
+##INS[status='done'] A.external
+##body > div#bottommob.bottommob
+##DIV#xfb_lbox.zoomout_transition.zoomout
+##A[href^='https://icrwt696.com']
+##A[href^='https://k.izret.com']
+##div.am-gallery-item > a
+##div.poi-row IMG[width='950'][height='300'][style='max-width:100%;height:auto']
+##div.inn-content-reseter > a > IMG[decoding='async'][loading='lazy']
+##DIV[style*='!important; color: transparent !important; font-size: 0px !important; text-indent: -10000px !important; line-height: 0px !important; height: 150px !important;']
+##div#page-back DIV.container.clearfix div > A > IMG[src]
+##section.global_video_bottom_dbtc
+##A[href^='https://www.ids20.co']
+##A[href^='https://www.pcjx365.com']
+##IMG[style='height:120px;width:100%;'][src*='/sucai/']
+##DIV[style^='box-sizing: border-box; position: relative; left: 0px; z-index: 214748']
+##A > IMG[alt][src*='resources/images/']
+##A[rel='nofollow noopener'][href*='/game/xr/?attributionId=']
+##DIV.bot-per.visible-xs.visible-sm *
+##div.maomi-content > SECTION.section.section-banner
+##DIV[style='width: 100%;background-color: black;color: white;padding: 15px 0;']
+##IMG.lazyload[src='/statics/img/load.gif']
+##[src^='https://immmg.owowqrf.cn']
+##A[href^='https://v.frthv.com']
+##A[href*='-fghgdf.com']
+##A[href*='-fghhjj.com']
+###mobile-ad.hidden-md
+##.scaled-juicyads
+##DIV.div_sticky2.hidden-lg
+##DIV.bottom-ad.hidden-lg
+##[href^='https://uod217.com/']
+##DIV[style*='px; bottom: 0px; left: 0px; animation: 1.5s ease 0.2s infinite normal none running shakegwegs; z-index:']
+##IMG[src*='tupian.guanggao']
+##A[href='/iwagbwfiwehaeyh/']
+##[href^='https://down.erperweima.top/']
+##IMG[src^='https://dzfzfv.xyz/']
+##body#read.read DIV[style$=' width: 100vw; position: relative;']
+##IMG[src$='tywheying/vv2-960x80.gif']
+##DIV[style='background-color: rgb(249, 249, 249); display: flex; align-items: center; justify-content: center;']
+##[src^='data:image/png;base64,iVBORw0KGgoAAAANSU'][style*='position: fixed; z-index: 2000000000; width: 30px; bottom:']
+##DIV[allowtransparency='true'][scrolling='no']
+##DIV.advertisingConfiguration
+##[src='/static/ads.png']
+##ul.thread_detail_ads
+##[style='position:relative !important;padding:0px !important;margin:0px !important;line-height:1 !important;']
+##DIV.swiper2.swiper-initialized.swiper-horizontal
+##[src^='/static/resources/lp.php'][style^='max-width: 100%; transform-origin: left top;']
+##DIV[style^='display: block; aspect-ratio: 728 / 90; background-image: url("/static/resources/lp.php']
+##[style$=' 0% 0% / 100% no-repeat; height: 130px; width: 100%; position: relative;']
+##IMG[src*='qimanwu_wap/static/adimages/']
+##div#main.main.read_page [id^="set_adds"]
+##div.container.ff-bg > div.row.ff-row.slide
+##P[style*='!important; color: transparent !important; font-size: 0px !important; text-indent: -10000px !important;']
+##DIV[style*='px; top: 0px; left: 0px; z-index: '][style*='http']
+##DIV[style='position: fixed; color: transparent; line-height: 100vh; width: 100vw; z-index: 288; top: 0px; left: 0px;']
+##[href^='https://mtyshi.com/']
+##A[href*='exuvu.com']
+##A[href*='xzzkx.com']
+##DIV#wwads
+##DIV[style$='display:block;width:9.6vw;height:7.96875vw;background:#000;opacity:0.01;']
+##A[href*='ds2f1sd31g.vip']
+##IMG.playVideo-checkin-img
+##DIV.playVideo-centerAd
+##[href*='anrvl.com']
+##[href*='zthbe.com']
+##DIV.mip-custom-container[data-host^='https://fclick.baidu.com/']
+##[href^='https://www.jumbobag.cn']
+##IMG[onclick='godown()'][src$='gif']
+##IMG[src='https://tanju.vip/wapxiezi.png']
+##[href*='snnrb.com']
+##body#nr_body #appss
+##body#nr_body [onclick='goAppHtml();']
+##[style='display: block; width: 100%; height: 125px; background-size: 100% 100%;']
+##DIV[style='position: absolute; inset: 0px; background: rgba(0, 0, 0, 0);']
+##DIV[class][id][style$='px; background-size: 400px 127px !important;']
+##A.wrapper_bg_c.hidden-xs
+##[class][style*='px; top: 0px; left: 0px; z-index'][style$='width: 100vw; position: fixed;']
+##[class][style*='px; top: 0px; left: 0px; z-index'][style$='width: 100vw; position: relative;']
+##[class][style*='px; bottom: 0px; left: 0px; z-index'][style$='width: 100vw; position: fixed;']
+##[href*='slkdnlkfnskl.com']
+##[onclick*='fjbglfrv.com']
+##.adwap
+##[style='z-index: 2147483647; width: 100%;height: auto;left: 0;right: 0;margin: auto;']
+##DIV[style='position:relative !important;padding:0px !important;margin:0px !important;width:100% !important;overflow:hidden !important;font-size:0px !important;line-height:0px !important;']
+##DIV.theme-hope-content.ads-container
+##[href*='amu6v.com']
+##.vp-project-home > .ads-container
+##A.gotoclick[adv_id]
+##[onclick='goAppHtml();']
+##.jtAms_container > .count_a
+##.m_kxbtm_ad
+##[style$="z-index:100;display:block;width:9.6vw;height:7.96875vw;background: #000;opacity:0.01;"]
+##.ads-bg.ads-bg-home
+###kp-hid-sport-m.fed-part-layout.fed-back-whits.fed-hide-md.uk-alert
+###bc_dp_m
+##a[href][target="_blank"] > img[width="100%"][src$=".gif"]
+##DIV[id^="__jadc0"]
+##DIV#playlistbtn[style='padding: 10px;']
+##DIV#appss[style='padding:15px;']
+##body.conch-adjust-fix #component
+##IFRAME[src^='/Banner/index.html'][allowfullscreen='true']
+##div#notice_container > div.event-notice > div.modal
+##[style^='display: block; z-index: 2147483646; width: 17px; ']
+##[style^='display: block; z-index: 2147483646; width: 10%;']
+##[src^='https://369x520.com']
+##[href^='https://31jrx5y7.com/']
+##[href*='pojuko.buzz']
+##[href*='3400.org']
+##.cpcad
+##DIV#ad-float.kyty
+##DIV.floating-ad
+##.ant-modal-root > .tuia-modal-wrap
+##.ant-modal-root > .ant-modal-mask
+##[style^='position: fixed; z-index: 100; display: block; bottom: 0px; '][style*='center top / contain no-repeat;']
+##[style^='display: block; width: 100%; height: 125px; background: url'][style*='center top / contain no-repeat;']
+##main.quote-main > .section_btn.clearfix.mt20
+##body > embed[id][src*="://"][src$="="]
+##[id^="__ehbc0ejbc0hib"]
+##[id^="__ehbc0gjbc0ajb"]
+##DIV[style$='width:9.6vw;height:7.96875vw;background: #000;opacity:0.01;']
+##[style$='width:9.6vw;height:6.40625vw;background: #000;opacity:0.01;']
+##[src*="tif"][style="width:100%;height:120px"],[src*="tif"][onerror="this.style.display=\'none\'"]
+##body#read.read > a.appguide-wrap
+##[onclick*='m.kanshuapp.net']
+##.read-container [onclick='goAppHtml();']
+##[src^='https://kykqss.xyz']
+##[rel='nofollow'][href^='/book/baidu_verify_code']
+##DIV[style$='display:block;width:9.6vw;height:7.96875vw;background: #000;opacity:0.01;']
+##DIV[style='position: fixed; left: 0px; bottom: 0px; width: 100%; height: 120px; z-index: 2147483647 !important;']
+##A[href*='jdbfknsbkldns.com']
+##div#__addc0ddhc0iib1
+##img[alt$="抖阴"]
+##a.checkNum[target="_blank"] > img[data-src]
+##img[alt*="色情"][alt*="免费直播"]
+##a[href][data-ad_slot_name]
+##img[alt*="成人"][alt*="抖阴"]
+##a[href*="?channelCode="][target="_blank"]
+##img[alt*="成人"][alt*="免费直播"]
+##a[href*="/?cid="][target="_blank"]
+##A[href*='cc:'] > IMG[src]
+##a[href][target="_blank"][rel="external nofollow"] > img[src]
+##img[alt="澳门新葡京"]
+##body.__amp.amp-mode-touch > #interstitial_fade
+##[style='display: block; width: 100%; height: 127px; background-size: 100% 100%;']
+##a[href*=".cc:"][target="_blank"][class] > span
+##a[href*=".cc:"] > img[src]
+##.my-2.md\:my-3
+##[style*='width:9.6vw;height:7.96875vw;background: #000;opacity:0.01;']
+##img[alt^="PG"][alt*="爆率"]
+##a[href*=".vip:"] > img[src]
+##a[href*="?channelCode="] > img[src]
+##img[alt="33直播"]
+##A[href*='.life/8888'][style='display: inline-block;']
+##.page-nav ~ .addbox[style]
+##a[title="PG电子"]
+##a[title="开元棋牌"]
+##img[alt$="约炮"]
+##[class*="card-ads"]
+##[onclick*="'Ad Click'"]
+##[onclick*="ad_slot"]
+##a[href]:not([target="_blank"]) + a[href][rel*="sponsored"][target="_blank"]
+##a[href][target="_blank"][rel*="sponsored"] > img[alt*="棋牌"]
+##a[href][target="_blank"][rel*="sponsored"] > img[alt^="PG"]
+##a[onclick*="棋牌"]
+##a[onclick*="澳门"]
+##a[onclick*="约炮"]
+##a[rel*="sponsored"][onclick]
+##img[alt^="PG"][alt*="电子"]
+##.dx-recommend-icons
+##img[alt="开元电子"]
+##img[alt*="PG"][alt*="娱乐"]
+##[id^="ts_ad_"]
+##DIV#index-ad-banner
+##DIV#float-ad
+##div.page.list div.small-icon-container
+##DIV.swiper-container.swiper-container-horizontal.swiper-container-ios.swiper-container-wp8-horizontal.swiper-container-initialized.swiper-container-android
+##div.pannel > div.grid
+##div.module.module-player > .is_mb
+##div.small-icon-container > .small-icon-div
+##div.footer-area.mobile DIV#banner_container
+##div.page-d.page-turn > [style='position: relative; margin: auto; clear: both; width: 300px;']
+##body.__amp.amp-mode-touch IFRAME[frameborder='0'][framespacing='0']
+##DIV.small-icon-container.is_mb
+##div.module-player-side > .is_mb
+##.ippure-ads.right-one
+52movieba.com,acglala.me,acglala.net,awaker.cn,bimiacg4.net,bimiacg5.net,ccav1.com,cdsoso.me,cgown.com,cn163.net,comicat.org,cosersuki.org,dzbhdm.net,epinv.com,eroacg.com,galacg.me,gmgard.com,haochi123.com,hexieshe.cn,hexieshe.com,hexieshe.xyz,hggard.com,hmghmg.com,hmoe11.net,idanmu.ee,ifenpaidy.com,jitapu.com,jitashe.org,jiyingw.vip,kelatv.com,kisssub.org,languang.co,llss.bz,mtrend.cn,mydrivers.com,mzh.ren,nxing.cn,oyksoft.com,souxue8.com,speedtest.cn,tingroom.com,whsir.com,xxshe.info,xxshe.xyz##a[href*=".taobao.com"]
+ikan6.vip,www.1111modruba.cc##IMG[src$='.gif']
+##a[href*='html?channelCode'] > IMG[src*='.gif'][width='100%']
+##A[href*='com:'] > IMG[src],A[href*='cc:'] > IMG[src]
+##div#h2_player_prevideo > A[href][target='_blank']
+##body#reader-m-fix IMG[src*='.gif'][style='width:100%;height:100%']
+www.itdog.cn#%#window.alert=function(str){return}
 /wiseatom/banner/pack_
 /npm/disable-devtool
 /bbs/include/javascript/adblock.
@@ -101841,7 +103202,6 @@ aura.cn##.left-zc
 aura.cn##.tc1
 w3cschool.cn##.abox-content
 sina.com.cn###ad
-guancha.cn##.g_swiper_container
 fantuan.tv##.app-guide
 dm010.com##a[href*=".apk"]
 qianzhan.com##.qqonline
@@ -102945,6 +104305,7 @@ complex.com##.\[\@media\(min-width\:520px\)\]\:px-\[20px\]
 justjared.com##.banner-spacer-top {max-height: 50px !important;}
 temp-mail.io##.fixed.bottom-0.\[\@media\(max-width\:1350px\)\]\:hidden
 complex.com##.lg\:top-\[var\(--sticky-top\)\]
+pewpewtactical.com##.shadow-\[0_0_12px_0_rgba\(0\,0\,0\,0\.5\)\]:has([data-ga-event="affiliate_click"])
 justjared.com##[role="banner"] {top:0 !important}
 blockchair.com#?#.justify-items-start.flex-col:has-text(Sponsored)
 blockchair.com#?#.mt-md.flow-gap-xs:has-text(Sponsored)
@@ -106359,7 +107720,6 @@ otomi-games.com##.clean-grid-grid-post:has(> [id^="otomi-"] + .clean-grid-grid-p
 ?event=performancelogger:
 ?groupType=engagement&eventType=CLICK&
 ?id=GTM-*&l=gtmDataLayer
-?local_ga_js=
 ?log=player-*&stats_tkn=
 ?log=player_*&stats_tkn=
 ?log=stats-
@@ -107814,7 +109174,6 @@ omni.soundestlink.com$image
 ||hospitality-optimizer.com^$third-party
 ||host-tracker.com^$third-party
 ||hostip.info^$third-party
-||hotjar.com^$third-party
 ||hotjar.io^$third-party
 ||hotlog.ru^$third-party
 ||hscta.net^$third-party
@@ -108731,7 +110090,6 @@ omni.soundestlink.com$image
 ||sentinelpro.com^$third-party
 ||sentry-cdn.com^$third-party,domain=~sentry.dev|~sentry.io
 ||sentry-cdn.top^$third-party
-||sentry.io^$third-party
 ||seomonitor.ro^$third-party
 ||seomoz.org^$third-party
 ||seon.io^$third-party

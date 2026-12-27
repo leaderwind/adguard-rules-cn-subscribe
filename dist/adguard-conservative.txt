@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612270708
-! Last modified: 2026-12-27T07:08:44Z
+! Version: 202612271431
+! Last modified: 2026-12-27T14:31:18Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109616
+! Rules: 109609
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -1225,9 +1225,6 @@ $script,third-party,denyallow=myqcloud.com|bytecdntp.com|pddpic.com|googletagman
 /ikanfan/b.js
 /ikanfan/i.js
 /images//ads/*
-/images/mobileads*.jpg
-/images/segucrwj*.gif
-/images/segucrwj*.jpg
 /images/ta1234.js
 /ina_ad_
 /index.php/Customize/list?params=
@@ -1737,10 +1734,6 @@ $third-party,xmlhttprequest,domain=subhd.tv|subhdtw.com|zzzzz688.com
 /images/*gamble$domain=tvboxnow.com
 /Images/ak47/*$domain=hanzify.net|hanzify.org
 /images/content/1436/*$domain=chineseinla.com
-/images/masha*.gif
-/images/masha*.png
-/images/sgcrwj*.gif
-/images/sgcrwj*.jpg
 /img/skin/*_bg.$domain=firefox.com.cn|firefoxchina.cn
 /img/skin/tao$domain=firefox.com.cn|firefoxchina.cn
 /jquery.modal.$domain=1909.me|8se.me
@@ -9259,7 +9252,6 @@ newduba.cn###jq_youxi
 ##a[href^="javascript:gl012"] + img
 ##a[id][href*="/?aff="]
 ##a[id][href*="/?register="]
-##a[onclick$="'clicked', 'ad');"]
 ##a[onclick*="open"] > img[src*=".dailygn.com/"]
 ##a[target="_blank"] > img.king
 ##a[target="_blank"] > img[src*=".ikstatic.cn"][style="width:100%;height:100%"]
@@ -9298,6 +9290,7 @@ newduba.cn###jq_youxi
 ##.banner-slot-wrap[style^="margin-top:8px;margin-bottom:"]
 ##.nav-link[name="temp_ad_adcontrol"]
 ###main #sad
+###wrapA .ad-banner
 ##a[href*="/122.51.121.126:"]
 ##a[href*="/137.220.194.105:"]
 ##a[href*="/137.220.194.123:"]
@@ -37740,6 +37733,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||vidzy.org/assets/1422e5de.js
 ||voodc.com/avurc
 ||vtube.to/api/spots/
+||watchseries.*/assets/media/$media,~third-party
 ||wccftech.com/0LDbU6Cv0mZ.js
 ||webcamtests.com/MyShowroom/view.php?
 ||webstick.blog/images/images-ads/
@@ -49280,10 +49274,6 @@ pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
 sourceforge.net##section[data-region="auth0"]
 gtahub.st##.gt-prose
-creazilla.com##div[style*="max-width:728px;height:90px;"]
-creazilla.com##div[style="position: relative; min-height: 280px;"]
-creazilla.com##div[style="position:relative;min-height:280px"]
-creazilla.com##div[style*="width: 160px; height: 600px;"]
 classicrank.com##.cr-dwing
 classicrank.com##.gad-rail
 boyfriend.tv##.news-ticker-strip
@@ -88895,6 +88885,7 @@ tennisworldusa.org##[style="width:300px;min-height:250px;"]
 elevenforum.com##[style="width:302px;padding-bottom:10px;text-align:center;height:265px;margin-bottom:15px;"]
 freetetris.org##[style^="display"]:has([onclick][href])
 pixiv.net##[style^="display: block"][style$="width: 100%; height: 520px;"]
+creazilla.com##[style^="display:block;position:relative;width:728px"]
 newagebd.net##[style^="float:left; width:320px;"]
 hsreplay.net##[style^="min-height: 90px;"]
 decrypt.co##[style^="min-width: 728px;"]
@@ -89506,6 +89497,7 @@ roundtable.io##div[style^="min-width: 160px;"]
 latestly.com##div[style^="min-width: 300px; min-height: 250px;"]
 decrypt.co,metabattle.com##div[style^="min-width: 300px;"]
 roundtable.io##div[style^="min-width: 320px;"]
+creazilla.com##div[style^="position"][style*="min-height"][style*="0px"]
 gtaforums.com##div[style^="text-align: center; margin: 0px 0px 10px;"]
 appleinsider.com##div[style^="text-align:center;border-radius:0;"]
 jwire.com.au##div[style^="width:468px;"]
@@ -90262,6 +90254,7 @@ outlook.live.com##div[role="complementary"][data-skip-link-name][id] div[id*="-"
 facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion##div[style="max-width: 390px; min-width: 190px;"]:has(a[href^="/ads/"])
 flipkart.com##div[style="max-width:1200px;width:100%"]:has(source[srcset^="https://rukminim1.flixcart.com/fk-p-flap/1570/520/image/eb2033142a4a8eab.png"])
 thisday.app##div[style="min-height: 340px;"]:has(div.ad)
+creazilla.com##div[style^="width"]:has(> div > [style^="position: relative; width: 300px; max-width: 300px; height: 250px;"])
 dribbble.com##drb-infinite-scroll .service-result:has(drb-tooltip[data-featured-badge])
 dribbble.com##drb-infinite-scroll div[data-username]:has(drb-tooltip[data-featured-badge])
 90min.com##figure:has(> div > #mm-player-placeholder-large-screen)

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612270708
-! Last modified: 2026-12-27T07:08:44Z
+! Version: 202612271431
+! Last modified: 2026-12-27T14:31:18Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47706
+! Rules: 47700
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -1245,9 +1245,6 @@ $script,third-party,denyallow=myqcloud.com|bytecdntp.com|pddpic.com|googletagman
 /ikanfan/b.js
 /ikanfan/i.js
 /images//ads/*
-/images/mobileads*.jpg
-/images/segucrwj*.gif
-/images/segucrwj*.jpg
 /images/ta1234.js
 /ina_ad_
 /index.php/Customize/list?params=
@@ -1757,10 +1754,6 @@ $third-party,xmlhttprequest,domain=subhd.tv|subhdtw.com|zzzzz688.com
 /images/*gamble$domain=tvboxnow.com
 /Images/ak47/*$domain=hanzify.net|hanzify.org
 /images/content/1436/*$domain=chineseinla.com
-/images/masha*.gif
-/images/masha*.png
-/images/sgcrwj*.gif
-/images/sgcrwj*.jpg
 /img/skin/*_bg.$domain=firefox.com.cn|firefoxchina.cn
 /img/skin/tao$domain=firefox.com.cn|firefoxchina.cn
 /jquery.modal.$domain=1909.me|8se.me
@@ -31682,6 +31675,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||vidzy.org/assets/1422e5de.js
 ||voodc.com/avurc
 ||vtube.to/api/spots/
+||watchseries.*/assets/media/$media,~third-party
 ||wccftech.com/0LDbU6Cv0mZ.js
 ||webcamtests.com/MyShowroom/view.php?
 ||webstick.blog/images/images-ads/

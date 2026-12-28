@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612272348
-! Last modified: 2026-12-27T23:48:47Z
+! Version: 202612280612
+! Last modified: 2026-12-28T06:12:36Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47700
+! Rules: 47701
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -7600,6 +7600,7 @@ $cookie=__adblocker,domain=slate.com|thehindubusinessline.com
 ||mega4upload.net/js/dlcheck.js$important
 @@||mega4upload.net/*.js$domain=mega4upload.net
 @@||mega4upload.net/*.php$domain=mega4upload.net
+/\.com\/[a-z0-9]+\//$script,~third-party,match-case,domain=fcportables.com|filecatchers.com
 /^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]+\.[a-z]+\.[a-z]+\//$script,~third-party,domain=fcportables.com|filecatchers.com
 @@||fcportables.com^$generichide
 @@||filecatchers.com^$generichide

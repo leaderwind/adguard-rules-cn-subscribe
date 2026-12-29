@@ -1,6 +1,6 @@
 {
-  "version": "202612291712",
-  "generated_at_utc": "2026-12-29T17:12:21Z",
+  "version": "202612292245",
+  "generated_at_utc": "2026-12-29T22:45:10Z",
   "outputs": [
     {
       "id": "dns",
@@ -10,14 +10,14 @@
         "dns"
       ],
       "mode": "standard",
-      "rules": 312837,
+      "rules": 312940,
       "selected_upstreams": 16,
       "successful_upstreams": 16,
       "preserved_previous": false,
       "cross_layer_removed_pure_domains": 0,
       "compression": {
-        "dns_before_compression": 394927,
-        "dns_after_compression": 312837,
+        "dns_before_compression": 395030,
+        "dns_after_compression": 312940,
         "dns_removed_by_parent_domain": 66670,
         "dns_removed_by_allow": 7140,
         "dns_allow_rules": 8280
@@ -28,13 +28,13 @@
           "name": "AdGuard DNS filter",
           "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
           "ok": true,
-          "input_lines": 214050,
-          "kept": 211434,
+          "input_lines": 214153,
+          "kept": 211537,
           "duplicates": 0,
           "ignored": 2616,
           "routed_to_dns": 0,
           "classified": {
-            "dns": 211434,
+            "dns": 211537,
             "network": 0,
             "content": 0,
             "scriptlet": 0
@@ -86,8 +86,8 @@
           "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
           "ok": true,
           "input_lines": 233512,
-          "kept": 34669,
-          "duplicates": 198407,
+          "kept": 34668,
+          "duplicates": 198408,
           "ignored": 436,
           "routed_to_dns": 0,
           "classified": {
@@ -123,13 +123,13 @@
           "name": "AdGuard Base filter",
           "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
           "ok": true,
-          "input_lines": 175688,
-          "kept": 6600,
-          "duplicates": 61171,
-          "ignored": 107917,
+          "input_lines": 175771,
+          "kept": 6592,
+          "duplicates": 61263,
+          "ignored": 107916,
           "routed_to_dns": 0,
           "classified": {
-            "dns": 67248,
+            "dns": 67332,
             "network": 0,
             "content": 0,
             "scriptlet": 0
@@ -199,13 +199,13 @@
           "name": "OISD Basic",
           "url": "https://abp.oisd.nl/basic/",
           "ok": true,
-          "input_lines": 71072,
+          "input_lines": 71056,
           "kept": 2732,
-          "duplicates": 68326,
+          "duplicates": 68310,
           "ignored": 14,
           "routed_to_dns": 0,
           "classified": {
-            "dns": 71058,
+            "dns": 71042,
             "network": 0,
             "content": 0,
             "scriptlet": 0
@@ -256,13 +256,13 @@
           "name": "EasyList",
           "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
           "ok": true,
-          "input_lines": 87063,
-          "kept": 1,
-          "duplicates": 52749,
+          "input_lines": 87161,
+          "kept": 10,
+          "duplicates": 52838,
           "ignored": 34313,
           "routed_to_dns": 0,
           "classified": {
-            "dns": 52750,
+            "dns": 52848,
             "network": 0,
             "content": 0,
             "scriptlet": 0
@@ -346,14 +346,14 @@
         "dns"
       ],
       "mode": "standard",
-      "rules": 312837,
+      "rules": 312940,
       "selected_upstreams": 16,
       "successful_upstreams": 16,
       "preserved_previous": false,
       "cross_layer_removed_pure_domains": 0,
       "compression": {
-        "dns_before_compression": 394927,
-        "dns_after_compression": 312837,
+        "dns_before_compression": 395030,
+        "dns_after_compression": 312940,
         "dns_removed_by_parent_domain": 66670,
         "dns_removed_by_allow": 7140,
         "dns_allow_rules": 8280
@@ -364,13 +364,13 @@
           "name": "AdGuard DNS filter",
           "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
           "ok": true,
-          "input_lines": 214050,
-          "kept": 211434,
+          "input_lines": 214153,
+          "kept": 211537,
           "duplicates": 0,
           "ignored": 2616,
           "routed_to_dns": 0,
           "classified": {
-            "dns": 211434,
+            "dns": 211537,
             "network": 0,
             "content": 0,
             "scriptlet": 0
@@ -422,8 +422,8 @@
           "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
           "ok": true,
           "input_lines": 233512,
-          "kept": 34669,
-          "duplicates": 198407,
+          "kept": 34668,
+          "duplicates": 198408,
           "ignored": 436,
           "routed_to_dns": 0,
           "classified": {
@@ -459,13 +459,13 @@
           "name": "AdGuard Base filter",
           "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
           "ok": true,
-          "input_lines": 175688,
-          "kept": 6600,
-          "duplicates": 61171,
-          "ignored": 107917,
+          "input_lines": 175771,
+          "kept": 6592,
+          "duplicates": 61263,
+          "ignored": 107916,
           "routed_to_dns": 0,
           "classified": {
-            "dns": 67248,
+            "dns": 67332,
             "network": 0,
             "content": 0,
             "scriptlet": 0
@@ -535,13 +535,13 @@
           "name": "OISD Basic",
           "url": "https://abp.oisd.nl/basic/",
           "ok": true,
-          "input_lines": 71072,
+          "input_lines": 71056,
           "kept": 2732,
-          "duplicates": 68326,
+          "duplicates": 68310,
           "ignored": 14,
           "routed_to_dns": 0,
           "classified": {
-            "dns": 71058,
+            "dns": 71042,
             "network": 0,
             "content": 0,
             "scriptlet": 0
@@ -592,13 +592,13 @@
           "name": "EasyList",
           "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
           "ok": true,
-          "input_lines": 87063,
-          "kept": 1,
-          "duplicates": 52749,
+          "input_lines": 87161,
+          "kept": 10,
+          "duplicates": 52838,
           "ignored": 34313,
           "routed_to_dns": 0,
           "classified": {
-            "dns": 52750,
+            "dns": 52848,
             "network": 0,
             "content": 0,
             "scriptlet": 0
@@ -751,16 +751,16 @@
           "name": "AdGuard Base filter",
           "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
           "ok": true,
-          "input_lines": 175688,
+          "input_lines": 175771,
           "kept": 53876,
           "duplicates": 995,
           "ignored": 21599,
-          "routed_to_dns": 67248,
+          "routed_to_dns": 67332,
           "classified": {
-            "dns": 67248,
+            "dns": 67332,
             "network": 26511,
             "content": 53881,
-            "scriptlet": 5459
+            "scriptlet": 5458
           },
           "cross_layer_removed": 0,
           "error": null
@@ -846,13 +846,13 @@
           "name": "EasyList",
           "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
           "ok": true,
-          "input_lines": 87063,
+          "input_lines": 87161,
           "kept": 356,
           "duplicates": 24640,
           "ignored": 250,
-          "routed_to_dns": 52750,
+          "routed_to_dns": 52848,
           "classified": {
-            "dns": 52750,
+            "dns": 52848,
             "network": 9067,
             "content": 24995,
             "scriptlet": 0
@@ -967,16 +967,16 @@
           "name": "AdGuard Base filter",
           "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
           "ok": true,
-          "input_lines": 175688,
+          "input_lines": 175771,
           "kept": 26493,
           "duplicates": 1008,
           "ignored": 21599,
-          "routed_to_dns": 67248,
+          "routed_to_dns": 67332,
           "classified": {
-            "dns": 67248,
+            "dns": 67332,
             "network": 26511,
             "content": 53881,
-            "scriptlet": 5459
+            "scriptlet": 5458
           },
           "cross_layer_removed": 0,
           "error": null
@@ -1062,13 +1062,13 @@
           "name": "EasyList",
           "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
           "ok": true,
-          "input_lines": 87063,
+          "input_lines": 87161,
           "kept": 22,
           "duplicates": 9046,
           "ignored": 250,
-          "routed_to_dns": 52750,
+          "routed_to_dns": 52848,
           "classified": {
-            "dns": 52750,
+            "dns": 52848,
             "network": 9067,
             "content": 24995,
             "scriptlet": 0
@@ -1114,7 +1114,7 @@
         "scriptlet"
       ],
       "mode": "standard",
-      "rules": 5769,
+      "rules": 5768,
       "selected_upstreams": 10,
       "successful_upstreams": 10,
       "preserved_previous": false,
@@ -1183,16 +1183,16 @@
           "name": "AdGuard Base filter",
           "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
           "ok": true,
-          "input_lines": 175688,
-          "kept": 5458,
+          "input_lines": 175771,
+          "kept": 5457,
           "duplicates": 991,
           "ignored": 21599,
-          "routed_to_dns": 67248,
+          "routed_to_dns": 67332,
           "classified": {
-            "dns": 67248,
+            "dns": 67332,
             "network": 26511,
             "content": 53881,
-            "scriptlet": 5459
+            "scriptlet": 5458
           },
           "cross_layer_removed": 0,
           "error": null
@@ -1278,13 +1278,13 @@
           "name": "EasyList",
           "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
           "ok": true,
-          "input_lines": 87063,
+          "input_lines": 87161,
           "kept": 0,
           "duplicates": 1,
           "ignored": 250,
-          "routed_to_dns": 52750,
+          "routed_to_dns": 52848,
           "classified": {
-            "dns": 52750,
+            "dns": 52848,
             "network": 9067,
             "content": 24995,
             "scriptlet": 0
@@ -1474,7 +1474,7 @@
         "scriptlet"
       ],
       "mode": "standard",
-      "rules": 118008,
+      "rules": 118007,
       "selected_upstreams": 9,
       "successful_upstreams": 9,
       "preserved_previous": false,
@@ -1543,16 +1543,16 @@
           "name": "AdGuard Base filter",
           "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
           "ok": true,
-          "input_lines": 175688,
-          "kept": 85827,
+          "input_lines": 175771,
+          "kept": 85826,
           "duplicates": 1014,
           "ignored": 21599,
-          "routed_to_dns": 67248,
+          "routed_to_dns": 67332,
           "classified": {
-            "dns": 67248,
+            "dns": 67332,
             "network": 26511,
             "content": 53881,
-            "scriptlet": 5459
+            "scriptlet": 5458
           },
           "cross_layer_removed": 0,
           "error": null
@@ -1619,13 +1619,13 @@
           "name": "EasyList",
           "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
           "ok": true,
-          "input_lines": 87063,
+          "input_lines": 87161,
           "kept": 378,
           "duplicates": 33685,
           "ignored": 250,
-          "routed_to_dns": 52750,
+          "routed_to_dns": 52848,
           "classified": {
-            "dns": 52750,
+            "dns": 52848,
             "network": 9067,
             "content": 24995,
             "scriptlet": 0
@@ -1673,7 +1673,7 @@
         "scriptlet"
       ],
       "mode": "standard",
-      "rules": 118008,
+      "rules": 118007,
       "selected_upstreams": 9,
       "successful_upstreams": 9,
       "preserved_previous": false,
@@ -1742,16 +1742,16 @@
           "name": "AdGuard Base filter",
           "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
           "ok": true,
-          "input_lines": 175688,
-          "kept": 85827,
+          "input_lines": 175771,
+          "kept": 85826,
           "duplicates": 1014,
           "ignored": 21599,
-          "routed_to_dns": 67248,
+          "routed_to_dns": 67332,
           "classified": {
-            "dns": 67248,
+            "dns": 67332,
             "network": 26511,
             "content": 53881,
-            "scriptlet": 5459
+            "scriptlet": 5458
           },
           "cross_layer_removed": 0,
           "error": null
@@ -1818,13 +1818,13 @@
           "name": "EasyList",
           "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
           "ok": true,
-          "input_lines": 87063,
+          "input_lines": 87161,
           "kept": 378,
           "duplicates": 33685,
           "ignored": 250,
-          "routed_to_dns": 52750,
+          "routed_to_dns": 52848,
           "classified": {
-            "dns": 52750,
+            "dns": 52848,
             "network": 9067,
             "content": 24995,
             "scriptlet": 0
@@ -1941,16 +1941,16 @@
           "name": "AdGuard Base filter",
           "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
           "ok": true,
-          "input_lines": 175688,
+          "input_lines": 175771,
           "kept": 77808,
           "duplicates": 1013,
-          "ignored": 29619,
-          "routed_to_dns": 67248,
+          "ignored": 29618,
+          "routed_to_dns": 67332,
           "classified": {
-            "dns": 67248,
+            "dns": 67332,
             "network": 26511,
             "content": 53881,
-            "scriptlet": 5459
+            "scriptlet": 5458
           },
           "cross_layer_removed": 0,
           "error": null
@@ -2036,13 +2036,13 @@
           "name": "EasyList",
           "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
           "ok": true,
-          "input_lines": 87063,
+          "input_lines": 87161,
           "kept": 378,
           "duplicates": 33682,
           "ignored": 253,
-          "routed_to_dns": 52750,
+          "routed_to_dns": 52848,
           "classified": {
-            "dns": 52750,
+            "dns": 52848,
             "network": 9067,
             "content": 24995,
             "scriptlet": 0
@@ -2090,7 +2090,7 @@
         "scriptlet"
       ],
       "mode": "aggressive",
-      "rules": 118095,
+      "rules": 118094,
       "selected_upstreams": 10,
       "successful_upstreams": 10,
       "preserved_previous": false,
@@ -2159,16 +2159,16 @@
           "name": "AdGuard Base filter",
           "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
           "ok": true,
-          "input_lines": 175688,
-          "kept": 85827,
+          "input_lines": 175771,
+          "kept": 85826,
           "duplicates": 1014,
           "ignored": 21599,
-          "routed_to_dns": 67248,
+          "routed_to_dns": 67332,
           "classified": {
-            "dns": 67248,
+            "dns": 67332,
             "network": 26511,
             "content": 53881,
-            "scriptlet": 5459
+            "scriptlet": 5458
           },
           "cross_layer_removed": 0,
           "error": null
@@ -2254,13 +2254,13 @@
           "name": "EasyList",
           "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
           "ok": true,
-          "input_lines": 87063,
+          "input_lines": 87161,
           "kept": 378,
           "duplicates": 33685,
           "ignored": 250,
-          "routed_to_dns": 52750,
+          "routed_to_dns": 52848,
           "classified": {
-            "dns": 52750,
+            "dns": 52848,
             "network": 9067,
             "content": 24995,
             "scriptlet": 0
@@ -2300,15 +2300,15 @@
     }
   ],
   "sha256": {
-    "dist/adguard-dns.txt": "ccdeb65b699e2210a10da75626784de9a7ae1158c73fdee186837bcef1dd1f13",
-    "dist/adguard-pending-review.txt": "707fd56f5b29fabe594ffa58c29d25905e689b8c682f4e09c08ead4c01678cee",
-    "dist/adguard-content.txt": "c90f173f0bc73d8e1a621743a403b0f00fbc9fcc777131ee789e6c3f81d7eb7b",
-    "dist/adguard-network.txt": "df9df6f1f03d14a0818167faaaf74e2274649200f8f107b74f42fe435b83570c",
-    "dist/adguard-scriptlet.txt": "ab18d5692d844d278f7affeb79c5fa5eb0147fe74ff0b74e7cc1b1eb64056393",
-    "dist/adguard-android.txt": "497f709fe1e520139c1b2663d6a16ea0a11b3680d8fbf0faa10da6b9fb9aef35",
-    "dist/adguard-browser.txt": "f1f52d189e234eafe84bb8e67bc325b4fd4e2a5fa347af13b45e6c45b81169d6",
-    "dist/adguard-windows.txt": "7b8318611fd184900251df76c6065889ac96c1e7592e9a20ae61995c5c8190e5",
-    "dist/adguard-conservative.txt": "9210e0f7a1db02fd5fd90b1cc971fd13890782064dd7a2ed514626fc15fe95f0",
-    "dist/adguard-aggressive.txt": "7518290542bb4341266f7f02a937f5e56887a1f7310711eeed01c14805c37c1c"
+    "dist/adguard-dns.txt": "9195fc589783e1ce0608cdc5ed79a854eef577716bf56f9172b9d8a39400a8c2",
+    "dist/adguard-pending-review.txt": "d26fd445332ce6a03628e35a57cf8f41b377bb270bafbf964a5836f5d0e7091c",
+    "dist/adguard-content.txt": "cbb09900463e4e9b7c16b7efc7f6e7c9e297f47235fb5287f2848fdca4897b97",
+    "dist/adguard-network.txt": "e73431c4087ad618a5929751601778bcc460b374a4210c761c7a94652c621050",
+    "dist/adguard-scriptlet.txt": "3e67a4136fc4bf3bf710aef1f64171aaad267f46887069797cbd11734eb95ce6",
+    "dist/adguard-android.txt": "ca8760eba7104cfb2c736b5eb1d948b10872727206a003ae9bfa94e363358a9e",
+    "dist/adguard-browser.txt": "b600c16a843f528aa0c8460707080fb7f93a3b697e743d05eca07e55a5c04c75",
+    "dist/adguard-windows.txt": "68125264119bece0b6e83db510c7279effd9e8b23e422540dbc40377a75b53bb",
+    "dist/adguard-conservative.txt": "40fb68939065d2e8d1e440df517410f9f971453af477186ca03712110be26dae",
+    "dist/adguard-aggressive.txt": "89f6d07e0862f2a56183598c3c75b9d84c52bb626b5f0ac20fd9e76d1638cea8"
   }
 }

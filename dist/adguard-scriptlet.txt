@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Scriptlet
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612291712
-! Last modified: 2026-12-29T17:12:21Z
+! Version: 202612292245
+! Last modified: 2026-12-29T22:45:10Z
 ! Layers: scriptlet
 ! Mode: standard
-! Rules: 5769
+! Rules: 5768
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -634,8 +634,7 @@ firestream.to#%#//scriptlet('prevent-element-src-loading', 'script', 'googleapis
 sportsbite.org,sportsbite.*,sportsbite.lol#%#//scriptlet('prevent-fetch', '/adsbygoogle|divorceabetpiano\.com/')
 unicorn.asso.eu.org#%#//scriptlet('prevent-fetch', 'method:HEAD')
 unicorn.asso.eu.org#%#//scriptlet('set-constant', 'document.hidden', 'true')
-leeapk.com#%#//scriptlet('abort-current-inline-script', 'EventTarget.prototype.addEventListener', 'lxsa-wrap')
-leeapk.com#%#//scriptlet('abort-current-inline-script', 'document.cookie', 'lxsa-wrap')
+leeapk.com#%#//scriptlet('abort-current-inline-script', 'EventTarget.prototype.addEventListener', 'blocker')
 flacdownloader.com#%#//scriptlet('remove-node-text', 'script', 'baits')
 pornhex.com#%#//scriptlet('prevent-setTimeout', 'Adblock')
 kodibeginner.com#%#//scriptlet('prevent-setTimeout', 'ai_adb_detected')

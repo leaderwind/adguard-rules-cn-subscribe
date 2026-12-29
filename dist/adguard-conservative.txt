@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612290105
-! Last modified: 2026-12-29T01:05:09Z
+! Version: 202612290817
+! Last modified: 2026-12-29T08:17:46Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109645
+! Rules: 109663
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -6848,6 +6848,8 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div[id^="notice_modal"]
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div:has(> img[src$=".gif"])
 ##body[onresize="stopDebugger()"][onbeforecopy="return!1"] > div#root div.m0auto > div > div.grid + div > div:empty
+mikanani.me###an-list + div[style="margin-top: 10px; margin-bottom: -10px;"]
+mikanani.me##.yz-home__ad
 opendata.vip###mpFootAd
 opendata.vip##.mpAd
 opendata.vip##.mpSlot
@@ -21059,6 +21061,9 @@ $script,third-party,denyallow=ckeditor.com|fastly.net|statically.io|sharecast.ws
 @@||hoanoola.net^$domain=nhutgg.com
 ||delivery.vtcnews.vn/dist/adsbyvtc_ver1.js
 ||animevietsub.*/ads/
+||rophim*.tv/c-asyncjs.php^$script
+||streamxx.net/api/v*/public/normal-ads?
+||cloudfront.net/*.webp^$domain=rophim10.tv
 ||bluphim.*/wp-content/themes/movie-theme/assets/js/my-catfish-script.js
 ||bluphim.*/wp-content/uploads/*.gif^$image,~third-party
 ||daophim.*/backend-api/ads/
@@ -21862,6 +21867,9 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com|zinchanmanga.com|yaoimangaonline.com|tututweak.app|mangaraw.ai|eromanga-show.com|hentai-one.com|hentaipaw.com|nukibooks.com|paipancon.com|jgvdata.com|youtubevanced.com|pandamtl.com|mangaplus.shueisha.tv|shueisharaw.tv
 ||linksconsole.com/ad-system/
 ||misc-api.feathermc.com/*/ads/ad_units?
+||public-api.wordpress.com/wpcom/v2/sites/*/adflow/conf/$script
+||s0.wp.com/wp-content/blog-plugins/wordads-classes/js/watl-v2.js
+||fapadise.com/public/assets/banners/
 ||telegram-porn.com/js/onclick-ad.js
 ||ossantl.my.id/wp-content/plugins/membership/assets/js/float-over.js
 ||classicrank.com/assets/ads/
@@ -39603,6 +39611,9 @@ ru-clip.com###morev
 #@#.ads_banner
 ##.stickyads:not([style^="width: 32px"], [style^="width: 33px"], [style*="left: -43px"], [style*="-3"][style*="important"][style*="display: block;"], [style*="position: fixed"][style*="-188"], [style*="!important;"][style*="width:"][style*="height:"][style*="position"][style*="left:"][style*="top:"][style*="display"], [data-freestar-ad="123"]):not(:empty)
 ##.ads_banner:not([style^="width: 32px"], [style^="width: 33px"], [style*="left: -43px"], [style*="-3"][style*="important"][style*="display: block;"], [style*="position: fixed"][style*="-188"], [style*="!important;"][style*="width:"][style*="height:"][style*="position"][style*="left:"][style*="top:"][style*="display"]):not(:empty)
+inkonthemap.org#@#.sponsored-ad
+inkonthemap.org#@#.ad_unit
+inkonthemap.org#@#.ad-slot
 elaoffcial.com##.wpsp-ad-blocker-alert-active
 forbes.com#$##ad-block-detected { display: none !important; }
 forbes.com#$#.zephr-ad-block-detected-backdrop { display: none !important; }
@@ -47598,9 +47609,6 @@ animevietsub.id,storage.googleapiscdn.com,stream.googleapiscdn.com#@#.ad-space:n
 animevietsub.id,storage.googleapiscdn.com,stream.googleapiscdn.com#@#.ad_unit
 phim-18.tv##.v3sb-box
 cap3.sbs,cap3.monster###catfish-ad-banner
-rophim.me##.sspp-area
-rophim.me##.sspp-modal
-rophim.me##.modal-backdrop
 xamvn.beauty,xamvn.*##.js-notices
 xamvn.beauty,xamvn.*##.float-contact
 xamvn.beauty,xamvn.*##.float-contact2
@@ -47611,6 +47619,9 @@ thuvienphapluat.vn##div[class^="viewAds-"]
 giavang.org###gv_sponsor
 animevietsub.*##.video-ad-layer
 animevietsub.*##center > a[target="_blank"] > img
+rophim10.tv##.adserver
+rophim10.tv##.sspp-area
+rophim10.tv###ad-poster
 bluphim.cam,bluphim.*##.wpm-ads
 lauxanh.cv,lauxanh.*##body .ad
 nangcuc.cv,nangcuc.*##div[id^="nc-"][id*="-ad"]
@@ -49281,6 +49292,12 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+dualshockers.com##.footer_block_ad
+dualshockers.com##.ds-homepage-belowfeatured_ad
+dualshockers.com##.ds-article-layout__sidebar-trending-ad
+8bitdigi.com##.sidebar > .widget:has(.adsbygoogle, .wpcnt > .wpa)
+fapadise.com##a[href="/r/sex-cams/"]
+fapadise.com##.fd-ad
 pixhost.cc##aside[class$="-ad"]
 viper.to###ad_global_below_navbar
 prosettings.net##.pro-feature
@@ -51524,6 +51541,8 @@ betches.com##.mod-ad-htl
 libreshot.com##.section-inner:has(> .tag_ad_row)
 coolrom.com.au##table[width] > tbody > tr > td:has(> a[href^="/offers/"])
 6abc.com#$#.nav.sticky { top: 0px !important; }
+amazon.*##div[data-testid="dp-reviews-btf-desktop-ad-placement"]
+amazon.*##div[id^="ad-endcap"]
 amazon.*##div[data-card-metrics-id^="universal-hero-quick-promo_DetailPage_"]
 amazon.*###mobile-dp-ilm_feature_div_01
 ukaudiomart.com###page_top_content:has(> div[id^="div-gpt-"]:only-child)
@@ -59961,7 +59980,7 @@ afly.pro##center > a[href*="?utm_source"]
 streamcr7.com##.container > a[href].btn-outline-primary
 sundryfiles.com##.download-timer-text + div[style="text-align:center;font-size:13px;color:#a1a1a1;"]
 news18.com##.pani-wid
-thedailystar.net,topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com,vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
+fapadise.com,thedailystar.net,topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com,vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
 healthcare-digital.com,telcomagazine.com,technologymagazine.com,fintechmagazine.com,zerohedge.com##div[class^="Advert_"]
 dfiles.eu##iframe[width="240px"][height="800px"]
 getnada.com###__layout > div > div > .pb-4.justify-center.w-full
@@ -83206,6 +83225,7 @@ lethbridgeherald.com###stickybox
 medicinehatnews.com###stickyleaderboard
 sun-sentinel.com###stnWrapperDiv
 westernjournal.com###stnvideo
+zerohedge.com###store-promo
 rawstory.com###story-top-ad
 healthshots.com###storyBlockOne
 healthshots.com###storyBlockZero
@@ -84163,7 +84183,7 @@ cooking.nytimes.com##.adunit_ad-unit__IhpkS
 ip-address.org##.aduns
 ip-address.org##.aduns2
 ip-address.org##.aduns6
-4cc.com.au,arenaev.com,baltic-course.com,domusweb.it,futbol24.com,gatewaynews.co.za,gsmarena.com,gulfnews.com,idealista.com,jetphotos.com,karger.com,maritimejobs.com,newagebd.net,prohaircut.com,railcolornews.com,titter.com,zbani.com##.adv
+4cc.com.au,arenaev.com,baltic-course.com,domusweb.it,futbol24.com,gatewaynews.co.za,gsmarena.com,gulfnews.com,idealista.com,jetphotos.com,karger.com,maritimejobs.com,newagebd.net,prohaircut.com,railcolornews.com,titter.com,zbani.com,zerohedge.com##.adv
 mrw.co.uk##.adv-banner-top
 apkgk.com##.adv-block2
 blastingnews.com##.adv-box-content
@@ -88302,6 +88322,8 @@ windows101tricks.com##.zanui-container
 primeaudio.org##.zeen-da-wrap
 techspot.com##.zenerr
 antimusic.com##.zerg
+zerohedge.com##.zh-sticky-leaderboard-bar
+zerohedge.com##.zh-sticky-top-spacer
 pcmag.com##.zmgad-full-width
 bellinghamherald.com,bnd.com,bradenton.com,centredaily.com,charlotteobserver.com,cleaner.com,cults3d.com,dailynewshungary.com,elnuevoherald.com,fresnobee.com,heraldonline.com,heraldsun.com,idahostatesman.com,islandpacket.com,kansas.com,kansascity.com,kentucky.com,ledger-enquirer.com,macon.com,mcclatchydc.com,mercedsunstar.com,miamiherald.com,modbee.com,myrtlebeachonline.com,newsobserver.com,sacbee.com,sanluisobispo.com,star-telegram.com,sunherald.com,thenewstribune.com,theolympian.com,thestate.com,tri-cityherald.com##.zone
 bellinghamherald.com,bnd.com,bradenton.com,centredaily.com,charlotteobserver.com,cleaner.com,cults3d.com,elnuevoherald.com,fresnobee.com,heraldonline.com,heraldsun.com,idahostatesman.com,islandpacket.com,kansas.com,kansascity.com,kentucky.com,ledger-enquirer.com,macon.com,mcclatchydc.com,mercedsunstar.com,miamiherald.com,modbee.com,montrealgazette.com,myrtlebeachonline.com,newsobserver.com,sacbee.com,sanluisobispo.com,star-telegram.com,sunherald.com,thenewstribune.com,theolympian.com,thestate.com,tri-cityherald.com,weekand.com##.zone-el
@@ -96036,16 +96058,12 @@ yatu.tv##.dplayer-web-fullscreen-fix #tburl,#loadtop,[id^=myas],#myds1,#daohang
 @@||discord.com^$generichide
 ##.ad-unit
 ##[class^="div-gpt-ad"]
-zerohedge.com###store-promo
 cyberchef.org###workspace-wrapper > [id][style*="height"] {height: 100% !important}
 complex.com##.\[\@media\(min-width\:520px\)\]\:px-\[20px\]
-4cc.com.au,arenaev.com,baltic-course.com,domusweb.it,futbol24.com,gatewaynews.co.za,gsmarena.com,gulfnews.com,idealista.com,jetphotos.com,karger.com,maritimejobs.com,newagebd.net,prohaircut.com,railcolornews.com,titter.com,zbani.com,zerohedge.com##.adv
 justjared.com##.banner-spacer-top {max-height: 50px !important;}
 temp-mail.io##.fixed.bottom-0.\[\@media\(max-width\:1350px\)\]\:hidden
 complex.com##.lg\:top-\[var\(--sticky-top\)\]
 pewpewtactical.com##.shadow-\[0_0_12px_0_rgba\(0\,0\,0\,0\.5\)\]:has([data-ga-event="affiliate_click"])
-zerohedge.com##.zh-sticky-leaderboard-bar
-zerohedge.com##.zh-sticky-top-spacer
 justjared.com##[role="banner"] {top:0 !important}
 blockchair.com#?#.justify-items-start.flex-col:has-text(Sponsored)
 blockchair.com#?#.mt-md.flow-gap-xs:has-text(Sponsored)

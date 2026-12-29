@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612290105
-! Last modified: 2026-12-29T01:05:09Z
+! Version: 202612290817
+! Last modified: 2026-12-29T08:17:46Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47701
+! Rules: 47707
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -13043,6 +13043,9 @@ $script,third-party,denyallow=ckeditor.com|fastly.net|statically.io|sharecast.ws
 @@||hoanoola.net^$domain=nhutgg.com
 ||delivery.vtcnews.vn/dist/adsbyvtc_ver1.js
 ||animevietsub.*/ads/
+||rophim*.tv/c-asyncjs.php^$script
+||streamxx.net/api/v*/public/normal-ads?
+||cloudfront.net/*.webp^$domain=rophim10.tv
 ||bluphim.*/wp-content/themes/movie-theme/assets/js/my-catfish-script.js
 ||bluphim.*/wp-content/uploads/*.gif^$image,~third-party
 ||daophim.*/backend-api/ads/
@@ -13881,6 +13884,9 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com|zinchanmanga.com|yaoimangaonline.com|tututweak.app|mangaraw.ai|eromanga-show.com|hentai-one.com|hentaipaw.com|nukibooks.com|paipancon.com|jgvdata.com|youtubevanced.com|pandamtl.com|mangaplus.shueisha.tv|shueisharaw.tv
 ||linksconsole.com/ad-system/
 ||misc-api.feathermc.com/*/ads/ad_units?
+||public-api.wordpress.com/wpcom/v2/sites/*/adflow/conf/$script
+||s0.wp.com/wp-content/blog-plugins/wordads-classes/js/watl-v2.js
+||fapadise.com/public/assets/banners/
 ||telegram-porn.com/js/onclick-ad.js
 ||ossantl.my.id/wp-content/plugins/membership/assets/js/float-over.js
 ||classicrank.com/assets/ads/

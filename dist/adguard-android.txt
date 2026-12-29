@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Android
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612290817
-! Last modified: 2026-12-29T08:17:46Z
+! Version: 202612291712
+! Last modified: 2026-12-29T17:12:21Z
 ! Layers: network,content,scriptlet
 ! Mode: standard
-! Rules: 16924
+! Rules: 16922
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -16901,7 +16901,7 @@ www.itdog.cn#%#window.alert=function(str){return}
 ||tracker.$xhr,websocket,script,ping
 v.youku.com##.control-phonewatch,#right-title-ad-banner, .kui-watermark-0
 www.iqiyi.com##div[class^="film-feed_filmFeed_"]:has(>div>a[href^="https://wy.668wan.com"])
-iqiyi.com##a[href^="https://ads."]
+iqiyi.com##a[href^="https://ads."],#middle_banner_ad_bk
 iqiyi.com##.black-screen[data-cupid=adblock-blackscreen], .qy-plist-ad
 iqiyi.com##.cupid-panel + div, div[data-adzone],#block-V
 v.qq.com##.video-card-module > .card-wrap
@@ -16925,8 +16925,6 @@ www.ted.com##.gm-fp-body .justify-center.tracking-tightest
 btsow.*##a[href^="https://tellme.pw/go/jav"]
 dandanzan.*,nnyy.in,nunuyy5.com##video:style(max-height:100%!important)
 yatu.tv##.dplayer-web-fullscreen-fix #tburl,#loadtop,[id^=myas],#myds1,#daohang
-iqiyi.com##+js(set, Object.prototype.blackscreenDuration, 1)
-iqiyi.com##+js(set, QiyiPlayerProphetData.a.data, {})
 m.iqiyi.com##+js(set, Object.prototype.adPlayerId, '')
 qq.com##+js(json-prune, ads ad material.video)
 v.qq.com,news.qq.com##+js(no-fetch-if, /(beacon|trace)\.qq\.com/)

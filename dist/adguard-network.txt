@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612292245
-! Last modified: 2026-12-29T22:45:10Z
+! Version: 202612300330
+! Last modified: 2026-12-30T03:30:36Z
 ! Layers: network
 ! Mode: standard
-! Rules: 47741
+! Rules: 47742
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -35806,6 +35806,7 @@ template/m1938pc/ads/*.js
 /indextools.js
 /ingest/array/*/config.js
 /ingest/e/*$~third-party,xmlhttprequest
+/ingest/event?
 /ingest/i/v0/*
 /init?*&fallbackUserId=
 /inline-pixel.js

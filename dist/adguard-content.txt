@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Content
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612301150
-! Last modified: 2026-12-30T11:50:40Z
+! Version: 202612301929
+! Last modified: 2026-12-30T19:29:26Z
 ! Layers: content
 ! Mode: standard
-! Rules: 64595
+! Rules: 64599
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -16893,7 +16893,7 @@ asilmedia.org##a[href^="http://yangi-kinolar.ru/"]
 asilmedia.org##a[href^="https://yourbonus.online/"]
 asilmedia.org#$#.site-wrap { margin-top: 0 !important; }
 asilmedia.org###banner
-film4k.net##.unit-guard
+film4k.pl,film4k.net##.unit-guard
 harukitv-fansub.site###htvAbModal
 chophim.fit,chophim.*##footer ~ div.fixed[class*="inset-"]:not([data-popunder-exempt])
 chophim.fit,chophim.*##a[rel~="sponsored"]
@@ -18714,11 +18714,14 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+3tres3.com##.zona_publi:not(:has(a[href="https://www.3tres3.com/en/events/strepto-suis-2026-3"]))
+tvline.com#?##content > div.under-art > h2.section-header:contains(Recommended)
+autoevolution.com###lazyaside
 edmontonjournal.com##.pmd-ad-content-placeholder
 outlook.live.com##article[data-testid="Advertisement"]
+gadgetsnow.indiatimes.com##div[data-articlemsid] > div:not([class]) > div[class]:has(> div[id^="div-gpt-ad"])
 gadgetsnow.indiatimes.com##.mb20:has(> .dfp)
 gadgetsnow.indiatimes.com##.mb40:has(> .dfp)
-gadgetsnow.indiatimes.com###app > div > div:has(> .dfp)
 gadgetsnow.indiatimes.com##div[style="min-height: 250px;"]:has(> .dfp)
 wweek.com#$#body { margin-top: 0 !important; }
 skyscrapercity.com##.primis-sponsored-post
@@ -26852,7 +26855,7 @@ exedb.com##a[href^="https://www.exedb.com/ads.asp?id="]
 moneypop.com,factable.com##.pohcontainer
 proviralhost.com##.inst > div.text-left
 searchenginejournal.com##.sss_slo.sej-bbb-section
-searchenginejournal.com##a[rel="sponsored noopener"]
+itsfoss.com,searchenginejournal.com##a[rel="sponsored noopener"]
 techspot.com##article div[data-hide="#ad_rectangle"] + div > div.bigText
 news.yahoo.com##.caas-iframe.fireplace
 lightnovelspot.com,webnovelpub.com##.lnadcontainer
@@ -59390,6 +59393,7 @@ doordash.com##.carousel-virtual-wrapper:has([href*="collection_type=sponsored_br
 doordash.com##.ccdtLs:has([data-testid="sponsored:Sponsored"])
 motortrend.com##.cls-helper-250-90-250
 theautopian.com##.code-block:has(.htlad-InContent)
+controllerstech.com##.code-block:has(> [id^="rotator"])
 templateshub.net##.col-lg-4.col-md-6:has(> div.singel-course)
 appleinsider.com##.col-sm-12 > :has([id^="div-gpt-ad-"])
 autotrader.com##.col-xs-12.col-sm-4:has([data-cmp="inventorySpotlightListing"])

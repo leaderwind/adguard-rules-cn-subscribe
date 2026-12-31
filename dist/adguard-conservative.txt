@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612311622
-! Last modified: 2026-12-31T16:22:15Z
+! Version: 202612312240
+! Last modified: 2026-12-31T22:40:13Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109753
+! Rules: 109754
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -16254,7 +16254,7 @@ ddooo.com#?#ul:-abp-has(> dd:-abp-contains(高速))
 @@||gupload.*^$generichide
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=bellezashot.com
 ||ssl.p.jwpcdn.com/player/v/*/googima.js$script,third-party,redirect=noopjs
-@@||ssl.p.jwpcdn.com/player/v/8.36.2/googima.js$script,domain=vidara.to|vidara.so|xca.cymru|vindaz.shop|vidmatrixa.com|vidchampions.com|vidavaca.cc|calyro.biz|vidarae.live|vidwara.cc|vidwara.fit|viderea.site|gaqghe.com|gasobni.com|sugbaioug.com|g8w90qhngo.com|as9u7bgh9.com|gobsao8u.com|fhjabs.com|vvaassjjav.xyz|goqbiqgfas.com|pioqthn.com|bfgouwq.blog|ogbnequ.com
+@@||ssl.p.jwpcdn.com/player/v/8.36.2/googima.js$script,domain=vidara.to|vidara.so|xca.cymru|vindaz.shop|vidmatrixa.com|vidchampions.com|vidavaca.cc|calyro.biz|vidarae.live|vidwara.cc|vidwara.fit|viderea.site|gaqghe.com|gasobni.com|sugbaioug.com|g8w90qhngo.com|as9u7bgh9.com|gobsao8u.com|fhjabs.com|vvaassjjav.xyz|goqbiqgfas.com|pioqthn.com|bfgouwq.blog|ogbnequ.com|vidaraa.cc
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,domain=talksport.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=talksport.com
 ||mynetok.com/check.json$domain=loverugbyleague.com|planetrugby.com
@@ -25938,6 +25938,7 @@ $popup,third-party,domain=fembed-hd.com,badfilter
 $popup,third-party,domain=sbplay2.com,badfilter
 $popup,third-party,domain=dood.ws,badfilter
 @@||download.ros.org/*.xsd$document
+@@||shop.eslgaming.com/collections/hltv/?ref=hltv.org$domain=hltv.org
 @@||goout.net^$content
 @@||connatix.com$domain=thewrap.com
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=ichannela.com

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Content
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202612310756
-! Last modified: 2026-12-31T07:56:16Z
+! Version: 202612311622
+! Last modified: 2026-12-31T16:22:15Z
 ! Layers: content
 ! Mode: standard
-! Rules: 64609
+! Rules: 64615
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -11103,6 +11103,7 @@ njuskalo.hr#$#.pub_300x250.pub_300x250m.pub_728x90.text-ad.textAd.text_ad.text_a
 mob.hr##.noa-banner > a
 mob.hr###billboard_ad_container
 mob.hr##.side_banner
+seznam.cz##.gadget--reklama
 sector.sk##div.pb10 > center:has(> div > a[href*="&utm_campaign="])
 titulky.com##div[id^="head_"]:has(> div[id^="head_"][style]:only-child)
 pluska.sk###main-content > div.wrapper-padding:has(> div[style*="flex-grow:"] > div[id^="main-advertisement-wrapper"])
@@ -18740,6 +18741,7 @@ macrobusiness.com.au##div.min-h-screen > div.md\:flex > div.hidden.mr-4:has(> di
 macrobusiness.com.au##.min-h-screen > div > div.lg\:flex:has(> div.flex > div > div#homepage_1)
 autoevolution.com###_progfloat
 autoevolution.com##div[id^="morescroll_"] > div.nxart > div:has(> a[rel="nofollow noopener"])
+theamericanconservative.com##.c-main-footer__ad-overlay
 game8.co##a[href^="https://game8global.com/ads"]
 animecorner.me##section[data-ac-placement]
 dualshockers.com##.footer_block_ad
@@ -18932,6 +18934,7 @@ thumbzilla.com##li.js_paidTab
 polybuzz.ai##.role-list > div:has(> .flow-card > .ad-wrap)
 luciferdonghua.in###sidebar > .widget_text > .custom-html-widget
 functioncube.com##tbody > tr > td > div[style]:has(> script + ins.adsbygoogle)
+sheepesports.com##.top-0 > .items-center > .border-brand-line:has(> a[target="_blank"])
 sheepesports.com##a[href="https://polymarket.com"]
 sheepesports.com##a[href="https://www.michelin.com/en/media/magazine/michelin-video-game-rocket-league"]
 gamerant.com##.gr-ig-offer
@@ -59820,6 +59823,7 @@ yahoo.com##li[class="first"]:has([data-ylk*="affiliate_link"])
 autotrader.co.uk##li[class]:has(span[data-testid="FEATURED_LISTING"])
 autotrader.co.uk##li[class]:has(span[data-testid="PROMOTED_LISTING"])
 streeteasy.com##li[class^="ListingCardsList_listCardWrapper_"]:has(a[href$="?infeed=1"])
+twitter.com,x.com##li[data-index]:has(a[target="_blank"][rel][href*="twclid="])
 cars.com##li[data-phx-id]:has([phx-value-source="sponsored_trending_search_card"])
 canadiantire.ca##li[data-testid="product-grids"]:has(.nl-product-card__sponsored)
 aboutyou.de##li[data-testid^="productTileTracker-"]:has([data-testid="sponsored"])
@@ -60444,7 +60448,9 @@ msn.com##msn-info-pane-panel[id^="tab_panel_nativead-"]
 msn.com##partner-upsell-card
 bing.com###b_wt_adepd
 bing.com###bepfo.popup[style^="visibility: visible"]
+bing.com##.ad_cvr
 bing.com##.ad_sc
+bing.com##.ad_scpa
 bing.com##.adsMvCarousel
 bing.com##.b_ad
 bing.com##.b_adBottom

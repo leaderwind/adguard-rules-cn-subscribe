@@ -1,8 +1,8 @@
 ! Title: AdGuard Rules CN - Network
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202701010346
-! Last modified: 2027-01-01T03:46:54Z
+! Version: 202701011244
+! Last modified: 2027-01-01T12:44:14Z
 ! Layers: network
 ! Mode: standard
 ! Rules: 47759
@@ -13890,6 +13890,7 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com|zinchanmanga.com|yaoimangaonline.com|tututweak.app|mangaraw.ai|eromanga-show.com|hentai-one.com|hentaipaw.com|nukibooks.com|paipancon.com|jgvdata.com|youtubevanced.com|pandamtl.com|mangaplus.shueisha.tv|shueisharaw.tv
 ||linksconsole.com/ad-system/
 ||misc-api.feathermc.com/*/ads/ad_units?
+||westmanga.my/img/0ads/
 ||canarianweekly.com/img/media/banners/
 ||tech.tool4tds.com/repo/xyz.js^$third-party
 ||api.jerkmotion.com/*/z?z=*&sub=
@@ -25529,6 +25530,7 @@ _800x80_
 ||905trk.com^$document
 ||a-ads.com^$document
 ||abadit5rckd.com^$document
+||ad.appcounter.net^$document
 ||adblock-360.com^$document
 ||adblockermax.com^$document
 ||adblockerprofessional.com^$document
@@ -44403,7 +44405,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||chartkidmatt.com/page_view
 ||chase.com/apps/services/clientBeacon.html
 ||chat.deepseek.com/api/v0/telemetry
-||chat.deepseek.com/static/fp.min.js
 ||chat.groq.com/global_stats
 ||chatfuel.com/cf-analytics/
 ||chatgpt.com/awe/api/v2/rum^$ping,xmlhttprequest
@@ -45218,7 +45219,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||rumble.com/l/
 ||run.app/events$domain=imgur.com|worldstar.com|worldstarhiphop.com
 ||rv.modanisa.com^$script
-||s-cdn.anthropic.com/s.js
 ||s.dreamhost.com/67ead4DfmU/
 ||s.joinhoney.com/evs
 ||s.pdfroom.com/api/event

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202701012052
-! Last modified: 2027-01-01T20:52:56Z
+! Version: 202701020159
+! Last modified: 2027-01-02T01:59:53Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109745
+! Rules: 109750
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -32403,6 +32403,7 @@ _800x80_
 ||affiliateedge.com^$third-party
 ||affiliategroove.com^$third-party
 ||affilimateapis.com^$third-party
+||affilimatejs.com^$third-party
 ||affilist.com^$third-party
 ||affinity.com^$third-party
 ||afishamedia.net^$third-party
@@ -37428,6 +37429,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||leetcode.com/api/banner/qd-submission-banner/
 ||lespagesjaunesafrique.com/bandeaux/
 ||letour.fr/img/dyn/partners/
+||libertycity.net/q9e/d/
 ||lifehack.org/Tm73FWA1STxF.js
 ||lightbrd.com/js/ads.js
 ||linkedin.com/tscp-serving/
@@ -96154,6 +96156,7 @@ cjleo.com#?#.alt-widget-title:has-text(advertisement)
 getyarn.io#?#.pt3p > div > div:has-text(Advertisement)
 motortrend.com#?#.max-lg\:hidden:has-text(ADVERTISEMENT)
 theregister.com#?#article.large-12:has-text(SPONSORED FEATURE)
+deadline.com##[data-pmc-adm-ad-id]
 foodbible.com,gamingbible.com,ladbible.com,sportbible.com,tyla.com,unilad.com,uniladtech.com#?#.content-template_rightColumn__ika9G:has-text(Advert)
 2fa.live#?#p:has-text(Advertising)
 404media.co#?#.post__content > p:has-text(This segment is a paid ad)
@@ -104854,6 +104857,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||paypal.com^*/pixel.gif$third-party
 ||paypalobjects.com^*/pixel.gif
 ||pbd.yahoo.com/data/analytics
+||pbjs.mobkoi.com/pixeliframe?
 ||pbs.yahoo.com/setuid
 ||pc161021.com/scripts/noui/eventlogger.js
 ||pc161021.com/scripts/noui/StatProvider.js
@@ -106877,6 +106881,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||lg.com/m5vgrhz/
 ||lg.com/t54xgrj/
 ||lgforbes.akamaized.net/rtblog.php?
+||libertycity.net/js/2fa/fp.min.js
 ||libhunt.com/api/ahoy/event
 ||lightstep.medium.systems^*/reports
 ||link2.strawberrynet.com^$image

@@ -1,11 +1,11 @@
 ! Title: AdGuard Rules CN - Conservative
 ! Homepage: https://github.com/leaderwind/adguard-rules-cn-subscribe
 ! License: Source licenses apply.
-! Version: 202701020159
-! Last modified: 2027-01-02T01:59:53Z
+! Version: 202701020903
+! Last modified: 2027-01-02T09:03:27Z
 ! Layers: network,content,scriptlet
 ! Mode: conservative
-! Rules: 109750
+! Rules: 109753
 !
 ! Auto-generated. Do not edit dist files manually.
 ! Candidate rules are not merged automatically; only custom/ reviewed rules are included.
@@ -37133,6 +37133,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||cafonline.com/image/upload/*/sponsors/
 ||calguns.net/images/ad
 ||calmclinic.com/srv/
+||can-live.com/promo/vast.php
 ||caranddriver.com/inventory/
 ||cards.thriftytraveler.com/widget/
 ||castoola.tv^*/ads/$domain=sabc-plus.com
@@ -37527,6 +37528,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||oklink.com/api/explorer/v2/index/text-advertisement?
 ||oldgamesdownload.com/wp-content/plugins/placement-manager/
 ||omegascans.org/spicybox-ad.mp4
+||omoiko.com/js/popunder.js
 ||onlineshopping.co.za/expop/
 ||openalternative.co^*/ads/
 ||openapk.net/assets/affiliate-units.js
@@ -49319,6 +49321,7 @@ animecorner.me,zarabiajprzez24.pl,watchhentai.xxx,app-how-to-use-it.com,linuxcap
 pawastreams.*,nflbite.to,footybite.to,sportschamp.fun,afly.pro,topsporter.net,soccerstreams.football,mysocceraustralia.com,rayinfosports.com,hesgoals.top,sequencecard.xyz,totalsportek.soccer,metaporky.site,nbabite.to,cyfostreams.com,gamerarcades.com,bestreamsports.org,footy.to,mcrypto.club,greaterkashmir.com###id-custom_banner
 pawastreams.*,groundedtechs.com,rayinfosports.com,sequencecard.xyz,matchtime.co,sportspellz.com,bestreamsports.org,silverspoon.site###dismiss-btn
 gearspace.com,gleaks.pro,vi-control.net,nullforums.net,landyzone.co.uk,nullcave.pro,woxmax.com,waskucity.com,babia.to,technofino.in,reef2reef.com,minebbs.com,craxpro.io,affiliatefix.com,myiptvforum.com,hifivision.com,worldofiptv.com,altenen.is,beermoneyforum.com,germancarforum.com,cracking.org##.samBannerUnit
+lyrhub.com##.main-content > div:has(> div[caramel-sdk-id]:only-child)
 intellinews.com##.promo-slot
 westmanga.my##img.object-contain.cursor-pointer
 tierbuddy.com##.ts-ad
@@ -90728,6 +90731,7 @@ mashable.com##.ziff-video-container
 androidcentral.com,gamesradar.com,guitarworld.com,livescience.com,pcgamer.com,sltrib.com,space.com,techradar.com,tomsguide.com,tomshardware.com,windowscentral.com##[data-component-name="JwPlayer:Carousel"]
 indy100.com##[data-exs-config]
 canucksarmy.com##[data-injection="stn-video"]
+deadline.com##[data-pmc-adm-ad-id]
 totalprosports.com##[data-stn-player="n2psbctm"]
 wired.com##[data-testid="cne-interlude-container"]
 worldsoccertalk.com##[id*="primis_"]
@@ -96156,7 +96160,6 @@ cjleo.com#?#.alt-widget-title:has-text(advertisement)
 getyarn.io#?#.pt3p > div > div:has-text(Advertisement)
 motortrend.com#?#.max-lg\:hidden:has-text(ADVERTISEMENT)
 theregister.com#?#article.large-12:has-text(SPONSORED FEATURE)
-deadline.com##[data-pmc-adm-ad-id]
 foodbible.com,gamingbible.com,ladbible.com,sportbible.com,tyla.com,unilad.com,uniladtech.com#?#.content-template_rightColumn__ika9G:has-text(Advert)
 2fa.live#?#p:has-text(Advertising)
 404media.co#?#.post__content > p:has-text(This segment is a paid ad)
